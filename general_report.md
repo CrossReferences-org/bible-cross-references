@@ -1,4 +1,4 @@
-Report Generated on: 2026-11-27 09:34
+Report Generated on: 2026-12-25 08:01
 
 ## Empty Anchors:
 - S21:     192  ( 0.302% )  
@@ -9,7 +9,7 @@ Report Generated on: 2026-11-27 09:34
 - S21:      15  ( 0.024% )  
 - AOV:       0  ( 0.000% )  
 - BSB:       4  ( 0.006% )  
-- KJV:    1902  ( 2.987% )  
+- KJV:    1901  ( 2.985% )  
 
 ## Verses with an anchor appearing more than once:  
 - S21:     936  ( 1.470% )  
