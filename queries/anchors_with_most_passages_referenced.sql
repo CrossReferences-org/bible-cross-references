@@ -17,8 +17,11 @@ with group_verses as (select distinct g.verse_id, g.sort, g.pos,
                      len(x.refs) passages,
                      c.verses_referenced,
                      v.bsb_text "text",
-                     x.bsb anchor_phrase,
-              from '../json/cross_references.json' x
+                     if(x.whole_verse, '* Entire verse', x.bsb) anchor_phrase,
+              -- The columns are named because whole_verse is only in the file where it is true.
+              from read_json('../json/cross_references.json',
+                             columns = {verse_id: 'INT', sort: 'INT', whole_verse: 'BOOLEAN',
+                                        bsb: 'VARCHAR', refs: 'INT[][]'}) x
               inner join '../json/bible_verses.json' v on v.id = x.verse_id
               inner join '../json/bible_books.json' b on b.id=v.book_id
               inner join verse_counts c on c.verse_id = x.verse_id and c.sort = x.sort)

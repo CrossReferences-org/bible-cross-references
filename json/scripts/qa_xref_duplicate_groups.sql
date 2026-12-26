@@ -3,7 +3,12 @@
 
 CREATE OR REPLACE VIEW books  AS SELECT * FROM read_json('../bible_books.json');
 CREATE OR REPLACE VIEW verses AS SELECT * FROM read_json('../bible_verses.json');
-CREATE OR REPLACE VIEW xrefs  AS SELECT * FROM read_json('../cross_references.json');
+CREATE OR REPLACE VIEW xrefs  AS
+  -- The columns are named because whole_verse is only in the file where it is true.
+  SELECT verse_id, sort, if(whole_verse, '* Entire verse', kjv) AS kjv, refs
+  FROM read_json('../cross_references.json',
+                 columns = {verse_id: 'INT', sort: 'INT', whole_verse: 'BOOLEAN',
+                            kjv: 'VARCHAR', refs: 'INT[][]'});
 
 -- verse id -> "Gen 1:1"
 CREATE OR REPLACE VIEW vlbl AS

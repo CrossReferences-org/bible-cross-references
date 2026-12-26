@@ -1,6 +1,12 @@
 CREATE OR REPLACE TEMP TABLE books  AS SELECT * FROM read_json('../bible_books.json');
 CREATE OR REPLACE TEMP TABLE verses AS SELECT * FROM read_json('../bible_verses.json');
-CREATE OR REPLACE TEMP TABLE xrefs  AS SELECT * FROM read_json('../cross_references.json');
+CREATE OR REPLACE TEMP TABLE xrefs  AS
+  -- The columns are named because whole_verse is only in the file where it is true.
+  -- An anchor on the entire verse has no phrase to match, so it is left out.
+  SELECT * FROM read_json('../cross_references.json',
+                          columns = {verse_id: 'INT', sort: 'INT', whole_verse: 'BOOLEAN',
+                                     kjv: 'VARCHAR', bsb: 'VARCHAR', aov: 'VARCHAR'})
+  WHERE whole_verse IS NOT TRUE;
 
 CREATE OR REPLACE MACRO squash(s) AS
   ' ' || trim(regexp_replace(s, '[^\p{L}\p{N}'']+', ' ', 'g')) || ' ';

@@ -129,6 +129,42 @@ different place in each. Below, one passage divides three ways:
     ]
   },
 ```
+## Anchors on the entire verse
+From `v3.0`, an anchor on the entire verse can be marked with `whole_verse` instead of repeating the verse as its phrase:
+
+```jsonc
+{
+    "verse_id": 266330,   // John 11:35, "Jesus wept."
+    "sort": 1,
+    "whole_verse": true,  // Only there when true
+    "kjv": "",            // Always empty in all four translations
+    "bsb": "",
+    "aov": "",
+    "s21": "",
+    "refs": [ ... ]
+  },
+```
+
+- **A missing `whole_verse` means false.**
+- An empty phrase _without_ `whole_verse` still means that the anchor has no phrase in that translation.
+- The anchor covers the whole text of its `verse_id`, in every translation. It is only used for verses that are a single record in every translation.
+- In the TSV files its `anchor` is `*`.
+- Anchors are being converted progressively. Until then, an anchor on the entire verse still has the verse's text as its phrase.
+
+### Reading it with DuckDB
+DuckDB works out the columns from the first part of the file, so it can miss `whole_verse` and then
+stop with `unknown key "whole_verse"`. Name the columns you need instead. This also works while no
+anchor has the field:
+
+```sql
+select verse_id, sort, bsb
+from read_json('cross_references.json',
+               columns = {verse_id: 'INT', sort: 'INT', whole_verse: 'BOOLEAN',
+                          kjv: 'VARCHAR', bsb: 'VARCHAR', aov: 'VARCHAR', s21: 'VARCHAR',
+                          refs: 'INT[][]'})
+where whole_verse is not true;  -- a missing field is null
+```
+
 ## Nesting in `refs` field
 While it might be tempting to collapse all the references into one flat list of verse IDs,
 doing so would lose important information. In the example above, there are 6 entries,
@@ -147,6 +183,9 @@ The Treasury of Scripture Knowledge locates its anchors sequentially: the second
 phrase is understood to be the next occurrence after the first, the third after the 
 second, and so on. Where a word appears more than once in a verse, this ordering is the 
 only thing that identifies which occurrence is meant.
+
+An anchor with `whole_verse` has no phrase to look for. Skip it here: the next anchor's phrase is 
+still the next occurrence after the last phrase that was found.
 
 For the other translations there is no cursor. The anchor is simply matched against the 
 verse, in the expectation of finding it once.

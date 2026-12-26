@@ -23,7 +23,7 @@ Gen	1	12	herb	Isa 55:10-11|Matt 13:24-26|Luke 6:44|2 Cor 9:10|Gal 6:7
 Gen	1	14	Let there	Deut 4:19|Job 25:3,5|Job 38:12-14|Ps 8:3-4|Ps 19:1-6|Ps 74:16-17|Ps 104:19-20|Ps 119:91|Ps 136:7-9|Ps 148:3,6|Isa 40:26|Jer 31:35|Jer 33:20,25
 Gen	1	14	lights	Gen 8:22|Gen 9:13|Job 3:9|Job 38:31-32|Ps 81:3|Ezek 32:7-8|Ezek 46:1,6|Joel 2:10,30-31|Joel 3:15|Amos 5:8|Amos 8:9|Matt 2:2|Matt 16:2-3|Matt 24:29|Mark 13:24|Luke 21:25-26|Luke 23:45|Acts 2:19-20|Rev 6:12|Rev 8:12|Rev 9:2
 Gen	1	16	to rule	Deut 4:19|Josh 10:12-14|Job 31:26|Job 38:7|Ps 8:3|Ps 19:6|Ps 74:16|Ps 136:7-9|Ps 148:3,5|Isa 13:10|Isa 24:23|Isa 45:7|Hab 3:11|Matt 24:29|Matt 27:45|1 Cor 15:41|Rev 16:8-9|Rev 21:23
-Gen	1	17	And God set them in the firmament of the heaven to give light upon the earth,	Gen 9:13|Job 38:12|Ps 8:1,3|Acts 13:47
+Gen	1	17	*	Gen 9:13|Job 38:12|Ps 8:1,3|Acts 13:47
 Gen	1	18	And to rule over the day and over the night, and to divide the light from the darkness: and God saw that it was good.	Ps 19:6|Jer 31:35
 Gen	1	20	Let the waters	Gen 1:22|Gen 2:19|Gen 8:17|Ps 104:24-25|Ps 148:10|Acts 17:25
 Gen	1	20	moving	1 Kgs 4:33
@@ -34,7 +34,7 @@ Gen	1	21	brought	Gen 8:17|Gen 9:7|Exod 1:7|Exod 8:3
 Gen	1	21	God saw	Gen 1:18,25,31
 Gen	1	22	And God blessed them, saying, Be fruitful, and multiply, and fill the waters in the seas, and let fowl multiply in the earth.	Gen 1:28|Gen 8:17|Gen 9:1|Gen 30:27,30|Gen 35:11|Lev 26:9|Job 40:15|Job 42:12|Ps 107:31,38|Ps 128:3|Ps 144:13-14|Prov 10:22
 Gen	1	24	Let	Gen 6:20|Gen 7:14|Gen 8:19|Job 38:39-40|Job 39:1,5,9,19|Job 40:15|Ps 50:9-10|Ps 104:18,23|Ps 148:10
-Gen	1	25	And God made the beast of the earth after his kind, and cattle after their kind, and every thing that creepeth upon the earth after his kind: and God saw that it was good.	Gen 2:19-20|Job 12:8-10|Job 26:13
+Gen	1	25	*	Gen 2:19-20|Job 12:8-10|Job 26:13
 Gen	1	26	Let us	Gen 3:22|Gen 11:7|Job 35:10|Ps 100:3|Ps 149:2|Isa 64:8|John 5:17|John 14:23|1 John 5:7
 Gen	1	26	in our	Gen 5:1|Gen 9:6|Eccl 7:29|Acts 17:26,28-29|1 Cor 11:7|2 Cor 3:18|2 Cor 4:4|Eph 4:24|Col 1:15|Col 3:10|Jas 3:9
 Gen	1	26	have dominion	Gen 9:2-4|Job 5:23|Ps 8:4-8|Ps 104:20-24|Jer 27:6|Heb 2:6-9|Jas 3:7,9
@@ -279,7 +279,7 @@ Gen	6	19	two	Gen 7:2-3,8-9,15-16|Gen 8:17|Ps 36:6
 Gen	6	20	fowls	Gen 1:20-24|Acts 10:11-12
 Gen	6	20	two	Gen 1:28|Gen 2:19|Gen 7:8-16|John 5:40
 Gen	6	21	And take thou unto thee of all food that is eaten, and thou shalt gather it to thee; and it shall be for food for thee, and for them.	Gen 1:29-30|Job 38:41|Job 40:20|Ps 35:6|Ps 104:27-28|Ps 136:25|Ps 145:16|Ps 147:9|Matt 6:26
-Gen	6	22	Thus did Noah; according to all that God commanded him, so did he.	Gen 7:5,9,16|Gen 17:23|Exod 40:16,19,21,23,25,27,32|Deut 12:32|Matt 7:24-27|John 2:5|John 15:14|Heb 11:7-8|1 John 5:3-4
+Gen	6	22	*	Gen 7:5,9,16|Gen 17:23|Exod 40:16,19,21,23,25,27,32|Deut 12:32|Matt 7:24-27|John 2:5|John 15:14|Heb 11:7-8|1 John 5:3-4
 Gen	7	1	Come	Gen 7:7,13|Job 5:19-24|Ps 91:1-10|Prov 14:26|Prov 18:10|Isa 26:20-21|Ezek 9:4-6|Zeph 2:3|Matt 24:37-39|Luke 17:26|Acts 2:39|Heb 11:7|1 Pet 3:20|2 Pet 2:5
 Gen	7	1	thee	Gen 6:9|Ps 33:18-19|Prov 10:6-7,9|Prov 11:4-8|Isa 3:10-11|Phil 2:15-16|2 Pet 2:5-9
 Gen	7	2	every clean	Gen 7:8|Gen 6:19-21|Gen 8:20|Lev 11:1-47|Deut 14:1-21|Acts 10:11-15
@@ -291,7 +291,7 @@ Gen	7	4	destroy	Gen 7:21,23|Gen 6:7,13,17|Exod 32:32-33|Job 22:16|Ps 69:28|Rev 3
 Gen	7	5	all that	Gen 6:22|Exod 39:32,42-43|Exod 40:16|Ps 119:6|Matt 3:15|Luke 8:21|John 2:5|John 8:28-29|John 13:17|Phil 2:8|Heb 5:8
 Gen	7	6	And Noah was six hundred years old when the flood of waters was upon the earth.	Gen 5:32|Gen 8:13
 Gen	7	7	And Noah went in, and his sons, and his wife, and his sons' wives with him, into the ark, because of the waters of the flood.	Gen 7:1,13-15|Gen 6:18|Prov 22:3|Matt 24:38|Luke 17:27|Heb 6:18|Heb 11:7|1 Pet 3:20|2 Pet 2:5
-Gen	7	9	There went in two and two unto Noah into the ark, the male and the female, as God had commanded Noah.	Gen 7:16|Gen 2:19|Isa 11:6-9|Isa 65:25|Jer 8:7|Acts 10:11-12|Gal 3:28|Col 3:11
+Gen	7	9	*	Gen 7:16|Gen 2:19|Isa 11:6-9|Isa 65:25|Jer 8:7|Acts 10:11-12|Gal 3:28|Col 3:11
 Gen	7	10	waters	Gen 7:4,17-20|Gen 6:17|Job 22:16|Matt 24:38-39|Luke 17:27
 Gen	7	11	all	Gen 1:7|Gen 6:17|Gen 8:2|Job 28:4|Job 38:8-11|Ps 33:7|Ps 74:15|Prov 8:28-29|Isa 24:19|Jer 5:22|Jer 51:16|Ezek 26:19|Amos 9:5-6|Matt 24:38|1 Thess 5:3
 Gen	7	11	windows	Gen 1:7|Gen 8:2|2 Kgs 7:2,19|Ps 78:23-24|Mal 3:10
@@ -299,7 +299,7 @@ Gen	7	12	forty	Gen 7:4,17|Exod 24:18|Deut 9:9,18|Deut 10:10|1 Kgs 19:8|Matt 4:2
 Gen	7	13	day	Gen 7:1,7-9|Gen 6:18|Heb 11:7|1 Pet 3:20|2 Pet 2:5
 Gen	7	13	and Shem	Gen 5:32|Gen 6:10|Gen 9:18-19|Gen 10:1-2,6,21|1 Chr 1:4-28
 Gen	7	14	They	Gen 7:2-3,8-9
-Gen	7	15	And they went in unto Noah into the ark, two and two of all flesh, wherein is the breath of life.	Gen 6:20|Isa 11:6
+Gen	7	15	*	Gen 6:20|Isa 11:6
 Gen	7	16	as	Gen 7:2-3
 Gen	7	16	the	2 Kgs 4:4-5|Deut 33:27|Ps 46:2|Ps 91:1-10|Prov 3:23|Matt 25:10|Luke 13:25|John 10:27-30|1 Pet 1:5
 Gen	7	17	And the flood was forty days upon the earth; and the waters increased, and bare up the ark, and it was lift up above the earth.	Gen 7:4,12
@@ -390,7 +390,7 @@ Gen	9	27	dwell	Isa 11:10|Hos 2:14|Mal 1:11|Acts 17:14|Rom 11:12|Rom 15:12|Eph 2:
 Gen	9	29	nine hundred and fifty years	Gen 5:5,20,27,32|Gen 11:11-25|Ps 90:10
 Gen	10	1	are the	Gen 2:4|Gen 5:1|Gen 6:9|Matt 1:1
 Gen	10	1	and unto	Gen 9:1,7,19
-Gen	10	2	The sons of Japheth; Gomer, and Magog, and Madai, and Javan, and Tubal, and Meshech, and Tiras.	Gen 10:21|1 Chr 1:5-7|Isa 66:19|Ezek 27:7,12-14,19|Ezek 38:2,6,15|Ezek 39:1|Rev 20:8
+Gen	10	2	*	Gen 10:21|1 Chr 1:5-7|Isa 66:19|Ezek 27:7,12-14,19|Ezek 38:2,6,15|Ezek 39:1|Rev 20:8
 Gen	10	4	Kittim	Num 24:24|Isa 23:1,12|Dan 11:30
 Gen	10	5	isles	Gen 10:25|Ps 72:10|Isa 24:15|Isa 40:15|Isa 41:5|Isa 42:4,10|Isa 49:1|Isa 51:5|Isa 59:18|Isa 60:9|Jer 2:10|Jer 25:22|Zeph 2:11
 Gen	10	5	after his	Gen 10:20|Gen 11:1-9
@@ -429,7 +429,7 @@ Gen	10	19	as thou comest	Gen 13:10
 Gen	10	19	Gerar	Gen 20:1|Gen 26:1
 Gen	10	19	Gaza	Judg 16:1|Jer 25:20
 Gen	10	19	Sodom	Gen 13:10-13|Gen 14:2|Gen 18:20|Gen 19:24-25|Hos 11:8
-Gen	10	20	These are the sons of Ham, after their families, after their tongues, in their countries, and in their nations.	Gen 10:6|Gen 11:1-9
+Gen	10	20	*	Gen 10:6|Gen 11:1-9
 Gen	10	21	the father	Gen 11:10-26
 Gen	10	21	Eber	Num 24:24
 Gen	10	22	children	Gen 9:26|1 Chr 1:17-27
@@ -442,12 +442,12 @@ Gen	10	25	Eber	Gen 10:21|1 Chr 1:19
 Gen	10	25	the name	Gen 11:16-19|Luke 3:35-36
 Gen	10	25	in	Gen 10:32|Deut 32:8|Acts 17:26
 Gen	10	26	And Joktan begat Almodad, and Sheleph, and Hazarmaveth, and Jerah,	1 Chr 1:20-28
-Gen	10	27	And Hadoram, and Uzal, and Diklah,	1 Chr 1:20-28
-Gen	10	28	And Obal, and Abimael, and Sheba,	Gen 25:3|1 Kgs 10:1|1 Chr 1:20-28
+Gen	10	27	*	1 Chr 1:20-28
+Gen	10	28	*	Gen 25:3|1 Kgs 10:1|1 Chr 1:20-28
 Gen	10	29	Ophir	1 Kgs 9:28|1 Kgs 22:48|1 Chr 8:18|1 Chr 9:10,13|Job 22:24|Job 28:16|Ps 45:9|Isa 13:12
 Gen	10	29	Havilah	Gen 2:11|Gen 25:18|1 Sam 15:7
 Gen	10	30	mount of the east	Num 23:7
-Gen	10	31	These are the sons of Shem, after their families, after their tongues, in their lands, after their nations.	Gen 10:5,20|Acts 17:26
+Gen	10	31	*	Gen 10:5,20|Acts 17:26
 Gen	10	32	are the	Gen 10:1,20,31|Gen 5:29-31
 Gen	10	32	nations	Gen 10:25|Gen 9:1,7,19|Acts 17:26
 Gen	11	1	was	Isa 19:18|Zeph 3:9|Acts 2:6
@@ -1467,7 +1467,7 @@ Gen	31	5	the God	Gen 31:3,13,42,53|Gen 32:9|Gen 48:15|Gen 50:17
 Gen	31	6	And ye know that with all my power I have served your father.	Gen 31:38-42|Gen 30:29|Eph 6:5-8|Col 3:22-25|Titus 2:9-10|1 Pet 2:18
 Gen	31	7	ten times	Lev 26:26|Num 14:22|Neh 4:12|Job 19:8|Isa 4:1|Zech 8:23
 Gen	31	7	God	Gen 31:29|Gen 20:6|Job 1:10|Ps 37:28|Ps 105:14-15|Isa 54:17
-Gen	31	8	If he said thus, The speckled shall be thy wages; then all the cattle bare speckled: and if he said thus, The ringstraked shall be thy hire; then bare all the cattle ringstraked.	Gen 30:32
+Gen	31	8	*	Gen 30:32
 Gen	31	9	Thus God hath taken away the cattle of your father, and given them to me.	Gen 31:1,16|Esth 8:1-2|Ps 50:10|Prov 13:22|Matt 20:15
 Gen	31	10	a dream	Gen 31:24|Gen 20:6|Gen 28:12|Num 12:6|Deut 13:1|1 Kgs 3:5
 Gen	31	10	ringstraked	Gen 30:39
@@ -2447,7 +2447,7 @@ Gen	49	15	rest	Josh 14:15|Judg 3:11|2 Sam 7:1
 Gen	49	15	bowed	Ps 81:6|Ezek 29:18|Matt 23:4
 Gen	49	16	Dan shall judge his people, as one of the tribes of Israel.	Gen 30:6|Num 10:25|Deut 33:22|Judg 13:2,24-25|Judg 15:20|Judg 18:1-2
 Gen	49	17	shall be	Judg 14:1-15|Judg 16:22-30|Judg 18:22-31|1 Chr 12:35
-Gen	49	18	I have waited for thy salvation, O LORD.	Ps 14:7|Ps 25:6|Ps 40:1|Ps 62:1,5|Ps 85:7|Ps 119:41,166,174|Ps 123:2|Ps 130:5|Isa 8:17|Isa 25:9|Isa 36:8|Isa 30:18|Isa 33:2|Lam 3:25|Mic 7:7|Matt 1:21|Mark 15:43|Luke 1:30|Luke 2:25,30|Luke 23:51|Rom 8:19,25|Gal 5:5|1 Thess 1:10
+Gen	49	18	*	Ps 14:7|Ps 25:6|Ps 40:1|Ps 62:1,5|Ps 85:7|Ps 119:41,166,174|Ps 123:2|Ps 130:5|Isa 8:17|Isa 25:9|Isa 36:8|Isa 30:18|Isa 33:2|Lam 3:25|Mic 7:7|Matt 1:21|Mark 15:43|Luke 1:30|Luke 2:25,30|Luke 23:51|Rom 8:19,25|Gal 5:5|1 Thess 1:10
 Gen	49	19	Gad, a troop shall overcome him: but he shall overcome at the last.	Gen 30:11|Gen 46:16|Num 32:1-42|Deut 33:20-21|Josh 13:8|Judg 10:1-11|1 Chr 3:18-22|1 Chr 5:11-22,26
 Gen	49	20	Out of Asher his bread shall be fat, and he shall yield royal dainties.	Gen 30:13|Gen 46:17|Deut 33:24-25|Josh 19:24-31
 Gen	49	21	Naphtali is a hind let loose: he giveth goodly words.	Gen 30:8|Gen 46:24|Deut 33:23|Josh 19:32-39|Judg 4:6,10|Judg 5:18|Ps 18:33-34|Matt 4:15-16
@@ -3081,7 +3081,7 @@ Exod	13	5	shall bring	Exod 3:8|Exod 34:11|Gen 15:18-21|Deut 7:1|Deut 12:29|Deut 
 Exod	13	5	sware	Exod 6:8|Exod 33:1|Gen 17:7-8|Gen 22:16-18|Gen 26:3|Gen 50:24|Num 14:16,30|Num 32:11
 Exod	13	5	a land	Exod 3:17
 Exod	13	5	thou shalt keep	Exod 12:25-26
-Exod	13	6	Seven days thou shalt eat unleavened bread, and in the seventh day shall be a feast to the LORD.	Exod 12:15-20|Exod 34:18|Lev 23:8
+Exod	13	6	*	Exod 12:15-20|Exod 34:18|Lev 23:8
 Exod	13	7	Unleavened bread shall be eaten seven days; and there shall no leavened bread be seen with thee, neither shall there be leaven seen with thee in all thy quarters.	Exod 12:19|Matt 16:6
 Exod	13	8	And thou shalt shew thy son in that day, saying, This is done because of that which the LORD did unto me when I came forth out of Egypt.	Exod 13:14|Exod 12:26-27|Deut 4:9-10|Ps 44:1|Ps 78:3-8|Isa 38:19|Eph 6:4
 Exod	13	9	a sign	Exod 13:16|Exod 12:14|Num 15:39|Deut 6:6,8|Deut 11:18-19|Prov 1:9|Prov 3:21|Prov 6:20-23|Prov 7:23|Song 8:6|Isa 49:16|Jer 22:24|Matt 23:5
@@ -3210,7 +3210,7 @@ Exod	15	16	still	Exod 11:7|1 Sam 2:9|1 Sam 25:37
 Exod	15	16	which thou	Exod 19:5-6|Deut 32:6,9|2 Sam 7:23|Ps 74:2|Isa 43:1-3|Isa 51:10|Jer 31:11|Acts 20:28|Titus 2:14|1 Pet 2:9|2 Pet 2:1
 Exod	15	17	plant	Ps 44:2|Ps 78:54-55|Ps 80:8|Isa 5:1-4|Jer 2:21|Jer 32:41
 Exod	15	17	mountain	Ps 78:54,68-69|Jer 31:23
-Exod	15	18	The LORD shall reign for ever and ever.	Ps 10:16|Ps 29:10|Ps 146:10|Isa 57:15|Dan 2:44|Dan 4:3|Dan 7:14,27|Matt 6:13|Rev 11:15-17
+Exod	15	18	*	Ps 10:16|Ps 29:10|Ps 146:10|Isa 57:15|Dan 2:44|Dan 4:3|Dan 7:14,27|Matt 6:13|Rev 11:15-17
 Exod	15	19	horse	Exod 14:23|Prov 21:31
 Exod	15	19	brought	Exod 14:28-29|Heb 11:29
 Exod	15	20	prophetess	Judg 4:4|1 Sam 10:5|2 Kgs 22:14|Luke 2:36|Acts 21:9|1 Cor 11:5|1 Cor 14:34
@@ -3452,7 +3452,7 @@ Exod	20	6	shewing	Deut 4:37|Deut 5:29|Deut 7:9|Jer 32:39-40|Acts 2:39|Rom 11:28-
 Exod	20	6	love me	John 14:15,21|1 John 4:19|1 John 5:3|2 John 1:6
 Exod	20	7	take	Lev 19:12|Lev 24:11-16|Deut 5:11|Ps 50:14-16|Prov 30:9|Jer 4:2|Matt 5:33-37|Matt 23:16-22|Matt 26:63-64|2 Cor 1:23|Heb 6:16-17|Jas 5:12
 Exod	20	7	guiltless	Josh 2:12,17|Josh 9:20|2 Sam 21:1-2|1 Kgs 2:9
-Exod	20	8	Remember the sabbath day, to keep it holy.	Exod 16:23-30|Exod 31:13-14|Gen 2:3|Lev 19:3|Lev 23:3|Isa 56:4-6
+Exod	20	8	*	Exod 16:23-30|Exod 31:13-14|Gen 2:3|Lev 19:3|Lev 23:3|Isa 56:4-6
 Exod	20	9	Six days shalt thou labour, and do all thy work:	Exod 23:12|Luke 13:14
 Exod	20	10	the seventh	Exod 31:13|Exod 34:21
 Exod	20	10	thou shalt	Exod 16:27-28|Num 15:32-36|Luke 23:56
@@ -3500,7 +3500,7 @@ Exod	21	8	please not	Gen 28:8|Judg 14:3|1 Sam 8:6|1 Sam 18:8
 Exod	21	8	who hath	Deut 20:7|Deut 21:11-14
 Exod	21	8	seeing	Exod 8:29|Judg 9:19|Job 6:15|Mal 2:11-15
 Exod	21	10	her food	1 Cor 7:1-6
-Exod	21	12	He that smiteth a man, so that he die, shall be surely put to death.	Exod 20:13|Gen 9:6|Lev 24:17|Num 35:16-24,30-31|Deut 19:11-13|2 Sam 12:13|Matt 26:52
+Exod	21	12	*	Exod 20:13|Gen 9:6|Lev 24:17|Num 35:16-24,30-31|Deut 19:11-13|2 Sam 12:13|Matt 26:52
 Exod	21	13	lie not	Num 35:11,22|Deut 19:4-6,11|Mic 7:2
 Exod	21	13	God	1 Sam 24:4,10,18|2 Sam 16:10|Isa 10:7
 Exod	21	13	I will appoint	Num 35:11|Deut 4:41-43|Deut 19:1-3,9|Josh 20:2-9
@@ -3518,10 +3518,10 @@ Exod	21	19	upon his staff	2 Sam 3:29|Zech 8:4
 Exod	21	20	smite	Exod 21:26-27|Deut 19:21|Prov 29:19|Isa 58:3-4
 Exod	21	20	he shall	Gen 9:6|Num 35:30-33
 Exod	21	20	punished	Gen 4:15,24|Num 35:19|Rom 13:4
-Exod	21	21	Notwithstanding, if he continue a day or two, he shall not be punished: for he is his money.	Lev 25:45-46
+Exod	21	21	*	Lev 25:45-46
 Exod	21	22	as the judges	Exod 21:30|Deut 16:18|Deut 22:18-19
 Exod	21	23	life for life	Num 35:31
-Exod	21	24	Eye for eye, tooth for tooth, hand for hand, foot for foot,	Exod 21:26-27|Lev 24:19-20|Deut 19:21|Judg 1:6-7|1 Sam 15:33|Matt 5:38-40|Matt 7:2|Luke 6:38|Rev 16:6
+Exod	21	24	*	Exod 21:26-27|Lev 24:19-20|Deut 19:21|Judg 1:6-7|1 Sam 15:33|Matt 5:38-40|Matt 7:2|Luke 6:38|Rev 16:6
 Exod	21	26	And if a man smite the eye of his servant, or the eye of his maid, that it perish; he shall let him go free for his eye's sake.	Exod 21:20|Deut 16:19|Neh 5:5|Job 31:13-15|Ps 9:12|Ps 10:14,18|Ps 72:12-14|Prov 22:22-23|Eph 6:9|Col 4:1
 Exod	21	28	the ox	Exod 21:32|Gen 9:5-6|Lev 20:15-16
 Exod	21	29	his owner also	Deut 21:1-9
@@ -4179,7 +4179,7 @@ Exod	34	1	I will	Exod 34:28|Deut 10:1-4
 Exod	34	1	the words	Ps 119:89
 Exod	34	1	which	Exod 32:19|Deut 9:15-17
 Exod	34	2	in the top	Exod 19:20,24|Exod 24:12|Deut 9:25
-Exod	34	3	And no man shall come up with thee, neither let any man be seen throughout all the mount; neither let the flocks nor herds feed before that mount.	Exod 19:12-13,21|Lev 16:17|1 Tim 2:5|Heb 12:20
+Exod	34	3	*	Exod 19:12-13,21|Lev 16:17|1 Tim 2:5|Heb 12:20
 Exod	34	5	descended	Exod 19:18|Exod 33:9|Num 11:17,25|1 Kgs 8:10-12|Luke 9:34-35
 Exod	34	5	the name	Exod 33:19|Num 14:17|Deut 32:3|Ps 102:21|Prov 18:10|Isa 1:10
 Exod	34	6	passed	Exod 33:20-23|1 Kgs 19:11
@@ -4192,7 +4192,7 @@ Exod	34	7	Keeping	Exod 20:6|Deut 5:10|Neh 1:5|Neh 9:32|Ps 86:15|Jer 32:18|Dan 9:
 Exod	34	7	forgiving	Ps 103:3|Ps 130:4|Dan 9:9|Mic 7:18|Matt 6:14-15|Matt 12:31|Matt 18:32-35|Luke 7:42,48|Acts 5:31|Acts 13:38|Rom 4:7-8|Eph 1:7|Eph 4:32|1 John 1:9
 Exod	34	7	that will by no means clear the guilty	Exod 23:7,21|Num 14:18-23|Deut 32:35|Josh 24:19|Job 10:14|Ps 9:16-17|Ps 11:5-6|Ps 58:10-11|Ps 136:10,15|Isa 45:21|Mic 6:11|Nah 1:2-3,6|Rom 2:4-9|Rom 3:19-26|Rom 9:22-23|Heb 12:29|Rev 20:15|Rev 21:8
 Exod	34	7	visiting	Exod 20:5-6
-Exod	34	8	And Moses made haste, and bowed his head toward the earth, and worshipped.	Exod 4:31|Gen 17:3|2 Chr 20:18
+Exod	34	8	*	Exod 4:31|Gen 17:3|2 Chr 20:18
 Exod	34	9	If now	Exod 33:13,17
 Exod	34	9	let my Lord	Exod 33:14-16|Matt 28:20
 Exod	34	9	stiff-necked	Exod 32:9|Exod 33:3-5|Isa 48:4
@@ -4213,9 +4213,9 @@ Exod	34	15	make	Exod 34:10,12|Exod 23:32|Deut 7:2
 Exod	34	15	whoring	Lev 17:7|Lev 20:5-6|Num 15:39|Deut 31:16|Judg 2:17|Ps 73:27|Jer 3:9|Ezra 6:9|Hos 4:12|Hos 9:1|Rev 17:1-5
 Exod	34	15	call thee	Num 25:2|1 Cor 10:27
 Exod	34	15	eat	Ps 106:28|1 Cor 8:4,7,10|1 Cor 10:20-21|Rev 2:20
-Exod	34	16	And thou take of their daughters unto thy sons, and their daughters go a whoring after their gods, and make thy sons go a whoring after their gods.	Num 25:1-2|Deut 7:3-4|1 Kgs 11:2-4|Ezra 9:2|Neh 13:23,25|2 Cor 6:14-17
-Exod	34	17	Thou shalt make thee no molten gods.	Exod 32:8|Lev 19:4|Isa 46:6-7|Jer 10:14|Acts 17:29|Acts 19:26
-Exod	34	18	The feast of unleavened bread shalt thou keep. Seven days thou shalt eat unleavened bread, as I commanded thee, in the time of the month Abib: for in the month Abib thou camest out from Egypt.	Exod 12:15-20|Exod 13:4,6-7|Exod 23:15|Lev 23:6|Deut 16:1-4|Mark 14:1|Luke 22:1|Acts 12:3
+Exod	34	16	*	Num 25:1-2|Deut 7:3-4|1 Kgs 11:2-4|Ezra 9:2|Neh 13:23,25|2 Cor 6:14-17
+Exod	34	17	*	Exod 32:8|Lev 19:4|Isa 46:6-7|Jer 10:14|Acts 17:29|Acts 19:26
+Exod	34	18	*	Exod 12:15-20|Exod 13:4,6-7|Exod 23:15|Lev 23:6|Deut 16:1-4|Mark 14:1|Luke 22:1|Acts 12:3
 Exod	34	19	openeth	Exod 13:2,12|Exod 22:29|Num 18:15-17|Ezek 44:30|Luke 2:23
 Exod	34	20	firstling	Exod 13:10|Num 18:15
 Exod	34	20	All the	Exod 13:15|Num 3:45-51
@@ -4245,7 +4245,7 @@ Exod	34	31	and Moses talked	Gen 45:3,15
 Exod	34	32	he gave	Exod 21:1|Num 15:40|1 Kgs 22:14|Matt 28:20|1 Cor 11:23|1 Cor 15:3
 Exod	34	33	a vail	Rom 10:4|2 Cor 3:13-18|2 Cor 4:4-6
 Exod	34	34	he took	2 Cor 3:16|Heb 4:16|Heb 10:19-22
-Exod	34	35	And the children of Israel saw the face of Moses, that the skin of Moses' face shone: and Moses put the vail upon his face again, until he went in to speak with him.	Exod 34:29-30|Eccl 8:1|Dan 12:3|Matt 5:16|Matt 13:43|John 5:35|Phil 2:15
+Exod	34	35	*	Exod 34:29-30|Eccl 8:1|Dan 12:3|Matt 5:16|Matt 13:43|John 5:35|Phil 2:15
 Exod	35	1	These	Exod 25:1-40|Exod 31:1-11|Exod 34:32
 Exod	35	1	do them	Matt 7:21-27|Rom 2:13|Jas 1:22
 Exod	35	2	Six days	Exod 20:9-10|Exod 23:12|Exod 31:13-16|Exod 34:21|Lev 23:3|Deut 5:12-15|Luke 13:14
@@ -4422,7 +4422,7 @@ Exod	39	43	did look	Exod 40:25|Gen 1:31|Ps 104:31
 Exod	39	43	blessed them	Gen 14:19|Lev 9:22-23|Num 6:23-27|Josh 22:6|2 Sam 6:18|1 Kgs 8:14|1 Chr 16:2|2 Chr 6:3|2 Chr 30:27|Neh 11:2|Ps 19:11
 Exod	40	2	the first month	Exod 40:17|Exod 12:1-2|Exod 13:4|Num 7:1
 Exod	40	2	tabernacle	Exod 40:6,18-19|Exod 26:1,7,30|Exod 27:21|Exod 30:36|Exod 35:11|Exod 36:18
-Exod	40	3	And thou shalt put therein the ark of the testimony, and cover the ark with the vail.	Exod 40:20-21|Exod 25:10,22|Exod 26:31,33-34|Exod 35:12|Exod 36:35-36|Exod 37:1-9|Lev 16:14|Num 4:5|Rev 11:19
+Exod	40	3	*	Exod 40:20-21|Exod 25:10,22|Exod 26:31,33-34|Exod 35:12|Exod 36:35-36|Exod 37:1-9|Lev 16:14|Num 4:5|Rev 11:19
 Exod	40	4	the table	Exod 40:22,25|Exod 25:23-30|Exod 26:35-36|Exod 37:10-24
 Exod	40	4	the things that	Lev 24:5-6,8
 Exod	40	4	the candlestick	Exod 40:24-25|Exod 25:31-39
@@ -4436,7 +4436,7 @@ Exod	40	10	sanctify	Exod 29:36-37|Lev 8:11|Isa 11:2|Isa 61:1|John 3:34|John 17:1
 Exod	40	10	most holy	Luke 1:35|1 Cor 1:30|2 Cor 5:21|Heb 7:26
 Exod	40	12	And thou shalt bring Aaron and his sons unto the door of the tabernacle of the congregation, and wash them with water.	Exod 29:1-35|Lev 8:1-13|Lev 9:1-24|Isa 11:1-5|Isa 61:1-3|Matt 3:16|Luke 1:35|John 3:34|Rom 8:3|Gal 4:4
 Exod	40	13	anoint him	Exod 28:41|Isa 61:1|John 3:34|John 17:19|Heb 10:10,29|1 John 2:20,27
-Exod	40	14	And thou shalt bring his sons, and clothe them with coats:	Isa 44:3-5|Isa 61:10|John 1:16|Rom 8:30|Rom 13:14|1 Cor 1:9,30
+Exod	40	14	*	Isa 44:3-5|Isa 61:10|John 1:16|Rom 8:30|Rom 13:14|1 Cor 1:9,30
 Exod	40	15	everlasting	Exod 12:14|Exod 30:31,33|Num 25:13|Ps 110:4|Heb 5:1-14|Heb 7:3,7,17-24|Heb 8:1-10
 Exod	40	16	according	Exod 40:17-32|Exod 23:21-22|Exod 39:42-43|Deut 4:1|Deut 12:32|Isa 8:20|Matt 28:20|1 Cor 4:2
 Exod	40	17	the first month	Exod 40:1-2|Num 7:1|Num 9:1
@@ -4464,7 +4464,7 @@ Exod	40	33	up the court	Exod 40:8|Exod 27:9-16|Num 1:50|Matt 16:8|1 Cor 12:12,28
 Exod	40	33	hanging	John 10:9|John 14:6|Eph 2:18|Heb 4:14-16
 Exod	40	33	So Moses	Exod 39:32|1 Kgs 6:9|Zech 4:9|John 4:34|John 17:4|2 Tim 4:7|Heb 3:2-5
 Exod	40	34	a cloud	Exod 13:21-22|Exod 14:19-20,24|Exod 25:8,21-22|Exod 29:43|Exod 33:9|Lev 16:2|Num 9:15-23|1 Kgs 8:10-11|2 Chr 5:13|2 Chr 7:2|Ps 18:10-12|Isa 4:5-6|Isa 6:4|Ezek 43:4-7|Hag 2:7,9|Rev 15:8|Rev 21:3,23-24
-Exod	40	35	And Moses was not able to enter into the tent of the congregation, because the cloud abode thereon, and the glory of the LORD filled the tabernacle.	Lev 16:2|1 Kgs 8:11|2 Chr 5:14|2 Chr 7:2|Isa 6:4|Rev 15:8
+Exod	40	35	*	Lev 16:2|1 Kgs 8:11|2 Chr 5:14|2 Chr 7:2|Isa 6:4|Rev 15:8
 Exod	40	36	when	Exod 13:21-22|Num 10:11-13,33-36|Num 19:17-22|Neh 9:19|Ps 78:14|Ps 105:39|1 Cor 10:1|2 Cor 5:19-20
 Exod	40	37	But if the cloud were not taken up, then they journeyed not till the day that it was taken up.	Num 9:19-22|Ps 31:15
 Exod	40	38	the cloud	Exod 13:21|Num 9:15
@@ -5201,7 +5201,7 @@ Lev	19	4	not unto	Lev 26:1|Exod 20:3-5|1 Cor 10:14|1 John 5:21
 Lev	19	4	molten gods	Exod 20:23|Exod 32:4|Exod 34:17|Deut 27:15|Hag 2:18
 Lev	19	5	a sacrifice	Lev 3:1-17|Lev 7:16|Lev 22:21|Exod 24:5|2 Chr 31:2|Ezek 45:15-17|Ezek 46:2,12|Eph 2:13-14
 Lev	19	5	ye shall	Lev 1:3|Lev 22:19,23,29
-Lev	19	6	It shall be eaten the same day ye offer it, and on the morrow: and if ought remain until the third day, it shall be burnt in the fire.	Lev 7:11-17
+Lev	19	6	*	Lev 7:11-17
 Lev	19	7	abominable	Isa 1:13|Isa 65:4|Isa 66:3|Jer 16:18
 Lev	19	7	it shall	Lev 7:18-21|Lev 22:23,25
 Lev	19	9	ye reap the harvest	Lev 23:29|Deut 24:19-21|Ruth 2:2,15
@@ -5226,22 +5226,22 @@ Lev	19	18	thou shalt	Matt 5:43|Matt 19:19|Matt 22:39-40|Mark 12:31-34|Luke 10:27
 Lev	19	19	thy cattle gender	Gen 36:24|2 Sam 13:29|2 Sam 18:9|1 Kgs 1:33|Ezra 2:66
 Lev	19	19	mingled	Deut 22:9-11|Matt 9:16-17|Rom 11:6|2 Cor 6:14-17|Gal 3:9-11
 Lev	19	20	they shall	Exod 21:20-21|Deut 22:23-24
-Lev	19	21	And he shall bring his trespass offering unto the LORD, unto the door of the tabernacle of the congregation, even a ram for a trespass offering.	Lev 5:1-6
+Lev	19	21	*	Lev 5:1-6
 Lev	19	22	and the sin	Lev 4:20,26
 Lev	19	23	And when	Lev 14:34
 Lev	19	23	uncircumcised	Lev 12:3|Lev 22:27|Exod 6:12,30|Exod 22:29-30|Jer 6:10|Jer 9:25-26|Acts 7:51
 Lev	19	24	all the	Num 18:12-13|Deut 12:17-18|Deut 14:28-29|Deut 18:4|Prov 3:9
-Lev	19	25	And in the fifth year shall ye eat of the fruit thereof, that it may yield unto you the increase thereof: I am the LORD your God.	Lev 26:3-4|Prov 3:9-10|Eccl 11:1-2|Hag 1:4-6,9-11|Hag 2:18-19|Mal 3:8-10
+Lev	19	25	*	Lev 26:3-4|Prov 3:9-10|Eccl 11:1-2|Hag 1:4-6,9-11|Hag 2:18-19|Mal 3:8-10
 Lev	19	26	with the blood	Lev 3:17|Lev 7:26|Lev 17:10-14|Deut 12:23
 Lev	19	26	use	Exod 7:11|Exod 8:7|1 Sam 15:23|Jer 10:2|Dan 2:10|Mal 3:5
 Lev	19	26	nor	Deut 18:10-14|2 Kgs 17:17|2 Kgs 21:6|2 Chr 33:6
-Lev	19	27	Ye shall not round the corners of your heads, neither shalt thou mar the corners of thy beard.	Lev 21:5|Isa 15:2|Jer 16:6|Jer 48:37|Ezek 7:18|Ezek 44:20
+Lev	19	27	*	Lev 21:5|Isa 15:2|Jer 16:6|Jer 48:37|Ezek 7:18|Ezek 44:20
 Lev	19	28	cuttings	Lev 21:5|Deut 14:1|1 Kgs 18:28|Jer 16:6|Jer 48:37|Mark 5:5
 Lev	19	28	print	Rev 13:16-17|Rev 14:9,11|Rev 15:2|Rev 16:2|Rev 19:20|Rev 20:4
 Lev	19	29	to cause	Lev 21:7|Deut 23:17|Hos 4:12-14|1 Cor 6:15
 Lev	19	30	keep	Lev 19:3|Lev 26:2
 Lev	19	30	reverence	Lev 10:3|Lev 15:31|Lev 16:2|Gen 28:16-17|2 Chr 33:7|2 Chr 36:14|Ps 89:7|Eccl 5:1|Ezek 9:6|Matt 21:13|John 2:15-16|2 Cor 6:16|1 Pet 4:17
-Lev	19	31	Regard not them that have familiar spirits, neither seek after wizards, to be defiled by them: I am the LORD your God.	Lev 19:26|Lev 20:6-7,27|Exod 22:18|Deut 18:10-14|1 Sam 28:3,7-9|2 Kgs 17:17|2 Kgs 21:6|1 Chr 10:13|2 Chr 33:6|Isa 8:19|Isa 29:4|Isa 47:13|Acts 8:11|Acts 13:6-8|Acts 16:16-18|Acts 19:19-20|Gal 5:20|Rev 21:8
+Lev	19	31	*	Lev 19:26|Lev 20:6-7,27|Exod 22:18|Deut 18:10-14|1 Sam 28:3,7-9|2 Kgs 17:17|2 Kgs 21:6|1 Chr 10:13|2 Chr 33:6|Isa 8:19|Isa 29:4|Isa 47:13|Acts 8:11|Acts 13:6-8|Acts 16:16-18|Acts 19:19-20|Gal 5:20|Rev 21:8
 Lev	19	32	Thou shalt rise up before the hoary head, and honour the face of the old man, and fear thy God: I am the LORD.	Lev 19:14|1 Kgs 2:19|Job 32:4,6|Prov 16:31|Prov 20:29|Isa 3:5|Lam 5:12|Rom 13:7|1 Tim 5:1|1 Pet 2:17
 Lev	19	33	And if	Exod 22:21|Exod 23:9|Deut 10:18-19|Deut 24:14|Mal 3:5
 Lev	19	33	vex him	Jer 7:6|Ezek 22:7,29
@@ -6628,7 +6628,7 @@ Num	20	22	Kadesh	Num 20:1,14,16|Num 13:26|Num 33:36-37|Ezek 47:19|Ezek 48:28
 Num	20	24	gathered	Num 27:13|Num 31:2|Gen 15:15|Gen 25:8,17|Gen 35:29|Gen 49:29,33|Deut 32:50|Judg 2:10|2 Chr 34:28
 Num	20	24	because ye	Num 20:11-12
 Num	20	24	word	Num 4:27|Deut 32:50
-Num	20	25	Take Aaron and Eleazar his son, and bring them up unto mount Hor:	Num 33:38-39
+Num	20	25	*	Num 33:38-39
 Num	20	26	And strip Aaron of his garments, and put them upon Eleazar his son: and Aaron shall be gathered unto his people, and shall die there.	Exod 29:29-30|Isa 22:21-22|Heb 7:11,23-24
 Num	20	28	Moses	Num 20:26|Num 33:38-49|Exod 29:29-30
 Num	20	28	put them	Num 27:16-23|Deut 31:7-8|Deut 34:9|1 Chr 22:11-12,17|1 Chr 28:5-9|Acts 20:25-29|2 Pet 1:15
@@ -7630,7 +7630,7 @@ Deut	6	2	thy days	Deut 4:40|Deut 5:16,33|Deut 22:7|Prov 3:1-2,16|1 Pet 3:10-11
 Deut	6	3	and observe	Deut 4:6|Deut 5:32|Eccl 8:12|Isa 3:10
 Deut	6	3	that ye may	Gen 12:2|Gen 13:16|Gen 15:5|Gen 22:17|Gen 26:4|Gen 28:14|Exod 1:7|Acts 7:17
 Deut	6	3	in the land	Exod 3:8
-Deut	6	4	Hear, O Israel: The LORD our God is one LORD:	Deut 4:35-36|Deut 5:6|1 Kgs 18:21|2 Kgs 19:5|1 Chr 29:10|Isa 42:8|Isa 44:6,8|Isa 45:5-6|Jer 10:10-11|Mark 12:29-32|John 17:3|1 Cor 8:4-6|1 Tim 2:5
+Deut	6	4	*	Deut 4:35-36|Deut 5:6|1 Kgs 18:21|2 Kgs 19:5|1 Chr 29:10|Isa 42:8|Isa 44:6,8|Isa 45:5-6|Jer 10:10-11|Mark 12:29-32|John 17:3|1 Cor 8:4-6|1 Tim 2:5
 Deut	6	5	thou shalt	Deut 10:12|Deut 11:13|Deut 30:6|Matt 22:37|Mark 12:30,33|Luke 10:27|1 John 5:3
 Deut	6	5	God with all	Deut 4:29|2 Kgs 23:25|Matt 10:37|John 14:20-21|2 Cor 5:14-15
 Deut	6	6	shall be	Deut 11:18|Deut 32:46|Ps 37:31|Ps 40:8|Ps 119:11,98|Prov 2:10-11|Prov 3:1-3,5|Prov 7:3|Isa 51:7|Jer 31:33|Luke 2:51|Luke 8:15|2 Cor 3:3|Col 3:16|2 John 1:2
@@ -8036,9 +8036,9 @@ Deut	14	28	the end	Deut 14:22|Deut 26:12-15|Amos 4:4
 Deut	14	29	he hath	Deut 14:27|Deut 12:12
 Deut	14	29	the stranger	Deut 16:11,14|Deut 24:19-21|Deut 26:12-13|Exod 22:21-24|Lev 19:34|Job 31:16-22|Luke 14:12-14|Heb 13:2|Jas 1:27
 Deut	14	29	that the Lord	Deut 15:10|Ps 41:1|Prov 3:9-10|Prov 11:24|Prov 19:17|Isa 58:7-12|Mal 3:10-11|Luke 6:35|Luke 11:41|2 Cor 9:6-11
-Deut	15	1	At the end of every seven years thou shalt make a release.	Deut 31:10|Exod 21:2|Exod 23:10-11|Lev 25:2-4|Isa 61:1-3|Jer 36:8-18|Luke 4:18-19
+Deut	15	1	*	Deut 31:10|Exod 21:2|Exod 23:10-11|Lev 25:2-4|Isa 61:1-3|Jer 36:8-18|Luke 4:18-19
 Deut	15	2	exact it	Neh 5:7-11|Isa 58:3|Amos 8:4-6|Matt 6:12,14-15|Matt 18:25-35|Luke 6:34-38|Luke 7:42|Jas 2:13
-Deut	15	3	Of a foreigner thou mayest exact it again: but that which is thine with thy brother thine hand shall release;	Deut 23:20|Exod 22:25|Matt 17:25-26|John 8:35|1 Cor 6:6-7|Gal 6:10
+Deut	15	3	*	Deut 23:20|Exod 22:25|Matt 17:25-26|John 8:35|1 Cor 6:6-7|Gal 6:10
 Deut	15	4	greatly bless	Deut 14:29|Deut 28:1-8,11|Prov 11:24-25|Prov 14:21|Prov 28:27|Isa 58:10-11
 Deut	15	5	Only if thou carefully hearken unto the voice of the LORD thy God, to observe to do all these commandments which I command thee this day.	Deut 4:9|Deut 11:13-15|Deut 28:1-15|Lev 26:3-14|Josh 1:7|Ps 19:11|Isa 1:19-20|Phil 1:27
 Deut	15	6	thou shalt lend	Deut 28:12,44|Ps 37:21,26|Ps 112:5|Prov 22:7|Luke 6:35
@@ -8061,7 +8061,7 @@ Deut	15	17	for ever	Lev 25:39-42|1 Sam 1:22
 Deut	15	18	a double	Isa 16:14|Isa 21:16|Luke 17:7-8
 Deut	15	19	the firstling	Exod 13:2,12|Exod 34:19|Lev 27:26|Num 3:13|Num 18:17|Rom 8:29|Heb 12:23
 Deut	15	19	thou shalt do	Deut 12:5-7,17|Deut 14:23|Deut 16:11,14|Num 18:15
-Deut	15	20	Thou shalt eat it before the LORD thy God year by year in the place which the LORD shall choose, thou and thy household.	Deut 12:5-7,17
+Deut	15	20	*	Deut 12:5-7,17
 Deut	15	21	And if there be any blemish therein, as if it be lame, or blind, or have any ill blemish, thou shalt not sacrifice it unto the LORD thy God.	Deut 17:1|Lev 22:20,24|Mal 1:7-8
 Deut	15	22	the unclean	Deut 12:15,21-22
 Deut	15	23	Only thou shalt not eat the blood thereof; thou shalt pour it upon the ground as water.	Deut 12:16,23|Lev 7:26|1 Sam 14:32|Ezek 33:25
@@ -8490,7 +8490,7 @@ Deut	28	1	will set	Deut 26:19|Ps 91:14|Ps 148:14|Luke 9:48|Rom 2:7
 Deut	28	2	come on thee	Deut 28:15,45|Zech 1:6|1 Tim 4:8
 Deut	28	3	in the city	Ps 107:36-37|Ps 128:1-5|Ps 144:12-15|Isa 65:21-23|Zech 8:3-5
 Deut	28	3	in the field	Gen 26:12|Gen 39:5|Amos 9:13-14|Hag 2:19|Mal 3:10-11
-Deut	28	4	Blessed shall be the fruit of thy body, and the fruit of thy ground, and the fruit of thy cattle, the increase of thy kine, and the flocks of thy sheep.	Deut 28:11|Deut 7:13|Gen 22:17|Gen 49:25|Lev 26:9|Ps 107:38|Ps 127:3|Ps 128:3|Prov 10:22|Prov 13:22|Prov 20:7|1 Tim 4:8
+Deut	28	4	*	Deut 28:11|Deut 7:13|Gen 22:17|Gen 49:25|Lev 26:9|Ps 107:38|Ps 127:3|Ps 128:3|Prov 10:22|Prov 13:22|Prov 20:7|1 Tim 4:8
 Deut	28	6	Blessed shalt thou be when thou comest in, and blessed shalt thou be when thou goest out.	Deut 31:2|Num 27:17|2 Sam 3:25|2 Chr 1:10|Ps 121:8
 Deut	28	7	shall cause	Deut 28:25|Deut 32:30|Lev 26:7-8|2 Sam 22:38-41|Ps 89:23
 Deut	28	7	flee before	Josh 8:22|Josh 10:10-11,42|1 Sam 7:3-4,10-11|2 Chr 14:2-6,9-15|2 Chr 19:4|2 Chr 20:22-25|2 Chr 31:20-21|2 Chr 32:21-22
@@ -8515,7 +8515,7 @@ Deut	28	15	if thou wilt	Lev 26:14-46|Lam 2:17|Dan 9:11-13|Mal 2:2|Rom 2:8-9
 Deut	28	15	all these curses	Deut 28:2|Deut 27:15-26|Deut 29:20|Isa 3:11|Gal 3:10
 Deut	28	16	in the city	Deut 28:3-14|Prov 3:33|Isa 24:6-12|Isa 43:28|Jer 9:11|Jer 26:6|Jer 44:22|Lam 1:1|Lam 2:11-22|Lam 4:1-13|Mal 2:2|Mal 4:6
 Deut	28	16	in the field	Deut 28:55|Gen 3:17-18|Gen 4:11-12|Gen 5:29|Gen 8:21-22|1 Kgs 17:1,5,12|Jer 14:2-5,18|Lam 5:10|Joel 1:4,8-18|Joel 2:3|Amos 4:6-9|Hag 1:9-11|Hag 2:16-17|Mal 3:9-12
-Deut	28	17	Cursed shall be thy basket and thy store.	Deut 28:5|Ps 69:22|Prov 1:32|Hag 1:6|Zech 5:3-4|Mal 2:2|Luke 16:25
+Deut	28	17	*	Deut 28:5|Ps 69:22|Prov 1:32|Hag 1:6|Zech 5:3-4|Mal 2:2|Luke 16:25
 Deut	28	18	the fruit of thy body	Deut 28:4|Deut 5:9|Job 18:16-19|Ps 109:9-15|Lam 2:11-12,20|Hos 9:11-14|Mal 2:3|Luke 23:29-30
 Deut	28	18	thy land	Deut 28:16|Lev 26:19-20,26|Hab 3:17
 Deut	28	19	Cursed shalt thou be when thou comest in, and cursed shalt thou be when thou goest out.	Deut 28:6|Judg 5:6-7|2 Chr 15:5
@@ -8555,8 +8555,8 @@ Deut	28	39	for the worms	Joel 1:4-7|Joel 2:2-4|Jonah 4:7
 Deut	28	40	anoint thyself	Ps 23:5|Ps 104:15|Mic 6:15
 Deut	28	41	for	Deut 28:32|2 Kgs 24:14|Lam 1:5
 Deut	28	42	thy trees	Deut 28:38-39|Amos 7:1-2
-Deut	28	43	The stranger that is within thee shall get up above thee very high; and thou shalt come down very low.	Judg 2:3,11-15|Judg 4:2-3|Judg 10:7-10|Judg 14:4|Judg 15:11-12|1 Sam 13:3-7,19-23|2 Kgs 17:20,23|2 Kgs 24:14-16|John 18:31|John 19:15
-Deut	28	44	He shall lend to thee, and thou shalt not lend to him: he shall be the head, and thou shalt be the tail.	Deut 28:12-13|Lam 1:5
+Deut	28	43	*	Judg 2:3,11-15|Judg 4:2-3|Judg 10:7-10|Judg 14:4|Judg 15:11-12|1 Sam 13:3-7,19-23|2 Kgs 17:20,23|2 Kgs 24:14-16|John 18:31|John 19:15
+Deut	28	44	*	Deut 28:12-13|Lam 1:5
 Deut	28	45	Moreover	Deut 28:5,15|Deut 29:20-21|Lev 26:28|2 Kgs 17:20|Prov 13:21|Isa 1:20|Isa 65:14-15|Jer 24:9-10|Lam 2:15-17|Ezek 7:15|Ezek 14:21
 Deut	28	45	because	Deut 11:27-28|Ps 119:21|Jer 7:22-25
 Deut	28	46	a sign	Deut 28:37,59|Deut 29:20,28|Isa 8:18|Jer 19:8|Jer 25:18|Ezek 14:8|Ezek 23:32-33|Ezek 36:20|1 Cor 10:11
@@ -8751,7 +8751,7 @@ Deut	31	29	corrupt yourselves	Deut 32:5|Judg 2:19|Isa 1:4|Hos 9:9|Acts 20:30|2 T
 Deut	31	29	and evil	Deut 28:15-68|Deut 29:18-28|Lev 26:14-46|2 Chr 34:24|Luke 19:42-44|Luke 21:24
 Deut	31	29	the latter days	Deut 4:30|Gen 49:1|Job 19:25|Ezek 38:8|1 Tim 4:1|2 Tim 3:1|Heb 1:2|2 Pet 3:3
 Deut	31	30	And Moses spake in the ears of all the congregation of Israel the words of this song, until they were ended.	Deut 4:5|John 12:49|Acts 20:27|Heb 3:2,5
-Deut	32	1	Give ear, O ye heavens, and I will speak; and hear, O earth, the words of my mouth.	Deut 4:26|Deut 30:19|Deut 31:28|Ps 49:1|Isa 1:2|Jer 2:12|Jer 6:19|Jer 22:29
+Deut	32	1	*	Deut 4:26|Deut 30:19|Deut 31:28|Ps 49:1|Isa 1:2|Jer 2:12|Jer 6:19|Jer 22:29
 Deut	32	2	drop	2 Sam 23:4|Job 29:22-23|Ps 72:6|Isa 55:10-11|Hos 6:4|Hos 14:5|1 Cor 3:6-8|Heb 6:7
 Deut	32	2	as the showers	Mic 5:7|Zech 10:1
 Deut	32	3	Because	Exod 3:13-16|Exod 6:3|Exod 20:24|Exod 34:5-7|Ps 29:1-2|Ps 89:16-18|Ps 105:1-5|Ps 145:1-10|Jer 10:6|Jer 23:6|Matt 1:23|John 17:6,26
@@ -8872,7 +8872,7 @@ Deut	32	50	as Aaron	Num 20:24-29|Num 33:38
 Deut	32	51	ye trespassed	Deut 3:23-27|Num 20:11-12,24|Num 27:14
 Deut	32	51	Meribah-Kadesh	Num 20:13-14
 Deut	32	51	because ye	Lev 10:3|1 Kgs 13:21-26|Isa 8:13|1 Pet 4:17
-Deut	32	52	Yet thou shalt see the land before thee; but thou shalt not go thither unto the land which I give the children of Israel.	Deut 32:49|Deut 34:1-4|Num 27:12|Heb 11:13,39
+Deut	32	52	*	Deut 32:49|Deut 34:1-4|Num 27:12|Heb 11:13,39
 Deut	33	1	the blessing	Gen 27:4,27-29|Gen 49:1,28|Luke 24:50-51|John 14:27|John 16:33
 Deut	33	1	the man	Josh 14:6|Judg 13:6|1 Sam 2:27|1 Sam 9:6-7|1 Kgs 13:1,6|Ps 90:1|1 Tim 6:11|2 Tim 3:17|2 Pet 1:21
 Deut	33	2	came from Sinai	Exod 19:18-20|Judg 5:4-5|Hab 3:3
@@ -9633,7 +9633,7 @@ Josh	15	3	Maaleh-acrabbim	Num 34:4|Judg 1:36
 Josh	15	3	Zin	Gen 14:7|Num 20:1|Num 32:8
 Josh	15	4	Azmon	Num 34:5
 Josh	15	4	river	Josh 13:3|Exod 23:31
-Josh	15	5	And the east border was the salt sea, even unto the end of Jordan. And their border in the north quarter was from the bay of the sea at the uttermost part of Jordan:	Num 34:12
+Josh	15	5	*	Num 34:12
 Josh	15	6	Beth-hogla	Josh 18:19-20
 Josh	15	6	the stone	Josh 18:17
 Josh	15	7	Debir	Josh 15:15|Josh 10:38-39
@@ -9653,7 +9653,7 @@ Josh	15	11	mount Baalah	Josh 19:44
 Josh	15	12	the great sea	Josh 15:47|Num 34:6-7|Deut 11:24|Ezek 47:20
 Josh	15	13	Caleb	Josh 14:6-15|Num 13:30|Num 14:23-24|Deut 1:34-36
 Josh	15	13	the city of Arba	Josh 14:15
-Josh	15	14	And Caleb drove thence the three sons of Anak, Sheshai, and Ahiman, and Talmai, the children of Anak.	Josh 10:36-37|Josh 11:21|Num 13:22-23|Judg 1:10,20
+Josh	15	14	*	Josh 10:36-37|Josh 11:21|Num 13:22-23|Judg 1:10,20
 Josh	15	15	And he went up thence to the inhabitants of Debir: and the name of Debir before was Kirjathsepher.	Josh 10:3,38|Judg 1:11-13
 Josh	15	16	And Caleb said, He that smiteth Kirjathsepher, and taketh it, to him will I give Achsah my daughter to wife.	Judg 1:6,12-13
 Josh	15	17	Othniel	Judg 1:13|Judg 3:9,11
@@ -9662,7 +9662,7 @@ Josh	15	17	Achsah	1 Chr 2:49
 Josh	15	18	she lighted	Gen 24:64|1 Sam 25:23
 Josh	15	19	Give me	Judg 1:14-15
 Josh	15	19	a blessing	Gen 33:11|Deut 33:7|1 Sam 25:27|2 Cor 9:5
-Josh	15	20	This is the inheritance of the tribe of the children of Judah according to their families.	Gen 49:8-12|Deut 33:7
+Josh	15	20	*	Gen 49:8-12|Deut 33:7
 Josh	15	21	Kabzeel	Neh 11:25
 Josh	15	21	Eder	Gen 35:21
 Josh	15	23	Kedesh	Josh 12:22|Num 33:37|Deut 1:19
@@ -13639,7 +13639,7 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 2 Sam	19	29	Why speakest	Job 19:16-17|Prov 18:13|Acts 18:15
 2 Sam	19	29	Thou	Deut 19:17-19|Ps 82:2|Ps 101:5
 2 Sam	19	30	Yea	2 Sam 1:26|Acts 20:24|Phil 1:20
-2 Sam	19	31	And Barzillai the Gileadite came down from Rogelim, and went over Jordan with the king, to conduct him over Jordan.	1 Kgs 2:7|Ezra 2:61|Neh 7:63
+2 Sam	19	31	*	1 Kgs 2:7|Ezra 2:61|Neh 7:63
 2 Sam	19	32	fourscore	Gen 5:27|Gen 9:29|Gen 25:7|Gen 47:28|Gen 50:26|Deut 34:7|Ps 90:3-10|Prov 16:31
 2 Sam	19	32	provided	2 Sam 17:27
 2 Sam	19	32	for he was	1 Sam 25:2|Job 1:3
@@ -13889,7 +13889,7 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 2 Sam	23	1	raised	2 Sam 7:8-9|Ps 78:70
 2 Sam	23	1	the anointed	1 Sam 2:10|1 Sam 16:12-13|Ps 2:6|Ps 89:20
 2 Sam	23	1	sweet psalmist	1 Chr 16:4-5,7,9|Amos 6:5|Luke 20:42|Luke 24:44|Eph 5:19-20|Col 3:16|Jas 5:13
-2 Sam	23	2	The Spirit of the LORD spake by me, and his word was in my tongue.	Matt 22:43|Mark 12:36|Acts 2:25-31|Heb 3:7-8|2 Pet 1:21
+2 Sam	23	2	*	Matt 22:43|Mark 12:36|Acts 2:25-31|Heb 3:7-8|2 Pet 1:21
 2 Sam	23	3	God	Gen 33:20|Exod 3:15|Exod 19:5-6|Exod 20:2
 2 Sam	23	3	the Rock	2 Sam 22:2,32|Deut 32:4,30-31|Ps 42:9
 2 Sam	23	3	He that ruleth	Ps 110:2
@@ -14114,7 +14114,7 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 1 Kgs	1	42	a valiant	1 Kgs 22:18|2 Sam 18:27|2 Kgs 9:22|Isa 57:21|1 Thess 5:2-3
 1 Kgs	1	45	the city	1 Kgs 1:40|1 Sam 4:5|Ezra 3:13
 1 Kgs	1	45	This is	1 Kgs 14:6|1 Sam 28:14|Dan 5:26-28
-1 Kgs	1	46	And also Solomon sitteth on the throne of the kingdom.	1 Kgs 1:13|1 Chr 29:23|Ps 132:11|Hag 2:22
+1 Kgs	1	46	*	1 Kgs 1:13|1 Chr 29:23|Ps 132:11|Hag 2:22
 1 Kgs	1	47	bless	Exod 12:32|2 Sam 8:10|2 Sam 21:3|Ezra 6:10|Ps 20:1-4
 1 Kgs	1	47	God	1 Kgs 1:37|Luke 19:38
 1 Kgs	1	47	bowed	Gen 47:31|Heb 11:21
@@ -17946,7 +17946,7 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 1 Chr	16	22	prophets	Gen 20:7|Gen 27:39-40|Gen 48:19-20|Gen 49:8-10
 1 Chr	16	23	Sing	1 Chr 16:9|Ps 96:1-13|Exod 15:21|Ps 30:4|Isa 12:5
 1 Chr	16	23	shew forth	Ps 40:10|Ps 71:15|Isa 51:6-8
-1 Chr	16	24	Declare his glory among the heathen; his marvellous works among all nations.	2 Kgs 19:19|Ps 22:27|Isa 12:2-6|Dan 4:1-3
+1 Chr	16	24	*	2 Kgs 19:19|Ps 22:27|Isa 12:2-6|Dan 4:1-3
 1 Chr	16	25	great	Ps 89:7|Ps 144:3-6|Isa 40:12-17|Rev 15:3-4
 1 Chr	16	25	he also	Exod 15:11|Ps 66:3-5|Ps 76:7|Jer 5:22|Jer 10:6-10|Rev 15:4
 1 Chr	16	26	all the gods	Lev 19:4|Ps 115:4-8|Isa 44:9-20|Jer 10:10-14|Acts 19:26|1 Cor 8:4
@@ -20588,7 +20588,7 @@ Ezra	2	65	two hundred	Exod 15:20-21|2 Sam 19:35|Neh 7:67|Ps 68:25|Ps 148:12-13|E
 Ezra	2	68	offered freely	Exod 35:5-19,29|Exod 36:3|Num 7:3-89|1 Chr 29:5-17|Neh 7:70-73|Ps 110:3|Luke 21:1-4|2 Cor 8:3,12|2 Cor 9:7
 Ezra	2	68	in his place	Ezra 3:3|1 Chr 21:18|1 Chr 22:1|2 Chr 3:1
 Ezra	2	69	the treasure	Ezra 8:25-34|1 Kgs 7:51|1 Chr 22:14|1 Chr 26:20-28|Neh 7:71-72
-Ezra	2	70	So the priests, and the Levites, and some of the people, and the singers, and the porters, and the Nethinims, dwelt in their cities, and all Israel in their cities.	Ezra 6:16-17|1 Chr 11:2|Neh 7:73|Neh 11:3-36
+Ezra	2	70	*	Ezra 6:16-17|1 Chr 11:2|Neh 7:73|Neh 11:3-36
 Ezra	3	1	the seventh	Exod 23:14-17|Lev 16:29|Lev 23:24,27-44|Num 29:1-40|Neh 8:2,14
 Ezra	3	1	as one	Judg 20:1|Neh 8:1|Zeph 3:9|Acts 2:46|Acts 4:32|1 Cor 1:10
 Ezra	3	2	Jeshua	Hag 1:1,12,14|Hag 2:2-4|Zech 3:1,8|Zech 6:11
@@ -21635,7 +21635,7 @@ Neh	10	14	Binnui	Ezra 2:10
 Neh	10	15	Azgad	Neh 7:16-17|Ezra 2:11-12|Ezra 8:11-12|Ezra 10:28
 Neh	10	16	Bigvai	Neh 7:19-21|Ezra 2:14-16|Ezra 8:14
 Neh	10	18	Hashum	Neh 7:22-73|Ezra 2:17-70
-Neh	10	25	Rehum, Hashabnah, Maaseiah,	Neh 3:17-32
+Neh	10	25	*	Neh 3:17-32
 Neh	10	28	the rest	Neh 7:72-73|Ezra 2:36-43,70
 Neh	10	28	all they	Neh 9:2|Neh 13:3|Lev 20:24|Ezra 9:1-2|Ezra 10:11-19|2 Cor 6:14-17
 Neh	10	28	unto the law	Rom 1:1
@@ -23707,7 +23707,7 @@ Job	33	2	I	Job 3:1|Ps 78:2|Matt 5:2
 Job	33	2	mouth	Job 31:30
 Job	33	3	the	Job 27:4|Prov 8:7-8|1 Thess 2:3-4
 Job	33	3	my lips	Job 15:2|Job 36:3-4|Job 38:2|Ps 37:30-31|Prov 15:2,7|Prov 20:15
-Job	33	4	The Spirit of God hath made me, and the breath of the Almighty hath given me life.	Job 10:12|Job 32:8|Gen 2:7|Ps 33:6|Rom 8:2|1 Cor 15:45
+Job	33	4	*	Job 10:12|Job 32:8|Gen 2:7|Ps 33:6|Rom 8:2|1 Cor 15:45
 Job	33	5	If	Job 33:32-33|Job 32:1,12
 Job	33	5	set	Job 23:4-5|Job 32:14|Ps 50:21
 Job	33	5	stand	Acts 10:26
@@ -24113,7 +24113,7 @@ Job	40	14	that	Ps 44:3,6|Isa 40:29|Rom 5:6|Eph 2:4-9
 Job	40	15	which	Gen 1:24-26
 Job	40	15	he	Job 40:20|Job 39:8|Ps 104:14
 Job	40	17	the	Job 41:23
-Job	40	18	His bones are as strong pieces of brass; his bones are like bars of iron.	Job 7:12|Isa 48:4
+Job	40	18	*	Job 7:12|Isa 48:4
 Job	40	19	the chief	Job 26:13|Ps 104:24
 Job	40	19	he that	Ps 7:12|Isa 27:1
 Job	40	20	the mountains	Job 40:15|Ps 147:8-9
@@ -24416,7 +24416,7 @@ Ps	8	5	hast	Ps 21:3-5|Ps 45:1-3,6|John 13:31-32|Eph 1:21|Phil 2:9-11|Heb 2:9|1 P
 Ps	8	6	madest	Gen 1:26,28|Gen 9:2|Matt 28:18|Heb 1:2
 Ps	8	6	put	Ps 110:1|1 Cor 15:24-27|Eph 1:22|Heb 2:8|1 Pet 3:22
 Ps	8	8	The fowl	Ps 148:10|Gen 1:20-25|Job 38:39-41|Job 39:1-30|Job 40:15-24|Job 41:1-34
-Ps	8	9	O LORD our Lord, how excellent is thy name in all the earth!	Ps 8:1|Ps 104:24|Deut 33:26|Job 11:7
+Ps	8	9	*	Ps 8:1|Ps 104:24|Deut 33:26|Job 11:7
 Ps	9	1	praise	Ps 7:17|Ps 34:1-4|Ps 103:1-2|Ps 145:1-3|Ps 146:1-2|1 Chr 29:10-13|Isa 12:1|Heb 13:15|Rev 5:9-14
 Ps	9	1	with my	Ps 86:12|Ps 111:1|Ps 138:1|Luke 10:27
 Ps	9	1	shew	Ps 9:14|Ps 51:15|Ps 106:2|1 Chr 16:12,24|Isa 43:21|Isa 60:6|Rev 15:3
@@ -24773,13 +24773,13 @@ Ps	18	35	right	Ps 17:7|Ps 45:3
 Ps	18	35	gentleness	Ps 45:4|Isa 40:11|Isa 22:3|2 Cor 10:1|Gal 5:22-23|Jas 3:17-18
 Ps	18	36	enlarged	Ps 4:1|Job 18:7|Job 36:16|Luke 12:50|Luke 24:46-48
 Ps	18	36	feet	2 Sam 22:37|Prov 4:12
-Ps	18	37	I have pursued mine enemies, and overtaken them: neither did I turn again till they were consumed.	Ps 3:7|Ps 9:3|Ps 35:2,5|Ps 118:11-12|Num 24:17-19|Isa 53:10-12|Isa 63:1-6|Rev 6:2|Rev 19:19-20
-Ps	18	38	I have wounded them that they were not able to rise: they are fallen under my feet.	1 Sam 17:49-51|1 Sam 23:5|1 Sam 30:17|2 Sam 5:1-25|2 Sam 8:1-18|2 Sam 10:1-19|2 Sam 18:7-8|2 Sam 21:15-22|2 Sam 22:39
+Ps	18	37	*	Ps 3:7|Ps 9:3|Ps 35:2,5|Ps 118:11-12|Num 24:17-19|Isa 53:10-12|Isa 63:1-6|Rev 6:2|Rev 19:19-20
+Ps	18	38	*	1 Sam 17:49-51|1 Sam 23:5|1 Sam 30:17|2 Sam 5:1-25|2 Sam 8:1-18|2 Sam 10:1-19|2 Sam 18:7-8|2 Sam 21:15-22|2 Sam 22:39
 Ps	18	39	girded	Ps 18:32|Ezek 30:24-25
 Ps	18	39	subdued	Ps 66:3|2 Sam 22:40|1 Chr 22:18|Isa 45:14|1 Cor 15:25-28|Eph 1:22|Phil 3:21
 Ps	18	39	necks	Lam 5:5
 Ps	18	39	that	Ps 34:21|2 Sam 22:41|Prov 8:36|John 15:23
-Ps	18	41	They cried, but there was none to save them: even unto the LORD, but he answered them not.	2 Sam 22:42-43|Job 35:12-13|Prov 1:28|Isa 1:15|Isa 59:1-2|Jer 11:11|Jer 14:12|Ezek 8:18|Hos 7:14|Mic 3:4|Zech 7:13|Luke 13:25
+Ps	18	41	*	2 Sam 22:42-43|Job 35:12-13|Prov 1:28|Isa 1:15|Isa 59:1-2|Jer 11:11|Jer 14:12|Ezek 8:18|Hos 7:14|Mic 3:4|Zech 7:13|Luke 13:25
 Ps	18	42	beat	Ps 50:22|2 Kgs 13:7|Isa 41:2,15-16
 Ps	18	42	cast	Isa 10:6|Isa 25:10|Zech 10:5|Mal 4:3
 Ps	18	43	from	2 Sam 2:9-10|2 Sam 3:1|2 Sam 5:1-7|Acts 5:31
@@ -25153,7 +25153,7 @@ Ps	28	4	render	Ezra 9:13
 Ps	28	5	Because	Ps 10:5|Ps 92:4-6|Ps 104:24|Ps 111:2-4|Job 34:26-27|Isa 5:12|Isa 22:11|Isa 26:9-11|Hos 14:9|John 12:37|Rom 1:20,28
 Ps	28	5	operation	Ps 8:3|Ps 19:1-2|Num 23:23|Isa 40:26|Isa 45:8,12,18|Jer 10:12-13|Eph 1:19-21
 Ps	28	5	not build	2 Sam 7:13,27|1 Kgs 11:38|Jer 31:4|Jer 32:20-21
-Ps	28	6	Blessed be the LORD, because he hath heard the voice of my supplications.	Ps 31:21-22|Ps 66:19-20|Ps 69:33-34|Ps 107:19-22|Ps 116:1-2|Ps 118:5
+Ps	28	6	*	Ps 31:21-22|Ps 66:19-20|Ps 69:33-34|Ps 107:19-22|Ps 116:1-2|Ps 118:5
 Ps	28	7	strength	Ps 28:8|Ps 18:1-2|Ps 19:14|Ps 46:1|Isa 12:2|Isa 45:24|Eph 6:10
 Ps	28	7	shield	Ps 84:11|Ps 91:4|Gen 15:1
 Ps	28	7	heart	Ps 13:5|Ps 22:4|Ps 56:3-4|Ps 118:6-9,13-15
@@ -25409,7 +25409,7 @@ Ps	34	22	redeemeth	Ps 31:5|Ps 71:23|Ps 103:4|Ps 130:8|Gen 48:16|2 Sam 4:9|1 Kgs 
 Ps	34	22	none	Ps 9:9-10|Ps 84:11-12|John 10:27-29|Rom 8:31-39|1 Pet 1:5
 Ps	35	1	Plead	Ps 43:1|Ps 119:154|1 Sam 24:15|Prov 22:23|Prov 23:11|Jer 51:36|Lam 3:58|Mic 7:9
 Ps	35	1	fight	Exod 14:25|Josh 10:42|Neh 4:20|Acts 5:39|Acts 23:9
-Ps	35	2	Take hold of shield and buckler, and stand up for mine help.	Ps 7:12-13|Exod 15:3|Deut 32:41-42|Isa 13:5|Isa 42:13
+Ps	35	2	*	Ps 7:12-13|Exod 15:3|Deut 32:41-42|Isa 13:5|Isa 42:13
 Ps	35	3	stop	Ps 27:2|Ps 76:10|1 Sam 23:26-27|Job 1:10|Isa 8:9-10|Isa 10:12|Acts 4:28
 Ps	35	3	say	Ps 51:12|Ps 62:7|Ps 91:16|Gen 49:18|Isa 12:2|Luke 2:30
 Ps	35	4	confounded	Ps 35:26|Ps 31:17-18|Ps 40:14-15|Ps 70:2-3|Ps 71:24
@@ -25572,7 +25572,7 @@ Ps	37	27	do good	1 Thess 5:15|Titus 3:8,14|Heb 13:16,21|1 John 2:16-17
 Ps	37	28	loveth	Ps 11:7|Ps 45:6-7|Ps 99:4|Isa 30:18|Isa 61:8|Jer 9:24
 Ps	37	28	forsaketh	Ps 37:25,40|Ps 92:13-15|Isa 59:21|Jer 32:40-41|John 5:24|John 6:39-40|John 10:28-30|John 15:9|1 John 2:19|1 Pet 1:5|Jude 1:1
 Ps	37	28	but	Ps 21:10|Exod 20:5|Job 18:19|Job 27:14|Prov 2:22|Isa 14:20-21
-Ps	37	29	The righteous shall inherit the land, and dwell therein for ever.	Ps 37:9,11,18,27|Deut 30:20|Prov 2:21|2 Pet 3:13|Rev 21:3-4,7
+Ps	37	29	*	Ps 37:9,11,18,27|Deut 30:20|Prov 2:21|2 Pet 3:13|Rev 21:3-4,7
 Ps	37	30	The mouth of the righteous speaketh wisdom, and his tongue talketh of judgment.	Ps 71:15,24|Deut 6:7-9|Prov 10:21,31|Prov 15:7|Prov 25:11-13|Prov 27:9|Matt 12:35|Eph 4:29|Col 4:6
 Ps	37	31	law	Ps 1:2|Ps 40:3,8|Ps 119:11,98|Deut 6:6|Deut 11:18-20|Prov 4:4|Isa 51:7|Jer 31:33|Heb 8:10
 Ps	37	31	none	Ps 37:23|Ps 121:3
@@ -25968,7 +25968,7 @@ Ps	48	2	Beautiful	Ps 50:2|Jer 3:19|Lam 2:15|Dan 8:9|Dan 11:16
 Ps	48	2	joy	Isa 60:15-20|Isa 66:10|Ezek 20:6|Mal 3:12|Heb 12:22
 Ps	48	2	on the sides	Isa 14:13
 Ps	48	2	the city	Ps 47:7-8|Mal 1:14|Matt 5:35
-Ps	48	3	God is known in her palaces for a refuge.	Ps 76:1-5|Ps 125:1|2 Chr 12:7|2 Chr 14:9-15|2 Chr 20:1-37|Isa 4:5-6|Isa 37:33-36|Zech 2:4-5
+Ps	48	3	*	Ps 76:1-5|Ps 125:1|2 Chr 12:7|2 Chr 14:9-15|2 Chr 20:1-37|Isa 4:5-6|Isa 37:33-36|Zech 2:4-5
 Ps	48	4	For, lo, the kings were assembled, they passed by together.	Ps 83:2-8|2 Sam 10:6,14,16-19|Isa 7:1|Isa 8:8-10|Isa 10:8|Isa 29:5-8|Rev 17:12-14|Rev 19:20|Rev 20:8-9
 Ps	48	5	were	Exod 14:25|2 Kgs 7:6-7|2 Kgs 19:35-37
 Ps	48	6	Fear	Exod 15:15-16|Isa 13:6-8|Dan 5:6
@@ -25995,7 +25995,7 @@ Ps	48	14	guide	Ps 23:3-4|Ps 25:9|Ps 73:24|Prov 8:20|Isa 58:11|John 16:13
 Ps	49	1	for	Ps 46:1|Ps 48:1
 Ps	49	1	Hear	Ps 34:11|Ps 78:1|Prov 1:20-23|Matt 11:15|Matt 13:9|Rev 2:7,11,17,29
 Ps	49	1	inhabitants	Ps 50:1|Isa 49:6|Mal 1:11|Matt 28:19-20|Rom 3:29|Rom 10:18
-Ps	49	2	Both low and high, rich and poor, together.	Ps 62:9|1 Sam 2:7-8|Job 34:19|Prov 22:2|Jer 5:4-5|Jas 1:9-11|Jas 2:1-7|Rev 6:15-17
+Ps	49	2	*	Ps 62:9|1 Sam 2:7-8|Job 34:19|Prov 22:2|Jer 5:4-5|Jas 1:9-11|Jas 2:1-7|Rev 6:15-17
 Ps	49	3	mouth	Deut 32:2|Job 33:3,33|Prov 4:1-2|Prov 8:6-11|Prov 22:17,20-21|2 Tim 3:15-17
 Ps	49	3	meditation	Ps 19:14|Ps 45:1|Ps 104:34|Matt 12:35
 Ps	49	4	incline	Ps 78:2|Matt 13:35
@@ -26282,7 +26282,7 @@ Ps	56	1	swallow	Ps 21:9|Ps 27:2|Ps 35:25|Ps 57:3|Ps 106:17|Ps 124:3|Prov 1:12|La
 Ps	56	2	enemies	Ps 54:5
 Ps	56	2	many	Ps 3:1|Ps 118:10-12|Acts 4:25-27|Rev 16:14
 Ps	56	2	most	Ps 9:2|Ps 91:1|Ps 92:1,8|Ps 93:4|Isa 57:15|Dan 5:18|Mic 6:6
-Ps	56	3	What time I am afraid, I will trust in thee.	Ps 34:4|Ps 55:4-5|1 Sam 21:10,12|1 Sam 30:6|2 Chr 20:3|2 Cor 1:8-10|2 Cor 7:5-6
+Ps	56	3	*	Ps 34:4|Ps 55:4-5|1 Sam 21:10,12|1 Sam 30:6|2 Chr 20:3|2 Cor 1:8-10|2 Cor 7:5-6
 Ps	56	4	In God I will	Ps 56:10-11|Ps 12:6|Ps 19:7-8|Ps 119:89-90,160|Ps 138:2|John 10:35
 Ps	56	4	in God I have	Ps 27:1|Ps 46:1-2|Ps 118:6|Isa 31:3|Isa 41:10|Luke 12:4-5|Rom 8:31-39|Heb 13:6
 Ps	56	5	they	Isa 29:20-21|Matt 22:15|Matt 26:61|Luke 11:54|John 2:19|2 Pet 3:16
@@ -26330,10 +26330,10 @@ Ps	57	7	my	Ps 108:1-2|Ps 112:7
 Ps	57	7	I will	Ps 34:4|Isa 24:15|Rom 5:3|Eph 5:20
 Ps	57	8	Awake	Judg 5:12|Isa 52:1,9
 Ps	57	8	my glory	Ps 16:9|Ps 30:12|Ps 108:1-3|Acts 2:26
-Ps	57	9	I will praise thee, O Lord, among the people: I will sing unto thee among the nations.	Ps 2:1|Ps 18:49|Ps 22:22-23|Ps 96:3|Ps 138:1,4-5|Ps 145:10-12|Rom 15:9
+Ps	57	9	*	Ps 2:1|Ps 18:49|Ps 22:22-23|Ps 96:3|Ps 138:1,4-5|Ps 145:10-12|Rom 15:9
 Ps	57	10	For	Ps 36:5|Ps 71:19|Ps 85:10-11|Ps 89:1-2|Ps 103:11|Ps 108:4
 Ps	57	10	truth	Gen 9:9-17|Isa 54:7-10|Heb 6:17-18
-Ps	57	11	Be thou exalted, O God, above the heavens: let thy glory be above all the earth.	Ps 57:5|Ps 8:1,9|Rev 15:3-4
+Ps	57	11	*	Ps 57:5|Ps 8:1,9|Rev 15:3-4
 Ps	58	1	Altaschith	Ps 57:1|Ps 59:1
 Ps	58	1	Do	Ps 72:1-4|Deut 16:18-19|2 Sam 23:3|2 Chr 19:6-7|Isa 11:3-5|Isa 32:1|Jer 23:5-6
 Ps	58	1	O congregation	Ps 82:1-2|Num 11:16|Deut 1:15-16|2 Sam 5:3|Matt 26:3|Matt 27:1|Luke 23:50-51|Acts 5:21
@@ -26590,7 +26590,7 @@ Ps	65	13	pastures	Ps 104:24-28|Zech 9:17|Acts 14:17
 Ps	65	13	they shout	Ps 96:11-13|Ps 98:7-9|Isa 35:1-2,10|Isa 52:9|Isa 55:12|Jer 48:33
 Ps	66	1	Make	Ps 81:1|Ps 95:1-2|Ps 98:4|Ps 100:1|1 Chr 15:28
 Ps	66	1	all ye lands	Ps 96:1|Ps 117:1-2|Ps 150:6|1 Chr 16:23-24|Isa 24:16
-Ps	66	2	Sing forth the honour of his name: make his praise glorious.	Ps 47:6-7|Ps 72:18|Ps 96:3-10|Ps 105:2-3|Ps 106:2|Ps 107:15,22|1 Chr 29:10-13|Neh 9:5|Isa 6:3|Isa 12:4-6|Isa 49:13|Rev 4:8-11|Rev 5:13
+Ps	66	2	*	Ps 47:6-7|Ps 72:18|Ps 96:3-10|Ps 105:2-3|Ps 106:2|Ps 107:15,22|1 Chr 29:10-13|Neh 9:5|Isa 6:3|Isa 12:4-6|Isa 49:13|Rev 4:8-11|Rev 5:13
 Ps	66	3	How terrible	Ps 47:2|Ps 65:5|Ps 76:12|Exod 15:1-16,21|Judg 5:2-4,20-22|Isa 2:19|Isa 64:3|Jer 10:10
 Ps	66	3	through	Ps 18:44|Ps 22:28-29|Ps 68:30|Ps 81:15
 Ps	66	3	submit themselves	Ps 78:35-36
@@ -26628,7 +26628,7 @@ Ps	66	17	I cried	Ps 30:8|Ps 34:3-4,6|Ps 116:1-2,12
 Ps	66	17	he was	Ps 30:1|Ps 145:1
 Ps	66	18	If I regard	Job 27:8-9|Prov 15:8,29|Prov 21:13|Prov 28:9|Isa 1:15|John 9:31|Jas 4:3
 Ps	66	19	But verily God hath heard me; he hath attended to the voice of my prayer.	Ps 6:9|Ps 34:6|Ps 116:1-2|Lam 3:55-56|Heb 5:7|1 John 3:20-22
-Ps	66	20	Blessed be God, which hath not turned away my prayer, nor his mercy from me.	Ps 51:11|Ps 86:12-13|2 Sam 7:14-15
+Ps	66	20	*	Ps 51:11|Ps 86:12-13|2 Sam 7:14-15
 Ps	67	1	Neginoth	Ps 4:1|Ps 6:1|Ps 76:1
 Ps	67	1	God	Num 6:24-27|Deut 21:8|2 Cor 13:14
 Ps	67	1	bless us	Ps 28:9|Eph 1:3
@@ -26829,7 +26829,7 @@ Ps	70	2	Let	Ps 6:10|Ps 35:4,26|Ps 71:13|Ps 109:29|Isa 41:11
 Ps	70	2	be turned	Isa 28:13|John 18:6
 Ps	70	3	back	Ps 40:15|Acts 1:18
 Ps	70	3	Aha, aha	Ps 35:21,25|Prov 24:17-18|Ezek 25:3|Ezek 26:2|Ezek 36:2
-Ps	70	4	Let all those that seek thee rejoice and be glad in thee: and let such as love thy salvation say continually, Let God be magnified.	Ps 5:11|Ps 35:27|Ps 40:16|Ps 97:12|Isa 61:10|Isa 65:13-14|Lam 3:25|John 16:20
+Ps	70	4	*	Ps 5:11|Ps 35:27|Ps 40:16|Ps 97:12|Isa 61:10|Isa 65:13-14|Lam 3:25|John 16:20
 Ps	70	5	I am	Ps 40:17|Ps 69:29|Ps 109:22
 Ps	70	5	make	Ps 141:1
 Ps	70	5	O Lord	Ps 13:1-2|Heb 10:37|Rev 22:20
@@ -27343,7 +27343,7 @@ Ps	81	1	Sing	Ps 67:4|Jer 31:7
 Ps	81	1	our strength	Ps 18:1-2|Ps 28:7|Ps 52:7|Phil 4:13
 Ps	81	1	make	Ps 33:1-3|Ps 46:1-7|Ps 66:1|Ps 100:1-2
 Ps	81	1	the God	Ps 46:11|Gen 50:17|Matt 22:32
-Ps	81	2	Take a psalm, and bring hither the timbrel, the pleasant harp with the psaltery.	Ps 92:3|Ps 95:1-2|Ps 149:1-3|Mark 14:26|Eph 5:19|Col 3:16|Jas 5:13
+Ps	81	2	*	Ps 92:3|Ps 95:1-2|Ps 149:1-3|Mark 14:26|Eph 5:19|Col 3:16|Jas 5:13
 Ps	81	3	Blow	Ps 98:6|Num 10:1-9|1 Chr 15:24|1 Chr 16:6,42|2 Chr 5:12|2 Chr 13:12,14
 Ps	81	3	new	Lev 23:24-25|Num 10:10|Num 28:11|2 Kgs 4:23|Col 2:16
 Ps	81	3	solemn	Num 15:3|Deut 16:15|2 Chr 2:4|2 Chr 8:13|Lam 2:6|Nah 1:15
@@ -27501,7 +27501,7 @@ Ps	86	5	ready	Neh 9:17|Isa 55:7|Dan 9:9|Mic 7:18
 Ps	86	5	plenteous	Ps 103:8|Ps 130:4,7|Joel 2:13|Rom 5:20-21|Eph 1:6-8|Eph 2:4
 Ps	86	5	unto all	Ps 145:18|Jer 33:3|Ezek 36:33,37|Luke 11:9-10|John 4:10|Acts 2:21|Rom 10:12-13
 Ps	86	6	Give ear, O LORD, unto my prayer; and attend to the voice of my supplications.	Ps 5:1-2|Ps 17:1|Ps 130:2
-Ps	86	7	In the day of my trouble I will call upon thee: for thou wilt answer me.	Ps 18:6|Ps 34:4-6|Ps 50:15|Ps 55:16-18|Ps 77:1-2|Ps 91:15|Ps 142:1,3|Isa 26:16|Lam 3:55-57|Jonah 2:2|Luke 22:44|Heb 5:7
+Ps	86	7	*	Ps 18:6|Ps 34:4-6|Ps 50:15|Ps 55:16-18|Ps 77:1-2|Ps 91:15|Ps 142:1,3|Isa 26:16|Lam 3:55-57|Jonah 2:2|Luke 22:44|Heb 5:7
 Ps	86	8	Among	Ps 89:6,8|Exod 15:11|Isa 40:18,25|Jer 10:6-7,16|Dan 3:29
 Ps	86	8	neither	Ps 136:4|Deut 3:24|Deut 4:34
 Ps	86	9	All	Ps 22:27-31|Ps 66:4|Ps 67:7|Ps 72:8,19|Ps 102:15,18|Isa 2:2-4|Isa 11:9|Isa 43:7|Isa 59:19|Isa 66:23|Zech 14:9|Rom 11:25|Rev 11:15|Rev 15:4|Rev 20:3
@@ -27545,7 +27545,7 @@ Ps	88	1	for	Ps 53:1
 Ps	88	1	Heman	1 Kgs 4:31|1 Chr 2:6
 Ps	88	1	Lord	Ps 27:1,9|Ps 51:14|Ps 62:7|Ps 65:5|Ps 68:19|Ps 79:9|Ps 140:7|Gen 49:18|Isa 12:2|Luke 1:47|Luke 2:30|Titus 2:10,13|Titus 3:4-7
 Ps	88	1	I have	Ps 22:2|Ps 86:3|Neh 1:6|Isa 62:6|Luke 2:37|Luke 18:7|1 Thess 3:10|2 Tim 1:3
-Ps	88	2	Let my prayer come before thee: incline thine ear unto my cry;	Ps 79:11|Ps 141:1-2|1 Kgs 8:31|Lam 3:8
+Ps	88	2	*	Ps 79:11|Ps 141:1-2|1 Kgs 8:31|Lam 3:8
 Ps	88	3	soul	Ps 88:14-15|Ps 22:11-21|Ps 69:17-21|Ps 77:2|Ps 143:3-4|Job 6:2-4|Isa 53:3,10-11|Lam 3:15-19|Matt 26:37-39|Mark 14:33-34
 Ps	88	3	life	Ps 107:18|Job 33:22
 Ps	88	4	counted	Ps 28:1|Ps 30:9|Ps 143:7|Job 17:1|Isa 38:17-18|Ezek 26:20|Jonah 2:6|2 Cor 1:9
@@ -27893,7 +27893,7 @@ Ps	96	1	O sing	Ps 33:3|Ps 98:1|Ps 149:1|1 Chr 16:23-33|Rev 5:9|Rev 14:3
 Ps	96	1	sing unto	Ps 67:3-6|Ps 68:32|Rom 15:11
 Ps	96	2	bless	Ps 72:17-18|Ps 103:1-2,20-22|Ps 104:1|Ps 145:1,10|1 Chr 29:20|Eph 1:3|Rev 5:13
 Ps	96	2	shew	Ps 40:10|Ps 71:15|Isa 40:9|Isa 52:7-8|Mark 16:15|Acts 13:26|Rom 10:14-18
-Ps	96	3	Declare his glory among the heathen, his wonders among all people.	Ps 22:27|Ps 72:18-19|Ps 117:1-2|Isa 19:23-25|Isa 49:6|Dan 4:1-3|Dan 6:26-27|Mic 4:2|Zech 9:10|Matt 28:19|Luke 24:47|Rev 14:6-7
+Ps	96	3	*	Ps 22:27|Ps 72:18-19|Ps 117:1-2|Isa 19:23-25|Isa 49:6|Dan 4:1-3|Dan 6:26-27|Mic 4:2|Zech 9:10|Matt 28:19|Luke 24:47|Rev 14:6-7
 Ps	96	4	For the	Ps 18:3|Ps 86:10|Ps 89:7|Ps 145:3|Exod 18:11|1 Sam 4:8|Neh 9:5
 Ps	96	4	and greatly	Ps 18:3
 Ps	96	4	he is	Ps 66:3,5|Ps 76:7|Ps 89:7|Ps 95:3|Jer 5:22|Jer 10:6-7|Luke 12:5|Rev 15:4
@@ -27916,7 +27916,7 @@ Ps	96	10	the world	Isa 49:8|Col 2:7|Heb 1:3
 Ps	96	10	judge	Ps 96:13|Ps 9:8|Ps 67:4|Ps 98:9|Isa 11:3-5|Acts 17:31|Rom 2:5-6|Rom 3:5-6|Rev 19:11
 Ps	96	11	the heavens	Ps 69:34|Ps 148:1-4|Isa 44:23|Isa 49:13|Luke 2:10,13-14|Luke 15:10|Rev 12:12|Rev 19:1-7
 Ps	96	11	the sea	Ps 98:7-9
-Ps	96	12	Let the field be joyful, and all that is therein: then shall all the trees of the wood rejoice	Ps 65:12-13|Isa 42:10-11|Isa 55:12-13
+Ps	96	12	*	Ps 65:12-13|Isa 42:10-11|Isa 55:12-13
 Ps	96	13	he cometh	Ps 98:9|Isa 25:8-9|Mal 3:1-2|1 Thess 4:16-18|2 Thess 1:10|2 Tim 4:8|Titus 2:13|2 Pet 3:12-14|Rev 11:18|Rev 22:10
 Ps	96	13	judge	Ps 96:10|Ps 67:4|Rev 19:11
 Ps	97	1	Lord	Ps 93:1|Ps 96:10-11|Ps 99:1|Obad 1:21|Matt 3:3|Matt 6:10,13|Mark 11:10|Col 1:13|Rev 11:17
@@ -27925,7 +27925,7 @@ Ps	97	1	let the multitude of isles	Gen 10:5|Isa 11:11|Isa 24:14-16|Isa 41:5|Isa 
 Ps	97	2	Clouds	Ps 18:11-12|Ps 77:19|Exod 20:21|Exod 24:16-18|Deut 4:11-12|1 Kgs 8:10-12|Nah 1:3|Rom 11:33
 Ps	97	2	righteousness	Ps 45:6-7|Ps 89:14|Ps 99:4|Gen 18:25|Heb 1:8-9
 Ps	97	2	habitation	Prov 16:12
-Ps	97	3	A fire goeth before him, and burneth up his enemies round about.	Ps 18:8|Ps 21:8-9|Ps 50:3|Deut 4:11,36|Deut 5:4,23-24|Deut 32:22|Dan 7:10|Nah 1:5-6|Hab 3:5|Mal 4:1|2 Thess 1:8|Heb 12:29|2 Pet 3:10-12|Rev 11:5|Rev 20:15
+Ps	97	3	*	Ps 18:8|Ps 21:8-9|Ps 50:3|Deut 4:11,36|Deut 5:4,23-24|Deut 32:22|Dan 7:10|Nah 1:5-6|Hab 3:5|Mal 4:1|2 Thess 1:8|Heb 12:29|2 Pet 3:10-12|Rev 11:5|Rev 20:15
 Ps	97	4	His	Ps 77:18|Ps 144:5-6|Exod 19:16-18
 Ps	97	4	the earth	Ps 104:32|Ps 114:7|Job 9:6|Jer 10:10|Matt 27:50-51|Matt 28:2-3|Rev 11:19|Rev 19:11
 Ps	97	5	hills	Judg 5:4-5|Isa 24:19-20|Isa 64:1-2|Mic 1:3-4|Nah 1:5|Hab 3:6
@@ -28073,7 +28073,7 @@ Ps	102	23	He weakened	Ps 89:38-47|2 Thess 2:3-12|1 Tim 4:1-3|2 Tim 3:1-17|Rev 11
 Ps	102	23	shortened	Job 21:21
 Ps	102	24	I said	Ps 39:13|Isa 38:10-22
 Ps	102	24	thy years	Ps 102:12|Ps 9:7|Ps 90:1-2|Hab 1:12|Rev 1:4,8
-Ps	102	25	Of old hast thou laid the foundation of the earth: and the heavens are the work of thy hands.	Gen 1:1|Gen 2:1|Exod 20:11|Job 38:4-7|Prov 8:23-36|Jer 32:17|Heb 1:10-12|Heb 3:3-4
+Ps	102	25	*	Gen 1:1|Gen 2:1|Exod 20:11|Job 38:4-7|Prov 8:23-36|Jer 32:17|Heb 1:10-12|Heb 3:3-4
 Ps	102	26	They shall	Isa 34:4|Isa 51:6|Isa 65:17|Isa 66:22|Luke 21:33|Rom 8:20|2 Pet 3:7-12|Rev 20:11|Rev 21:1
 Ps	102	26	endure	Ps 102:12|Exod 3:14
 Ps	102	27	thou art	Mal 3:6|John 8:58|Heb 13:8|Jas 1:17|Rev 1:8,17-18
@@ -28138,7 +28138,7 @@ Ps	104	4	Who maketh	Acts 23:8|Heb 1:7,14
 Ps	104	4	ministers	2 Kgs 2:11|2 Kgs 6:17|Ezek 1:13
 Ps	104	5	Who laid the foundations of the earth	Ps 24:2|Ps 33:9|Ps 136:6|Job 26:7|Job 38:4-7
 Ps	104	5	that it	Ps 93:1|Ps 96:10|Eccl 1:4|2 Pet 3:10|Rev 6:14|Rev 20:11
-Ps	104	6	Thou coveredst it with the deep as with a garment: the waters stood above the mountains.	Gen 1:2-10|Gen 7:19|2 Pet 3:5
+Ps	104	6	*	Gen 1:2-10|Gen 7:19|2 Pet 3:5
 Ps	104	7	At thy	Gen 8:1|Prov 8:28|Mark 4:39
 Ps	104	7	they fled	Ps 114:3-7
 Ps	104	8	They go up	Gen 8:5
@@ -28162,11 +28162,11 @@ Ps	104	17	the birds	Ps 104:12|Jer 22:23|Ezek 31:6|Dan 4:21|Obad 1:4|Matt 13:32
 Ps	104	17	as for	Lev 11:19|Jer 8:7
 Ps	104	18	the wild goats	1 Sam 24:2|Job 39:1
 Ps	104	18	the conies	Deut 14:7|Prov 30:26
-Ps	104	19	He appointed the moon for seasons: the sun knoweth his going down.	Ps 8:3|Ps 136:7-9|Gen 1:14-18|Deut 4:19|Job 31:26-28|Job 38:12|Jer 31:35
+Ps	104	19	*	Ps 8:3|Ps 136:7-9|Gen 1:14-18|Deut 4:19|Job 31:26-28|Job 38:12|Jer 31:35
 Ps	104	20	makest	Ps 74:16|Ps 139:10-12|Gen 1:4-5|Gen 8:22|Isa 45:7|Amos 1:13
 Ps	104	21	The young	Ps 34:10|Job 38:39|Isa 31:4|Ezek 19:2-14|Amos 3:4
 Ps	104	21	seek	Ps 147:9|Job 38:41|Joel 1:18,20|Joel 2:22
-Ps	104	22	The sun ariseth, they gather themselves together, and lay them down in their dens.	Job 24:13-17|Nah 3:17|John 3:20
+Ps	104	22	*	Job 24:13-17|Nah 3:17|John 3:20
 Ps	104	23	Man goeth forth unto his work and to his labour until the evening.	Gen 3:19|Judg 19:16|Eccl 5:12|Eph 4:28|2 Thess 3:8-12
 Ps	104	24	how	Ps 8:3|Ps 40:5|Ps 107:31|Neh 9:6|Job 5:9
 Ps	104	24	in wisdom	Ps 136:5|Gen 1:31|Prov 3:19-20|Prov 8:22-36|Jer 10:12|Rom 11:33|Eph 1:8|Eph 3:10
@@ -28176,7 +28176,7 @@ Ps	104	25	beasts	Gen 3:1|Acts 28:5
 Ps	104	26	There go	Ps 107:23|Gen 49:13
 Ps	104	26	leviathan	Ps 74:14|Job 3:8|Job 41:1-34|Isa 27:1
 Ps	104	26	to play	Job 41:5,29
-Ps	104	27	These wait all upon thee; that thou mayest give them their meat in due season.	Ps 36:6|Ps 136:25|Ps 145:15-16|Ps 147:9|Job 38:41|Luke 12:24-28
+Ps	104	27	*	Ps 36:6|Ps 136:25|Ps 145:15-16|Ps 147:9|Job 38:41|Luke 12:24-28
 Ps	104	29	hidest	Ps 30:7|Job 13:24|Job 34:29|Rom 8:20-22
 Ps	104	29	thou takest	Ps 146:4|Job 34:14-15|Eccl 12:7|Acts 17:25
 Ps	104	29	return	Ps 90:3|Gen 3:19
@@ -28186,7 +28186,7 @@ Ps	104	31	The glory	Ps 102:16|Rom 11:36|Gal 1:5|Eph 3:21|2 Tim 4:18|Heb 13:21|1 
 Ps	104	31	rejoice	Gen 1:31|Exod 31:17|Isa 62:5|Isa 65:18-19|Jer 32:41|Zeph 3:17|Luke 15:5-6,22-24
 Ps	104	32	looketh	Ps 77:16|Ps 97:4-5|Ps 114:7|Isa 64:2|Jer 4:23-26|Jer 5:22|Amos 8:8|Nah 1:5-6|Hab 3:5-6,10|Rev 20:11
 Ps	104	32	he toucheth	Ps 50:3|Ps 144:5|Exod 19:18|Isa 64:1-2|Rev 19:3
-Ps	104	33	I will sing unto the LORD as long as I live: I will sing praise to my God while I have my being.	Ps 63:4|Ps 145:1-2|Ps 146:2
+Ps	104	33	*	Ps 63:4|Ps 145:1-2|Ps 146:2
 Ps	104	34	meditation	Ps 1:2|Ps 63:5-6|Ps 77:12|Ps 119:15-16,111,127-128,167|Ps 139:17-18|Prov 24:14
 Ps	104	34	I will be	Ps 32:11|Hab 3:17-18|Luke 1:47|Phil 4:4
 Ps	104	35	sinners	Ps 1:4|Ps 37:38|Ps 59:13|Ps 68:1-2|Ps 73:27|Ps 101:8|Judg 5:31|Prov 2:22|Rev 19:1-2
@@ -28282,7 +28282,7 @@ Ps	106	4	visit	Luke 1:68-69|Acts 15:14
 Ps	106	5	may see	Ps 105:6,43|Deut 7:6|John 15:16|Acts 9:15|Eph 1:4|2 Thess 2:13|Jas 2:5|1 Pet 2:9|Rev 17:14
 Ps	106	5	rejoice	Ps 14:7|Ps 48:11|Isa 12:6|Isa 35:10|Isa 66:10|Joel 2:23|Zeph 3:14|Zech 9:9|John 16:22|Phil 3:3
 Ps	106	5	glory	Isa 45:25|Eph 1:18
-Ps	106	6	We have sinned with our fathers, we have committed iniquity, we have done wickedly.	Ps 78:8|Lev 26:40|Num 32:14|1 Kgs 8:47|Ezra 9:6-7|Neh 9:16,32-34|Dan 9:5-8|Matt 23:32|Acts 7:51-52
+Ps	106	6	*	Ps 78:8|Lev 26:40|Num 32:14|1 Kgs 8:47|Ezra 9:6-7|Neh 9:16,32-34|Dan 9:5-8|Matt 23:32|Acts 7:51-52
 Ps	106	7	Our	Deut 29:4|Deut 32:28-29|Prov 1:22|Isa 44:18|Mark 4:12|Mark 8:17-21|2 Thess 2:10-12
 Ps	106	7	they	Ps 78:42|Ps 105:5|Deut 15:15|Eph 2:11
 Ps	106	7	multitude	Ps 106:45|Ps 5:7|Ps 51:1|Isa 63:7|Lam 3:32
@@ -28293,8 +28293,8 @@ Ps	106	9	He rebuked	Ps 18:15|Ps 66:6|Ps 78:13,52-53|Ps 114:3-7|Ps 136:13-16|Exod
 Ps	106	9	so he	Ps 77:19-20|Isa 63:11-14
 Ps	106	10	And he	Exod 14:30|Exod 15:9-10|Deut 11:4|Neh 9:11
 Ps	106	10	redeemed	Ps 107:2|Ps 136:24|Exod 15:13|Job 6:22-23|Mic 6:4
-Ps	106	11	And the waters covered their enemies: there was not one of them left.	Ps 78:53|Exod 14:13,27-28|Exod 15:5,10,19
-Ps	106	12	Then believed they his words; they sang his praise.	Exod 14:31|Exod 15:1-21|Luke 8:13|John 8:30-31
+Ps	106	11	*	Ps 78:53|Exod 14:13,27-28|Exod 15:5,10,19
+Ps	106	12	*	Exod 14:31|Exod 15:1-21|Luke 8:13|John 8:30-31
 Ps	106	13	They soon forgat	Ps 78:11|Exod 15:17,24|Exod 16:2|Exod 17:7
 Ps	106	13	waited	Prov 1:25,30|Isa 48:17-18
 Ps	106	14	But	Ps 78:18,30|Num 11:4,33-34|Deut 9:22|1 Cor 10:6
@@ -28302,7 +28302,7 @@ Ps	106	14	tempted	Ps 78:18-20,40-41|Ps 95:8-9|Exod 17:2|Num 14:22|1 Cor 10:9|Heb
 Ps	106	15	he gave	Ps 78:29-31|Num 11:31-34|Isa 10:16|Isa 24:16
 Ps	106	16	envied	Num 16:1,3-50
 Ps	106	16	the saint	Exod 28:36|Lev 21:6-8,10-12|Num 16:7
-Ps	106	17	The earth opened and swallowed up Dathan, and covered the company of Abiram.	Num 16:29-33|Num 26:10|Deut 11:6
+Ps	106	17	*	Num 16:29-33|Num 26:10|Deut 11:6
 Ps	106	18	And a fire was kindled in their company; the flame burned up the wicked.	Num 16:35-40,46|Heb 12:29
 Ps	106	19	They made a calf in Horeb, and worshipped the molten image.	Exod 32:4-8,35|Deut 9:12-16,21|Neh 9:18|1 Cor 10:7
 Ps	106	20	Thus	Ps 89:17|Jer 2:11|Rom 1:22-23
@@ -28328,7 +28328,7 @@ Ps	106	28	of the dead	Ps 115:4-8|Jer 10:8-10|1 Cor 10:19-20
 Ps	106	29	with their	Ps 106:39|Ps 99:8|Deut 32:16-21|Eccl 7:29|Rom 1:21-24
 Ps	106	29	the plague	Num 25:9|1 Cor 10:8
 Ps	106	30	Then stood up Phinehas, and executed judgment: and so the plague was stayed.	Num 25:6-8,14-15|Deut 13:9-11,15-17|Josh 7:12|1 Kgs 18:40-41|Jonah 1:12-15
-Ps	106	31	And that was counted unto him for righteousness unto all generations for evermore.	Num 25:11-13|Deut 24:13|Mark 14:3-9
+Ps	106	31	*	Num 25:11-13|Deut 24:13|Mark 14:3-9
 Ps	106	32	angered	Ps 78:40|Ps 81:7|Num 20:2,6,13
 Ps	106	32	so that	Num 20:12,23-24|Num 27:13-14|Deut 1:37|Deut 3:26|Deut 4:21
 Ps	106	33	Because	Num 20:10-11
@@ -28353,7 +28353,7 @@ Ps	106	41	and they	Deut 28:25,29,33,48
 Ps	106	43	Many	Judg 2:16-18|1 Sam 12:9-11
 Ps	106	43	with their	Ps 106:29|Ps 1:1|Ps 81:12
 Ps	106	43	brought low	Judg 5:8|Judg 6:5|1 Sam 13:19
-Ps	106	44	Nevertheless he regarded their affliction, when he heard their cry:	Judg 2:18|Judg 3:9|Judg 4:3|Judg 6:6-10|Judg 10:10-16|1 Sam 7:8-12|2 Kgs 14:26-27|Neh 9:27-38
+Ps	106	44	*	Judg 2:18|Judg 3:9|Judg 4:3|Judg 6:6-10|Judg 10:10-16|1 Sam 7:8-12|2 Kgs 14:26-27|Neh 9:27-38
 Ps	106	45	And he	Ps 105:8|Lev 26:40-42|2 Kgs 13:23|Luke 1:71-72
 Ps	106	45	repented	Ps 90:13|Ps 135:14|Exod 32:14|Deut 32:36|Judg 2:18|2 Sam 24:16|Hos 11:8|Amos 7:3,6
 Ps	106	45	to the	Ps 51:1|Ps 69:16|Isa 63:7|Lam 3:32
@@ -28623,22 +28623,22 @@ Ps	114	2	Judah was his sanctuary, and Israel his dominion.	Exod 6:7|Exod 19:5-6|
 Ps	114	3	sea	Ps 77:16|Ps 104:7|Ps 106:9|Exod 14:21|Exod 15:8|Isa 63:12|Hab 3:8,15
 Ps	114	3	Jordan	Ps 74:15|Josh 3:13-16|Hab 3:9
 Ps	114	4	The mountains skipped like rams, and the little hills like lambs.	Ps 39:6|Ps 68:16|Exod 19:18|Exod 20:18|Judg 5:4-5|Jer 4:23-24|Mic 1:3-4|Nah 1:5|Hab 3:6,8|2 Pet 3:7-11|Rev 20:11
-Ps	114	5	What ailed thee, O thou sea, that thou fleddest? thou Jordan, that thou wast driven back?	Jer 47:6-7|Hab 3:8
+Ps	114	5	*	Jer 47:6-7|Hab 3:8
 Ps	114	6	skipped	Ps 114:4|Ps 29:6
 Ps	114	7	Tremble	Ps 77:18|Ps 97:4-5|Ps 104:32|Job 9:6|Job 26:11|Isa 64:1-3|Jer 5:22|Mic 6:1-2
 Ps	114	8	Which turned the rock into a standing water, the flint into a fountain of waters.	Ps 78:15-16|Ps 105:41|Ps 107:35|Exod 17:6|Num 20:11|Deut 8:15|Neh 9:15|1 Cor 10:4
 Ps	115	1	unto us	Ps 74:22|Ps 79:9-10|Josh 7:9|Isa 48:11|Ezek 20:14|Ezek 36:32|Dan 9:19|Eph 1:6|Rev 4:10-11
 Ps	115	1	for thy mercy	Ps 61:7|Ps 89:1-2|Mic 7:20|John 1:17|Rom 15:8-9
-Ps	115	2	Wherefore should the heathen say, Where is now their God?	Ps 42:3,10|Ps 79:10|Exod 32:12|Num 14:15-16|Deut 32:26-27|2 Kgs 19:10-19|Joel 2:17
+Ps	115	2	*	Ps 42:3,10|Ps 79:10|Exod 32:12|Num 14:15-16|Deut 32:26-27|2 Kgs 19:10-19|Joel 2:17
 Ps	115	3	But our	Ps 2:4|Ps 68:4|Ps 123:1|1 Chr 16:25|Matt 6:9
 Ps	115	3	he hath	Ps 135:6|Isa 46:10|Dan 4:35|Rom 9:19|Eph 1:11
 Ps	115	4	Their idols	Ps 97:7|Ps 135:15-17|Deut 4:28|Isa 40:19-20|Isa 42:17|Isa 46:1-2,6-7|Jer 10:3-5|Hos 8:6|Hab 2:18-20|Acts 19:26,35|1 Cor 10:19-20
-Ps	115	8	They that make them are like unto them; so is every one that trusteth in them.	Ps 135:18|Isa 44:9-20|Jer 10:8|Jonah 2:8|Hab 2:18-19
+Ps	115	8	*	Ps 135:18|Isa 44:9-20|Jer 10:8|Jonah 2:8|Hab 2:18-19
 Ps	115	9	Israel	Ps 118:2-4|Ps 135:19-20|Exod 19:5
 Ps	115	9	trust	Ps 62:8|Ps 125:1|Ps 130:7|Ps 146:5-6|Jer 17:17-18|Eph 1:12
 Ps	115	9	their help	Ps 33:20-21|Ps 84:11|Deut 33:29|Prov 30:5
-Ps	115	10	O house of Aaron, trust in the LORD: he is their help and their shield.	Exod 28:1|Num 16:5,40|Num 18:7
-Ps	115	11	Ye that fear the LORD, trust in the LORD: he is their help and their shield.	Ps 33:18|Ps 118:4|Ps 147:11|Prov 14:26|Prov 30:5|Acts 10:35|Rev 19:5
+Ps	115	10	*	Exod 28:1|Num 16:5,40|Num 18:7
+Ps	115	11	*	Ps 33:18|Ps 118:4|Ps 147:11|Prov 14:26|Prov 30:5|Acts 10:35|Rev 19:5
 Ps	115	12	hath	Ps 25:7|Ps 136:23|Gen 8:1|Exod 2:24-25|Isa 44:21|Isa 49:14-16|Acts 10:4
 Ps	115	12	the house of Israel	Ps 67:7|Gen 12:2-3|Gen 2:17-18|Acts 3:26|Gal 3:14,29|Eph 1:3
 Ps	115	13	He will bless	Ps 29:11|Ps 112:1|Ps 128:1,4-5|Mal 3:16-17|Mal 4:2|Luke 1:50|Acts 13:26|Col 3:11
@@ -28674,7 +28674,7 @@ Ps	116	10	I believed	2 Cor 4:13|Heb 11:1
 Ps	116	10	therefore	Num 14:6-9|Prov 21:28|2 Pet 1:16,21
 Ps	116	11	in my	Ps 31:22|1 Sam 27:1
 Ps	116	11	All	2 Kgs 4:16|Jer 9:4-5|Rom 3:4
-Ps	116	12	What shall I render unto the LORD for all his benefits toward me?	Ps 51:12-14|Ps 103:2|Isa 6:5-8|Rom 12:1|1 Cor 6:20|2 Cor 5:14-15
+Ps	116	12	*	Ps 51:12-14|Ps 103:2|Isa 6:5-8|Rom 12:1|1 Cor 6:20|2 Cor 5:14-15
 Ps	116	13	I will take	Ps 116:17|Luke 22:17-18,20|1 Cor 10:16,21|1 Cor 11:25-27
 Ps	116	13	call	Ps 116:2|Ps 105:1|Isa 12:4
 Ps	116	14	pay my vows	Ps 116:18|Ps 22:25|Ps 56:12|Ps 66:13-15|Jonah 1:16|Jonah 2:9|Nah 1:15|Matt 5:33
@@ -28685,14 +28685,14 @@ Ps	116	16	thou hast	Ps 107:14-16|2 Chr 33:11-13|Isa 61:1|Rom 6:22
 Ps	116	17	the sacrifice	Ps 50:14|Ps 107:22|Lev 7:12|Heb 13:15
 Ps	116	17	call	Ps 116:13|Acts 2:42
 Ps	116	18	I will pay my vows unto the LORD now in the presence of all his people,	Ps 116:14|Ps 22:25|Ps 76:11|Eccl 5:5
-Ps	116	19	In the courts of the LORD'S house, in the midst of thee, O Jerusalem. Praise ye the LORD.	Ps 96:8|Ps 100:4|Ps 118:19-20|Ps 122:3-4|Ps 135:2|2 Chr 6:6
+Ps	116	19	*	Ps 96:8|Ps 100:4|Ps 118:19-20|Ps 122:3-4|Ps 135:2|2 Chr 6:6
 Ps	117	1	O praise	Ps 66:1,4|Ps 67:3|Ps 86:9|Isa 24:15-16|Isa 42:10-12|Rom 15:11|Rev 15:4
 Ps	117	1	praise him	Ps 148:11-14|Ps 150:6|Rev 5:9|Rev 7:9-10
-Ps	117	2	For his merciful kindness is great toward us: and the truth of the LORD endureth for ever. Praise ye the LORD.	Ps 85:10|Ps 89:1|Ps 100:4-5|Isa 25:1|Mic 7:20|Luke 1:54-55|John 14:6|Rom 15:8-9|1 John 5:6
-Ps	118	1	O give thanks unto the LORD; for he is good: because his mercy endureth for ever.	Ps 118:29|Ps 103:17|Ps 106:1|Ps 107:1|Ps 136:1|1 Chr 16:8,34|Jer 33:11
-Ps	118	2	Let Israel now say, that his mercy endureth for ever.	Ps 115:9-11|Ps 135:19-20|Ps 145:10|Ps 147:19-20|Gal 6:16|Heb 13:15|1 Pet 2:9-10
-Ps	118	3	Let the house of Aaron now say, that his mercy endureth for ever.	Ps 134:1-3|1 Pet 2:5|Rev 1:6|Rev 4:7-11|Rev 5:8-10
-Ps	118	4	Let them now that fear the LORD say, that his mercy endureth for ever.	Ps 22:23|Rev 19:5
+Ps	117	2	*	Ps 85:10|Ps 89:1|Ps 100:4-5|Isa 25:1|Mic 7:20|Luke 1:54-55|John 14:6|Rom 15:8-9|1 John 5:6
+Ps	118	1	*	Ps 118:29|Ps 103:17|Ps 106:1|Ps 107:1|Ps 136:1|1 Chr 16:8,34|Jer 33:11
+Ps	118	2	*	Ps 115:9-11|Ps 135:19-20|Ps 145:10|Ps 147:19-20|Gal 6:16|Heb 13:15|1 Pet 2:9-10
+Ps	118	3	*	Ps 134:1-3|1 Pet 2:5|Rev 1:6|Rev 4:7-11|Rev 5:8-10
+Ps	118	4	*	Ps 22:23|Rev 19:5
 Ps	118	5	called	Ps 18:6|Ps 40:1-3|Ps 77:2|Ps 107:13,19|Ps 116:3-4|Ps 120:1|Ps 130:1-2|Gen 32:7,9-11|1 Sam 30:6-8|Mark 14:31-36
 Ps	118	5	in distress	Ps 130:1
 Ps	118	5	set me	Ps 18:19|Ps 31:8
@@ -28702,11 +28702,11 @@ Ps	118	7	therefore	Ps 54:7|Ps 59:10|Ps 92:11|Ps 112:8
 Ps	118	8	It is better to trust in the LORD than to put confidence in man.	Ps 40:4|Ps 62:8-9|Jer 17:5-7|Mic 7:5-7
 Ps	118	9	than to put	Ps 146:3-5|Isa 30:2-3,15-17|Isa 31:1,8|Isa 36:6-7|Ezek 29:7
 Ps	118	10	All nations	2 Sam 5:1-25|2 Sam 8:1-18|2 Sam 10:1-19|Zech 12:3|Zech 14:1-3|Rev 19:19-21|Rev 20:8-9
-Ps	118	11	They compassed me about; yea, they compassed me about: but in the name of the LORD I will destroy them.	Ps 22:12-16|Ps 88:17|1 Sam 23:26|1 Chr 19:10
+Ps	118	11	*	Ps 22:12-16|Ps 88:17|1 Sam 23:26|1 Chr 19:10
 Ps	118	12	like bees	Deut 1:44
 Ps	118	12	quenched	Ps 83:14-15|Eccl 7:6|Isa 27:4|Nah 1:10
 Ps	118	12	in the name	Ps 8:9|Ps 20:1,5|1 Sam 17:45|2 Sam 23:6|1 Chr 14:10-11,14-16|2 Chr 14:11-12|2 Chr 16:7-9|2 Chr 20:17-22|2 Chr 22:7-8
-Ps	118	13	Thou hast thrust sore at me that I might fall: but the LORD helped me.	Ps 18:17-18|Ps 56:1-3|1 Sam 20:3|1 Sam 25:29|2 Sam 17:1-3|Mic 7:8|Matt 4:1-11|Heb 2:14
+Ps	118	13	*	Ps 18:17-18|Ps 56:1-3|1 Sam 20:3|1 Sam 25:29|2 Sam 17:1-3|Mic 7:8|Matt 4:1-11|Heb 2:14
 Ps	118	14	is my strength	Ps 18:2|Exod 15:2-6|Isa 12:2|Isa 45:17,22-25|Matt 1:21-23
 Ps	118	15	voice	Ps 30:11-12|Ps 32:11|Ps 33:1|Ps 119:54,111|Deut 12:12|Isa 51:11|Isa 65:13|Acts 2:46-47|Acts 16:34|Rev 18:20|Rev 19:1-5
 Ps	118	15	the right	Ps 44:3|Ps 45:4|Ps 60:12|Ps 89:13|Ps 98:1|Isa 51:9-10
@@ -28734,15 +28734,15 @@ Ps	118	27	shewed	Ps 18:28|Ps 37:6|Esth 8:16|Isa 9:2|Isa 60:1|Mic 7:9|Mal 4:2|Joh
 Ps	118	27	bind	Ps 51:18-19|1 Kgs 8:63-64|1 Chr 29:21|Heb 13:15
 Ps	118	27	the horns	Exod 27:2|Exod 38:2
 Ps	118	28	my God	Ps 145:1|Ps 146:2|Exod 15:2|Isa 12:2|Isa 25:1,9
-Ps	118	29	O give thanks unto the LORD; for he is good: for his mercy endureth for ever.	Ps 118:1|Ps 103:17|Ezra 3:11|Isa 63:7
+Ps	118	29	*	Ps 118:1|Ps 103:17|Ezra 3:11|Isa 63:7
 Ps	119	1	Blessed	Ps 1:1-3|Ps 32:1-2|Ps 112:1|Ps 128:1|Matt 5:3-12|Luke 11:28|John 13:17|Jas 1:25|Rev 22:14
 Ps	119	1	undefiled	2 Kgs 20:3|2 Chr 31:20-21|Job 1:1,8|John 1:47|Acts 24:16|2 Cor 1:12|Titus 2:11-12
 Ps	119	1	walk	Ezek 11:20|Hos 14:9|Luke 1:6|1 Thess 4:1-2
 Ps	119	2	keep	Ps 119:22,146|Ps 25:10|Ps 105:45|Deut 6:17|1 Kgs 2:3|Prov 23:26|Ezek 36:27|John 14:23|1 John 3:20
 Ps	119	2	seek	Ps 119:10|Deut 4:29|2 Chr 31:21|Jer 29:13
-Ps	119	3	They also do no iniquity: they walk in his ways.	1 John 3:9|1 John 5:18
-Ps	119	4	Thou hast commanded us to keep thy precepts diligently.	Deut 4:1,9|Deut 5:29-33|Deut 6:17|Deut 11:13,22|Deut 12:32|Deut 28:1-14|Deut 30:16|Josh 1:7|Jer 7:23|Matt 28:20|John 14:15,21|Phil 4:8-9|1 John 5:3
-Ps	119	5	O that my ways were directed to keep thy statutes!	Ps 119:32,36,44-45,131,159,173|Ps 51:10|Jer 31:33|Rom 7:22-24|2 Thess 3:5|Heb 13:21
+Ps	119	3	*	1 John 3:9|1 John 5:18
+Ps	119	4	*	Deut 4:1,9|Deut 5:29-33|Deut 6:17|Deut 11:13,22|Deut 12:32|Deut 28:1-14|Deut 30:16|Josh 1:7|Jer 7:23|Matt 28:20|John 14:15,21|Phil 4:8-9|1 John 5:3
+Ps	119	5	*	Ps 119:32,36,44-45,131,159,173|Ps 51:10|Jer 31:33|Rom 7:22-24|2 Thess 3:5|Heb 13:21
 Ps	119	6	shall I	Ps 119:31,80|Job 22:26|Dan 12:2-3|1 John 2:28|1 John 3:20-21
 Ps	119	6	I have	Ps 119:128|John 15:14|Jas 2:10
 Ps	119	7	I will	Ps 119:171|Ps 9:1|Ps 86:12-13|1 Chr 29:13-17
@@ -28836,7 +28836,7 @@ Ps	119	51	proud	Ps 119:21,69|Ps 123:3-4|Jer 20:7|Luke 16:14-15|Luke 23:35
 Ps	119	51	yet have	Ps 119:31,157|Ps 44:18|Job 23:11|Isa 38:3|Isa 42:4|Acts 20:23-24|Heb 12:1-3
 Ps	119	52	remembered	Ps 77:5,11-12|Ps 105:5|Ps 143:5|Exod 14:29-30|Num 16:3-35|Deut 1:35-36|Deut 4:3-4|2 Pet 2:4-9
 Ps	119	53	horror	Ps 119:136,158|Ezra 9:3,14|Ezra 10:6|Jer 13:17|Dan 4:19|Hab 3:16|Luke 19:41-42|Rom 9:1-3|2 Cor 12:21|Phil 3:18
-Ps	119	54	Thy statutes have been my songs in the house of my pilgrimage.	Ps 89:1|Ps 10:1|Gen 47:9|Heb 11:13-16
+Ps	119	54	*	Ps 89:1|Ps 10:1|Gen 47:9|Heb 11:13-16
 Ps	119	55	night	Ps 42:8|Ps 63:6|Ps 77:6|Ps 139:18|Gen 32:24-28|Job 35:9-10|Isa 26:9|Luke 6:12|Acts 16:25
 Ps	119	55	kept	Ps 119:17,34|John 14:21|John 15:10
 Ps	119	56	because	Ps 119:165|Ps 18:18-22|1 John 3:19-24
@@ -28968,7 +28968,7 @@ Ps	119	121	I have	Ps 7:3-5|Ps 18:20-24|Ps 75:2|1 Sam 24:11-15|1 Sam 25:28|2 Sam 
 Ps	119	121	leave me	Ps 37:33|Ps 57:3-4|2 Pet 2:9
 Ps	119	122	surety	Gen 43:9|Prov 22:26-27|Isa 38:14|Phlm 1:18-19|Heb 7:22
 Ps	119	122	let not	Ps 119:21|Ps 36:11
-Ps	119	123	Mine eyes fail for thy salvation, and for the word of thy righteousness.	Ps 119:81-82|Ps 69:3|Ps 130:6|Ps 143:7|Lam 4:17
+Ps	119	123	*	Ps 119:81-82|Ps 69:3|Ps 130:6|Ps 143:7|Lam 4:17
 Ps	119	124	Deal	Ps 119:41,76-77,132|Ps 51:1|Ps 69:13,16|Ps 79:8|Ps 103:10|Ps 130:3-4,7|Dan 9:18|Luke 18:13|2 Tim 1:16-18
 Ps	119	124	teach	Ps 119:12,26|Ps 143:10-12|Neh 9:20
 Ps	119	125	I am thy	Ps 119:94|Ps 86:16|Ps 116:16|Rom 6:22
@@ -28989,10 +28989,10 @@ Ps	119	132	Look	Ps 119:124|Ps 25:18|Exod 4:31|1 Sam 1:11|2 Sam 16:12|Isa 63:7-9
 Ps	119	132	as thou usest to do unto those	Ps 106:4|2 Thess 1:6-7
 Ps	119	133	Order	Ps 119:116|Ps 17:5|Ps 32:8|Ps 121:3|1 Sam 2:9
 Ps	119	133	let not	Ps 19:13|Rom 6:12-14|Rom 7:23-24
-Ps	119	134	Deliver me from the oppression of man: so will I keep thy precepts.	Ps 119:122|Ps 56:1-2,13|Ps 105:43-45|Ezek 11:17-20|Ezek 36:24-27|Luke 1:74-75|Acts 9:31
+Ps	119	134	*	Ps 119:122|Ps 56:1-2,13|Ps 105:43-45|Ezek 11:17-20|Ezek 36:24-27|Luke 1:74-75|Acts 9:31
 Ps	119	135	Make	Ps 4:6|Ps 80:1,3,7,19|Num 6:25-26|Job 33:26|Rev 22:4-5
 Ps	119	135	and teach	Ps 119:12,26|Job 34:32|Job 35:11|Job 36:22|Luke 24:45
-Ps	119	136	Rivers of waters run down mine eyes, because they keep not thy law.	Ps 119:53,158|1 Sam 15:11|Jer 9:1,18|Jer 13:17|Jer 14:17|Ezek 9:4|Luke 19:41|Rom 9:2-3
+Ps	119	136	*	Ps 119:53,158|1 Sam 15:11|Jer 9:1,18|Jer 13:17|Jer 14:17|Ezek 9:4|Luke 19:41|Rom 9:2-3
 Ps	119	137	TZADDI. Righteous art thou, O LORD, and upright are thy judgments.	Ps 99:4|Ps 103:6|Ps 145:17|Deut 32:4|Ezra 9:15|Neh 9:33|Jer 12:1|Dan 9:7,14|Rom 2:5|Rom 3:5-6|Rom 9:14|Rev 15:3-4|Rev 16:7|Rev 19:2
 Ps	119	138	testimonies	Ps 119:86,144|Ps 19:7-9|Deut 4:8,45
 Ps	119	139	zeal	Ps 69:9|1 Kgs 19:10,14|John 2:17
@@ -29030,7 +29030,7 @@ Ps	119	155	for they	Ps 10:4|Job 21:14-15|Prov 1:7|Luke 16:24|Rom 3:11
 Ps	119	156	are thy	Ps 51:1|Ps 86:5,13,15|1 Chr 21:13|Isa 55:7|Isa 63:7
 Ps	119	157	Many	Ps 3:1-2|Ps 22:12,16|Ps 25:19|Ps 56:2|Ps 118:10-12|Matt 24:9|Matt 26:47|Acts 4:27
 Ps	119	157	yet do I	Ps 119:51,110|Ps 44:17|Job 17:9|Job 23:11|Isa 42:4|Acts 20:23-24|1 Cor 15:58
-Ps	119	158	I beheld the transgressors, and was grieved; because they kept not thy word.	Ps 119:53,136|Ezek 9:4|Mark 3:5
+Ps	119	158	*	Ps 119:53,136|Ezek 9:4|Mark 3:5
 Ps	119	159	Consider	Ps 119:97,153|2 Kgs 20:3|Neh 5:19|Neh 13:22
 Ps	119	160	Thy word is true from the beginning	Ps 119:86,138|Prov 30:5|2 Tim 3:16
 Ps	119	160	and every one	Ps 119:75,142,144,152|Eccl 3:14|Matt 5:18
@@ -29126,7 +29126,7 @@ Ps	124	5	the proud	Ps 93:3-4|Job 38:11|Jer 5:22
 Ps	124	6	who hath not	Ps 17:9|Ps 118:13|Ps 145:5-6|Exod 15:9-10|Judg 5:30-31|1 Sam 26:20|Isa 10:14-19
 Ps	124	7	Our soul	1 Sam 23:26-27|1 Sam 24:14-15|1 Sam 25:29|2 Sam 17:2,21-22
 Ps	124	7	as a bird	Ps 25:15|Ps 91:3|Prov 6:5|Jer 5:26|Jer 18:22|2 Tim 2:26
-Ps	124	8	Our help is in the name of the LORD, who made heaven and earth.	Ps 115:15|Ps 121:2|Ps 134:3|Ps 146:5-6|Gen 1:1|Isa 37:16-20|Jer 32:17|Acts 4:24
+Ps	124	8	*	Ps 115:15|Ps 121:2|Ps 134:3|Ps 146:5-6|Gen 1:1|Isa 37:16-20|Jer 32:17|Acts 4:24
 Ps	125	1	A Song	Ps 120:1|Ps 121:1|Ps 122:1|Ps 123:1|Ps 124:1
 Ps	125	1	that trust	Ps 27:1|Ps 25:2,8|Ps 34:22|Ps 62:2,6|Ps 118:8-9|Ps 147:11|1 Chr 5:20|Prov 3:5-6|Jer 17:7-8|Eph 1:12-13|1 Pet 1:21
 Ps	125	1	be as mount	Ps 132:13-14|Isa 12:6|Isa 14:32|Isa 51:8,11,16|Isa 52:1,7-8|Obad 1:21|Mic 4:2|Zech 1:14,17|Rev 14:1
@@ -29294,7 +29294,7 @@ Ps	135	14	he will repent	Deut 32:36|Judg 10:16|1 Chr 21:15|Hos 11:8-9|Amos 7:3,6
 Ps	135	15	idols	Ps 115:4-8|Deut 4:28|Isa 37:19|Isa 40:19-20|Isa 44:9-20|Isa 46:6-7|Jer 10:3-11|Hab 2:18-19|Acts 17:29
 Ps	135	16	eyes have they	Isa 6:10|Matt 13:14-16
 Ps	135	18	They that	Ps 97:7|Ps 115:8|Isa 44:18-20|Jer 10:8|2 Cor 4:4
-Ps	135	19	Bless the LORD, O house of Israel: bless the LORD, O house of Aaron:	Ps 115:9-11|Ps 118:1-4|Ps 145:10|Ps 147:19-20|Ps 148:14|Rev 19:5
+Ps	135	19	*	Ps 115:9-11|Ps 118:1-4|Ps 145:10|Ps 147:19-20|Ps 148:14|Rev 19:5
 Ps	135	21	out of Zion	Ps 76:2|Ps 134:3|2 Chr 6:6
 Ps	135	21	which dwelleth	Ps 48:1,9|Ps 132:13-14|Isa 12:6
 Ps	136	1	Give thanks	Ps 105:1|Ps 106:1|Ps 107:1|Ps 118:1|Ps 119:68|2 Chr 7:3,6|Ezra 3:11|Jer 33:11
@@ -29601,10 +29601,10 @@ Ps	147	5	Great	Ps 48:1|Ps 96:4|Ps 99:2|Ps 135:5|Ps 145:3|1 Chr 16:25|Jer 10:6|Je
 Ps	147	5	his understanding is infinite	Ps 40:5|Ps 139:17-18|Isa 40:28|Rom 11:33
 Ps	147	6	lifteth up	Ps 25:9|Ps 37:11|Ps 145:14|Ps 146:8-9|Ps 149:4|1 Sam 2:8|Zeph 2:3|Matt 5:5|Jas 4:10|1 Pet 3:4|1 Pet 5:6
 Ps	147	6	he casteth	Ps 55:23|Ps 73:18-19|Ps 146:9|2 Pet 2:4-9
-Ps	147	7	Sing unto the LORD with thanksgiving; sing praise upon the harp unto our God:	Ps 47:6-7|Ps 68:32|Ps 92:1-3|Ps 95:1-2|Ps 107:21-22|Exod 15:20-21|Rev 5:8-10
+Ps	147	7	*	Ps 47:6-7|Ps 68:32|Ps 92:1-3|Ps 95:1-2|Ps 107:21-22|Exod 15:20-21|Rev 5:8-10
 Ps	147	8	covereth	Ps 135:1|Gen 9:14|1 Kgs 18:44-45|Job 26:8-9|Job 36:27-33|Job 38:24-27|Isa 5:6
 Ps	147	8	prepareth	Ps 65:9-13|Ps 104:13-14|Job 5:10|Jer 14:22|Joel 2:23|Amos 5:7-8|Matt 5:45|Acts 14:17|Jas 5:17-18
-Ps	147	9	He giveth to the beast his food, and to the young ravens which cry.	Ps 104:27-28|Ps 136:25|Ps 145:15-16|Job 38:41|Matt 6:26|Luke 12:24
+Ps	147	9	*	Ps 104:27-28|Ps 136:25|Ps 145:15-16|Job 38:41|Matt 6:26|Luke 12:24
 Ps	147	10	delighteth	Ps 20:7|Ps 33:16-18|Job 39:19-25|Prov 21:31|Isa 31:1|Hos 1:7
 Ps	147	10	he taketh	1 Sam 16:7|2 Sam 1:23|2 Sam 2:18-23|Eccl 9:11
 Ps	147	11	taketh	Ps 35:27|Ps 149:4|Prov 11:20|Prov 31:30|Isa 62:4|Zeph 3:17|Mal 3:16-17|1 Pet 3:4
@@ -29621,7 +29621,7 @@ Ps	147	16	giveth	Ps 148:8|Job 37:6|Isa 55:10
 Ps	147	16	scattereth	Job 37:9-10|Job 38:29
 Ps	147	17	casteth	Ps 78:47-48|Exod 9:23-25|Josh 10:11|Job 38:22-23
 Ps	147	17	who can stand	Job 38:29-30
-Ps	147	18	He sendeth out his word, and melteth them: he causeth his wind to blow, and the waters flow.	Ps 147:15|Job 6:16-17|Job 37:10,17
+Ps	147	18	*	Ps 147:15|Job 6:16-17|Job 37:10,17
 Ps	147	19	sheweth	Ps 76:1|Ps 78:5|Ps 103:7|Deut 33:2-4|Mal 4:4|Rom 3:2|Rom 9:4|2 Tim 3:15-17
 Ps	147	19	word	Exod 20:1-21|Deut 4:12-13|Deut 5:22
 Ps	147	19	his statutes	Exod 21:1-23|Deut 4:1,8,45|Deut 5:31|Deut 6:1|Mal 4:4
@@ -29681,7 +29681,7 @@ Ps	150	5	the loud cymbals	1 Chr 15:16,19,28|1 Chr 16:5|1 Chr 25:1,6
 Ps	150	6	Let every thing	Ps 103:22|Ps 145:10|Ps 148:7-11|Rev 5:13
 Prov	1	1	proverbs	Prov 10:1|Prov 25:1|1 Kgs 4:31-32|Eccl 12:9|John 16:25
 Prov	1	1	Solomon	2 Sam 12:24-25|1 Kgs 2:12|1 Chr 22:9|1 Chr 28:5|1 Chr 29:28
-Prov	1	2	To know wisdom and instruction; to perceive the words of understanding;	Prov 4:5-7|Prov 7:4|Prov 8:5|Prov 16:16|Prov 17:16|Deut 4:5-6|1 Kgs 3:9-12|2 Tim 3:15-17
+Prov	1	2	*	Prov 4:5-7|Prov 7:4|Prov 8:5|Prov 16:16|Prov 17:16|Deut 4:5-6|1 Kgs 3:9-12|2 Tim 3:15-17
 Prov	1	3	receive	Prov 2:1-9|Prov 8:10-11|Job 22:22
 Prov	1	3	equity	1 Kgs 3:28
 Prov	1	4	subtilty	Prov 1:22-23|Prov 8:5|Prov 9:4-6|Ps 19:7|Ps 119:130|Isa 35:8
@@ -29845,7 +29845,7 @@ Prov	4	1	ye	Prov 1:8|Prov 6:20-23|Ps 34:11|1 Thess 2:11-12
 Prov	4	1	attend	Prov 2:1-5|Prov 5:1|Prov 7:4|Prov 8:32-36|Prov 19:20|Prov 22:17|Heb 2:1
 Prov	4	2	good	Prov 8:6-9|Prov 22:20-21|Deut 32:2|Job 33:3|Ps 49:1-3|John 7:16-17|1 Tim 4:6|Titus 1:9
 Prov	4	2	forsake	1 Chr 28:9|2 Chr 7:19|Ps 89:30-32
-Prov	4	3	For I was my father's son, tender and only beloved in the sight of my mother.	2 Sam 12:24-25|1 Kgs 1:13-17|1 Chr 3:5|1 Chr 22:5|1 Chr 29:1|Jer 10:23|Rom 12:16
+Prov	4	3	*	2 Sam 12:24-25|1 Kgs 1:13-17|1 Chr 3:5|1 Chr 22:5|1 Chr 29:1|Jer 10:23|Rom 12:16
 Prov	4	4	He	Prov 22:6|Gen 18:19|1 Chr 22:11-16|1 Chr 28:9|Eph 6:4|2 Tim 1:5|2 Tim 3:15
 Prov	4	4	Let	Prov 3:1|Deut 4:9|Deut 6:6|Ps 119:11
 Prov	4	4	keep	Prov 7:2|Lev 18:3-5|Isa 55:3|John 12:50|Heb 5:9
@@ -29895,13 +29895,13 @@ Prov	5	3	the lips	Prov 2:16|Prov 6:24|Prov 7:21|Rev 17:2-6
 Prov	5	3	smoother	Ps 55:21
 Prov	5	4	her	Prov 6:24-35|Prov 7:22-23|Prov 9:18|Prov 23:27-28|Eccl 7:26|Heb 12:15-16
 Prov	5	4	sharp	Judg 16:4-6,15-21|Ps 55:21|Heb 4:12
-Prov	5	5	Her feet go down to death; her steps take hold on hell.	Prov 2:18-19|Prov 7:27
+Prov	5	5	*	Prov 2:18-19|Prov 7:27
 Prov	5	6	ponder	Prov 4:26|Ps 119:59
 Prov	5	6	the path	Prov 11:19|Ps 16:11
 Prov	5	6	her	Prov 6:12-13|Prov 7:10-21|2 Thess 2:9-10
 Prov	5	7	Hear	Prov 4:1|Prov 8:32-36|Prov 22:17-21|Heb 12:25
 Prov	5	7	and depart	Prov 3:21|Prov 4:21
-Prov	5	8	Remove thy way far from her, and come not nigh the door of her house:	Prov 4:15|Prov 6:27-28|Matt 6:13|Eph 5:11
+Prov	5	8	*	Prov 4:15|Prov 6:27-28|Matt 6:13|Eph 5:11
 Prov	5	9	Lest thou give thine honour unto others, and thy years unto the cruel:	Prov 6:29-35|Gen 38:23-26|Judg 16:19-21|Neh 13:26|Hos 4:13-14
 Prov	5	10	strangers	Prov 6:35|Hos 7:9|Luke 15:30
 Prov	5	10	wealth	Prov 31:3
@@ -29911,7 +29911,7 @@ Prov	5	12	How	Prov 1:7,22,29-30|Prov 15:5|Ps 50:17|Ps 73:22|Zech 7:11-14|John 3:
 Prov	5	12	and my	Prov 1:25|Prov 6:23|Prov 12:1|Prov 13:18|Gen 19:9|Exod 2:13-14|2 Chr 24:20-22|2 Chr 25:16|2 Chr 33:10-11|2 Chr 36:16|Jer 44:4|Zech 1:4-6
 Prov	5	13	And have not obeyed the voice of my teachers, nor inclined mine ear to them that instructed me!	Luke 15:18|1 Thess 4:8|1 Thess 5:12-13|Heb 13:7
 Prov	5	14	I was almost in all evil in the midst of the congregation and assembly.	Prov 13:20|Num 25:1-6|Hos 4:11-14|1 Cor 10:6-8|2 Pet 2:10-18|Jude 1:7-13
-Prov	5	15	Drink waters out of thine own cistern, and running waters out of thine own well.	Prov 5:18-19|1 Cor 7:2-5|Heb 13:4
+Prov	5	15	*	Prov 5:18-19|1 Cor 7:2-5|Heb 13:4
 Prov	5	16	thy	Deut 33:28|Ps 68:26|Isa 48:21
 Prov	5	16	dispersed	Gen 24:60|Judg 12:9|Ps 127:3|Ps 128:3
 Prov	5	18	rejoice	Eccl 9:9|Mal 2:14-15
@@ -29987,7 +29987,7 @@ Prov	7	1	keep	Luke 8:15|Luke 11:28|John 14:23|John 15:20|Rev 1:3|Rev 22:9
 Prov	7	1	lay	Prov 2:1-7|Prov 10:14|Deut 11:28|Job 22:22
 Prov	7	2	Keep	Prov 4:13|Lev 18:5|Isa 55:3|John 12:49-50|John 14:21|John 15:14|1 John 2:3-4|1 John 5:1-3|Rev 22:14
 Prov	7	2	as the	Deut 32:10|Ps 17:8|Zech 2:8
-Prov	7	3	Bind them upon thy fingers, write them upon the table of thine heart.	Prov 3:3|Prov 6:21|Deut 6:8-9|Deut 11:18-20|Isa 30:8|Jer 17:1|Jer 31:33|2 Cor 3:3
+Prov	7	3	*	Prov 3:3|Prov 6:21|Deut 6:8-9|Deut 11:18-20|Isa 30:8|Jer 17:1|Jer 31:33|2 Cor 3:3
 Prov	7	4	Say	Prov 2:2-4|Prov 4:6-8
 Prov	7	4	Thou	Job 17:14|Song 8:1|Matt 12:49-50|Luke 11:27-28
 Prov	7	5	That they may keep thee from the strange woman, from the stranger which flattereth with her words.	Prov 2:16|Prov 5:3|Prov 6:24
@@ -30025,10 +30025,10 @@ Prov	7	25	thine	Prov 4:14-15|Prov 5:8|Prov 6:25|Prov 23:31-33|Matt 5:28
 Prov	7	25	go	Prov 5:23|Ps 119:176|Isa 53:6
 Prov	7	26	For she hath cast down many wounded: yea, many strong men have been slain by her.	Prov 6:33|Judg 16:21|2 Sam 3:6-8,27|2 Sam 12:9-11|1 Kgs 11:1-2|Neh 13:26|1 Cor 10:8|2 Cor 12:21|1 Pet 2:11
 Prov	7	27	Her house is the way to hell, going down to the chambers of death.	Prov 2:18-19|Prov 5:5|Prov 9:18|Eccl 7:26
-Prov	8	1	Doth not wisdom cry? and understanding put forth her voice?	Prov 1:20-21|Prov 9:1-3|Isa 49:1-6|Isa 55:1-3|Matt 3:3|Matt 4:17|Matt 28:19-20|Mark 13:10|Mark 16:15-16|Luke 24:47|John 7:37|Acts 1:8|Acts 22:21|Rom 15:18-21
-Prov	8	3	She crieth at the gates, at the entry of the city, at the coming in at the doors.	Matt 22:9|Luke 14:21-23|John 18:20|Acts 5:20
-Prov	8	4	Unto you, O men, I call; and my voice is to the sons of man.	Ps 49:1-3|Ps 50:1|Matt 11:15|John 3:16|2 Cor 5:19-20|Col 1:23,28|1 Tim 2:4-6|Titus 2:11-12|Rev 22:17
-Prov	8	5	O ye simple, understand wisdom: and, ye fools, be ye of an understanding heart.	Prov 1:22|Prov 9:4|Ps 19:7|Ps 94:8|Isa 42:13|Isa 55:1-3|Acts 26:18|1 Cor 1:28|1 Cor 6:9-11|Rev 3:17-18
+Prov	8	1	*	Prov 1:20-21|Prov 9:1-3|Isa 49:1-6|Isa 55:1-3|Matt 3:3|Matt 4:17|Matt 28:19-20|Mark 13:10|Mark 16:15-16|Luke 24:47|John 7:37|Acts 1:8|Acts 22:21|Rom 15:18-21
+Prov	8	3	*	Matt 22:9|Luke 14:21-23|John 18:20|Acts 5:20
+Prov	8	4	*	Ps 49:1-3|Ps 50:1|Matt 11:15|John 3:16|2 Cor 5:19-20|Col 1:23,28|1 Tim 2:4-6|Titus 2:11-12|Rev 22:17
+Prov	8	5	*	Prov 1:22|Prov 9:4|Ps 19:7|Ps 94:8|Isa 42:13|Isa 55:1-3|Acts 26:18|1 Cor 1:28|1 Cor 6:9-11|Rev 3:17-18
 Prov	8	6	for	Prov 2:6-7|Prov 4:2,20-22|Prov 22:20-21|Ps 19:7-11|Ps 49:3|1 Cor 2:6-7|Col 1:26
 Prov	8	6	the opening	Job 33:1-3|Matt 5:2-12|Matt 7:28-29|Matt 13:35
 Prov	8	7	my mouth	Job 36:4|John 1:17|John 8:14,45-46|John 14:6|John 17:17|John 18:37|Rev 3:14
@@ -30036,7 +30036,7 @@ Prov	8	7	an abomination to	Prov 12:22|Prov 16:12|Prov 29:27
 Prov	8	8	All	Ps 12:6|Isa 45:23|Isa 63:1
 Prov	8	8	there	Prov 8:13|John 7:46
 Prov	8	9	They are all plain to him that understandeth, and right to them that find knowledge.	Prov 14:6|Prov 15:14,24|Prov 17:24|Prov 18:1-2,15|Ps 19:7-8|Ps 25:12-14|Ps 119:98-100|Isa 35:8|Mic 2:7|Matt 13:11-12|John 6:45|John 7:17|1 Cor 2:14-15|Jas 1:5
-Prov	8	10	Receive my instruction, and not silver; and knowledge rather than choice gold.	Prov 2:4-5|Prov 3:13-14|Prov 10:20|Prov 16:16|Prov 23:23|Ps 119:72,127,162|Eccl 7:11|Acts 3:6|2 Cor 6:10
+Prov	8	10	*	Prov 2:4-5|Prov 3:13-14|Prov 10:20|Prov 16:16|Prov 23:23|Ps 119:72,127,162|Eccl 7:11|Acts 3:6|2 Cor 6:10
 Prov	8	11	wisdom	Prov 3:14|Prov 4:5-7|Prov 16:16|Prov 20:15|Job 28:15-19|Ps 19:10|Ps 119:127|Matt 16:26|Phil 3:8-9
 Prov	8	12	I wisdom	Ps 104:24|Isa 55:8-9|Rom 11:33|Eph 1:8,11|Eph 3:10|Col 2:3
 Prov	8	12	knowledge	Exod 31:3-6|Exod 35:30-35|Exod 36:1-4|1 Kgs 7:14|1 Chr 28:12,19|2 Chr 13:14|Isa 28:26
@@ -30053,15 +30053,15 @@ Prov	8	17	those	Eccl 12:1|Isa 45:19|Isa 55:6|Matt 6:33|Matt 7:7-8|Mark 10:14|Jas
 Prov	8	18	Riches and honour	Prov 3:16|Prov 4:7-9|Jas 2:5
 Prov	8	18	durable	Ps 36:6|Eccl 5:14-16|Matt 6:19-20|Luke 10:42|Luke 12:20-21,33|Luke 16:11-12|2 Cor 6:10|Eph 3:8|Phil 4:19|1 Tim 6:17-19|Jas 5:1-3|Rev 3:18
 Prov	8	18	and righteousness	Prov 11:4|Matt 6:33|Phil 3:8-9
-Prov	8	19	My fruit is better than gold, yea, than fine gold; and my revenue than choice silver.	Prov 8:10|Prov 3:14|Eccl 7:12
+Prov	8	19	*	Prov 8:10|Prov 3:14|Eccl 7:12
 Prov	8	20	lead	Prov 3:6|Prov 4:11-12|Prov 6:22|Ps 23:3|Ps 25:4-5|Ps 32:8|Isa 2:3|Isa 49:10|Isa 55:4|John 10:3,27-28|Rev 7:17
 Prov	8	20	in the	Prov 4:25-27|Deut 5:32
 Prov	8	21	to inherit	Prov 8:18|Prov 1:13|Prov 6:31|Gen 15:14|1 Sam 2:8|Matt 25:46|John 1:1-18|Rom 8:17|Heb 10:34|1 Pet 1:4
 Prov	8	21	fill	Ps 16:11|Eph 3:19-20|Rev 21:7
-Prov	8	22	The LORD possessed me in the beginning of his way, before his works of old.	Prov 3:19|John 1:1-2|Col 1:17
-Prov	8	23	I was set up from everlasting, from the beginning, or ever the earth was.	Gen 1:26|Ps 2:6|Mic 5:2|John 17:24|Eph 1:10-11|1 John 1:1-2
+Prov	8	22	*	Prov 3:19|John 1:1-2|Col 1:17
+Prov	8	23	*	Gen 1:26|Ps 2:6|Mic 5:2|John 17:24|Eph 1:10-11|1 John 1:1-2
 Prov	8	24	I was	Ps 2:7|John 1:14|John 3:16|John 5:20|Heb 1:5|1 John 4:9
-Prov	8	25	Before the mountains were settled, before the hills was I brought forth:	Job 15:7-8|Job 38:4-11|Ps 90:2|Ps 102:25-28|Heb 1:10
+Prov	8	25	*	Job 15:7-8|Job 38:4-11|Ps 90:2|Ps 102:25-28|Heb 1:10
 Prov	8	26	as yet	Gen 1:1-31
 Prov	8	27	he prepared	Ps 33:6|Ps 103:19|Ps 136:5|Jer 10:12|Col 1:16|Heb 1:2
 Prov	8	27	compass	Isa 40:11,22
@@ -30350,7 +30350,7 @@ Prov	14	3	the mouth	Prov 18:6|Prov 21:24|Prov 22:8|Prov 28:25|1 Sam 2:3|Job 5:21
 Prov	14	3	but	Prov 12:6|Rom 10:9-10|Rev 3:10|Rev 12:11
 Prov	14	4	clean	Amos 4:6
 Prov	14	4	but	Prov 13:23|1 Cor 9:9-11
-Prov	14	5	A faithful witness will not lie: but a false witness will utter lies.	Prov 14:25|Prov 6:19|Prov 12:17|Prov 13:5|Prov 19:5,9|Exod 20:16|Exod 23:1|1 Kgs 21:13|1 Kgs 22:12-14
+Prov	14	5	*	Prov 14:25|Prov 6:19|Prov 12:17|Prov 13:5|Prov 19:5,9|Exod 20:16|Exod 23:1|1 Kgs 21:13|1 Kgs 22:12-14
 Prov	14	6	scorner	Prov 18:2|Prov 26:12|Isa 8:20|Jer 8:9|Matt 6:22-23|Matt 11:25-27|Rom 1:21-28|Rom 9:31-32|1 Cor 3:18-19|1 Cor 8:2|2 Pet 3:3-5
 Prov	14	6	knowledge	Prov 8:9|Prov 17:24|Ps 119:18,98-100|Matt 13:11-12|Jas 1:5
 Prov	14	7	Go from the presence of a foolish man, when thou perceivest not in him the lips of knowledge.	Prov 9:6|Prov 13:20|Prov 19:27|1 Cor 5:11|Eph 5:11
@@ -30497,22 +30497,22 @@ Prov	16	7	please	Ps 69:31|Rom 8:31|Phil 4:18|Col 1:10|Col 3:20|Heb 13:21|1 John 
 Prov	16	7	he	Gen 27:41|Gen 32:6-7,28|Gen 33:4|Jer 15:11|Acts 9:1-2,19-20
 Prov	16	8	is	Prov 15:16|Ps 37:16|1 Tim 6:6-9
 Prov	16	8	great	Prov 21:6-7|Jer 17:11|Mic 6:10
-Prov	16	9	A man's heart deviseth his way: but the LORD directeth his steps.	Prov 16:1|Prov 19:21|Prov 20:24|Prov 21:30|Ps 37:23|Isa 46:10|Jer 10:23
+Prov	16	9	*	Prov 16:1|Prov 19:21|Prov 20:24|Prov 21:30|Ps 37:23|Isa 46:10|Jer 10:23
 Prov	16	10	A divine sentence	Prov 16:12-13|Gen 44:5,15|Deut 17:18-20|2 Sam 23:3-4|Ps 45:6-7|Ps 72:1-4|Ps 99:4|Isa 32:1-2|Jer 23:5-6
 Prov	16	10	transgresseth	Hos 10:4|Amos 5:7|Amos 6:12
 Prov	16	11	just	Prov 11:1|Prov 20:10,23|Lev 19:35-36|Deut 25:13-15|Ezek 45:10|Hos 12:7|Amos 8:5|Mic 6:11
 Prov	16	12	an	Prov 28:9|Deut 25:16|Luke 12:48
 Prov	16	12	for	Prov 20:18|Prov 25:5|Prov 29:14|Ps 99:4|Rev 19:11
-Prov	16	13	Righteous lips are the delight of kings; and they love him that speaketh right.	Prov 14:35|Prov 22:11|Ps 101:5-7
+Prov	16	13	*	Prov 14:35|Prov 22:11|Ps 101:5-7
 Prov	16	14	wrath	Prov 19:12|Prov 20:2|Dan 3:13-25|Luke 12:4-5
 Prov	16	14	messengers	Prov 17:11|2 Kgs 6:31-33|Mark 6:27
 Prov	16	14	but	Eccl 10:4|Acts 12:20|2 Cor 5:20
 Prov	16	15	the light	Prov 19:12|Job 29:23-24|Ps 4:6|Ps 21:6|Acts 2:28
 Prov	16	15	his	Job 29:23|Ps 30:5|Ps 72:6|Hos 6:3|Zech 10:1
-Prov	16	16	How much better is it to get wisdom than gold! and to get understanding rather to be chosen than silver!	Prov 3:15-18|Prov 4:7|Prov 8:10-11,19|Job 28:13-28|Ps 119:127|Eccl 7:12|Matt 16:26|Luke 12:21
+Prov	16	16	*	Prov 3:15-18|Prov 4:7|Prov 8:10-11,19|Job 28:13-28|Ps 119:127|Eccl 7:12|Matt 16:26|Luke 12:21
 Prov	16	17	highway	Prov 4:24-27|Isa 35:8|Acts 10:35|Acts 24:16|Titus 2:10-14
 Prov	16	17	he	Prov 10:9|Prov 19:16|Matt 24:13|Heb 10:39|Jude 1:21,24|Rev 3:10
-Prov	16	18	Pride goeth before destruction, and an haughty spirit before a fall.	Prov 11:2|Prov 17:19|Prov 18:12|Prov 29:23|Esth 3:5|Esth 6:6|Esth 7:10|Isa 2:11-12|Isa 37:10-13,38|Dan 4:30-37|Dan 5:22,24|Obad 1:3-4|Matt 26:33-35,74|Rom 11:20|1 Tim 3:6
+Prov	16	18	*	Prov 11:2|Prov 17:19|Prov 18:12|Prov 29:23|Esth 3:5|Esth 6:6|Esth 7:10|Isa 2:11-12|Isa 37:10-13,38|Dan 4:30-37|Dan 5:22,24|Obad 1:3-4|Matt 26:33-35,74|Rom 11:20|1 Tim 3:6
 Prov	16	19	to be	Ps 34:18|Ps 138:6|Isa 57:15|Matt 5:3|Luke 1:51-53|Luke 18:13-14
 Prov	16	19	than	Exod 15:9|Isa 9:3|Isa 10:6,13-15|Isa 53:12
 Prov	16	20	handleth	Prov 8:35|Prov 13:15|Prov 17:2|Prov 19:8|Prov 24:3-5|Gen 41:38-40|Dan 1:19-21|Matt 10:16
@@ -30525,21 +30525,21 @@ Prov	16	23	heart	Prov 15:28|Prov 22:17-18|Ps 37:30-31|Ps 45:1|Matt 12:34-35|Col 
 Prov	16	24	Pleasant	Prov 12:18|Prov 15:23,26|Prov 23:16|Prov 25:11-12|Prov 27:9|Deut 32:2|Song 4:11|John 20:19-21
 Prov	16	24	an	Prov 24:13-14|Ps 19:10|Ps 119:103|Jer 15:16
 Prov	16	24	health	Prov 3:8|Prov 4:22
-Prov	16	25	There is a way that seemeth right unto a man, but the end thereof are the ways of death.	Prov 12:26|Prov 14:12|Isa 28:15-19|John 7:47-49|John 9:40|Acts 26:9|2 Cor 13:5
+Prov	16	25	*	Prov 12:26|Prov 14:12|Isa 28:15-19|John 7:47-49|John 9:40|Acts 26:9|2 Cor 13:5
 Prov	16	26	laboureth	Prov 9:12|Prov 14:23|Eccl 6:7|1 Thess 4:11-12|2 Thess 3:8-12
 Prov	16	27	An ungodly man	1 Sam 25:17|2 Sam 20:1
 Prov	16	27	diggeth	Prov 2:4|Ps 17:14-15|Isa 5:18|Hab 2:13
 Prov	16	27	in	Ps 52:2-4|Ps 57:4|Jas 3:6
 Prov	16	28	froward	Prov 6:14,19|Prov 15:18|Prov 18:8|Prov 26:20-22|Prov 29:22|Prov 30:33|1 Tim 6:3-5|Jas 3:14-16
 Prov	16	28	a whisperer	Prov 17:9|Gen 3:1-13|1 Sam 24:9|Rom 1:29|2 Cor 12:20
-Prov	16	29	A violent man enticeth his neighbour, and leadeth him into the way that is not good.	Prov 1:10-14|Prov 2:12-15|Prov 3:31|1 Sam 19:11,17|1 Sam 22:7-9|1 Sam 23:19-21|Neh 6:13|2 Pet 3:17
+Prov	16	29	*	Prov 1:10-14|Prov 2:12-15|Prov 3:31|1 Sam 19:11,17|1 Sam 22:7-9|1 Sam 23:19-21|Neh 6:13|2 Pet 3:17
 Prov	16	30	shutteth	Prov 6:12-14|Prov 10:10|Isa 6:10|Matt 13:15|John 3:20
 Prov	16	30	moving	Prov 16:27|Mic 7:3|Matt 14:7-8|Matt 27:23-26
 Prov	16	31	hoary	Prov 20:29|Lev 19:32|Job 32:6-7
 Prov	16	31	if	Gen 47:7-10|1 Sam 12:2-5|1 Chr 29:10-25|Eccl 4:13|Luke 1:6|Luke 2:29-38|Phlm 1:9
 Prov	16	32	that is	Prov 14:29|Prov 15:18|Prov 19:11|Ps 103:8|Eph 5:1|Jas 1:19
 Prov	16	32	and he	Prov 16:19|Prov 25:28|Rom 12:21|Rev 3:21
-Prov	16	33	The lot is cast into the lap; but the whole disposing thereof is of the LORD.	Num 26:55-65|Josh 7:14|Josh 18:5,10|1 Sam 14:41-42|Neh 11:1|Jonah 1:7|Acts 1:26
+Prov	16	33	*	Num 26:55-65|Josh 7:14|Josh 18:5,10|1 Sam 14:41-42|Neh 11:1|Jonah 1:7|Acts 1:26
 Prov	17	1	a dry	Prov 15:17|Ps 37:16
 Prov	17	1	an house	Prov 7:14
 Prov	17	1	with	Prov 21:9,19
@@ -30785,9 +30785,9 @@ Prov	21	20	but	Matt 25:3-4,8|Luke 15:14|Luke 16:1,19-25
 Prov	21	21	that	Prov 15:9|Isa 51:1|Hos 6:3|Matt 5:6|Rom 14:19|Phil 3:12|1 Thess 5:21|1 Tim 6:11|2 Tim 2:22|Heb 12:14
 Prov	21	21	findeth	Prov 22:4|Rom 2:7-10|1 Cor 15:58|2 Tim 4:7-8|1 Pet 1:7
 Prov	21	22	A wise man scaleth the city of the mighty, and casteth down the strength of the confidence thereof.	2 Sam 20:16-22|Eccl 7:19|Eccl 9:13-18
-Prov	21	23	Whoso keepeth his mouth and his tongue keepeth his soul from troubles.	Prov 10:19|Prov 12:13|Prov 13:3|Prov 17:27-28|Prov 18:21|Jas 1:26|Jas 3:2-13
+Prov	21	23	*	Prov 10:19|Prov 12:13|Prov 13:3|Prov 17:27-28|Prov 18:21|Jas 1:26|Jas 3:2-13
 Prov	21	24	haughty	Prov 6:17|Prov 16:18|Prov 18:12|Prov 19:29|Esth 3:5-6|Eccl 7:8-9|Matt 2:16
-Prov	21	25	The desire of the slothful killeth him; for his hands refuse to labour.	Prov 6:6-11|Prov 12:24,27|Prov 13:4|Prov 15:19|Prov 19:24|Prov 20:4|Prov 22:13|Prov 24:30-34|Prov 26:13,16|Matt 25:26
+Prov	21	25	*	Prov 6:6-11|Prov 12:24,27|Prov 13:4|Prov 15:19|Prov 19:24|Prov 20:4|Prov 22:13|Prov 24:30-34|Prov 26:13,16|Matt 25:26
 Prov	21	26	coveteth	Acts 20:33-35|1 Thess 2:5-9
 Prov	21	26	the righteous	Ps 37:26|Ps 112:9|Luke 6:30-36|Acts 20:35|2 Cor 8:7-9|2 Cor 9:9-14
 Prov	21	27	sacrifice	Prov 15:8|Prov 28:9|1 Sam 13:12-13|1 Sam 15:21-23|Ps 50:8-13|Isa 1:11-16|Isa 66:3|Jer 6:20|Jer 7:11-12|Amos 5:21-22
@@ -30796,7 +30796,7 @@ Prov	21	28	false witness	Prov 6:19|Prov 19:5,9|Prov 25:18|Exod 23:1|Deut 19:16-1
 Prov	21	28	the man	Prov 12:19|Acts 12:15|2 Cor 1:17-20|2 Cor 4:13|Titus 3:8
 Prov	21	29	hardeneth	Prov 28:14|Prov 29:1|Jer 3:2-3|Jer 5:3|Jer 8:12|Jer 44:16-17
 Prov	21	29	he directeth	Prov 11:5|Ps 119:59|Ezek 18:28|Hag 1:5,7|Hag 2:15,18-19|Luke 15:17-18|1 Thess 3:11
-Prov	21	30	There is no wisdom nor understanding nor counsel against the LORD.	Prov 19:21|Isa 7:5-7|Isa 8:9-10|Isa 14:27|Isa 46:10-11|Jer 9:23|Jonah 1:13|Acts 4:27-28|Acts 5:39|1 Pet 2:8
+Prov	21	30	*	Prov 19:21|Isa 7:5-7|Isa 8:9-10|Isa 14:27|Isa 46:10-11|Jer 9:23|Jonah 1:13|Acts 4:27-28|Acts 5:39|1 Pet 2:8
 Prov	21	31	horse	Ps 20:7|Ps 33:17-18|Ps 147:10|Eccl 9:11|Isa 31:1
 Prov	21	31	but	Ps 3:3,8|Ps 68:20
 Prov	21	31	safety	Ps 144:10
@@ -30921,7 +30921,7 @@ Prov	24	6	by	Prov 20:18|Luke 14:31|1 Cor 9:25-27|Eph 6:10-20|1 Tim 6:11-12|2 Tim
 Prov	24	6	and	Prov 11:14|Prov 15:22
 Prov	24	7	too	Prov 14:6|Prov 15:24|Prov 17:24|Ps 10:5|Ps 92:5-6|1 Cor 2:14
 Prov	24	7	openeth	Prov 22:22|Prov 31:8-9|Job 29:7-25|Job 31:21|Isa 29:21|Amos 5:10,12,15
-Prov	24	8	He that deviseth to do evil shall be called a mischievous person.	Prov 24:2,9|Prov 6:14,18|Prov 14:22|1 Kgs 2:44|Ps 21:11|Isa 10:7-13|Isa 32:7|Ezek 38:10-11|Nah 1:11|Rom 1:30
+Prov	24	8	*	Prov 24:2,9|Prov 6:14,18|Prov 14:22|1 Kgs 2:44|Ps 21:11|Isa 10:7-13|Isa 32:7|Ezek 38:10-11|Nah 1:11|Rom 1:30
 Prov	24	9	thought	Prov 24:8|Prov 23:7|Gen 6:5|Gen 8:21|Ps 119:113|Isa 55:7|Jer 4:14|Matt 5:28|Matt 9:4|Matt 15:19|Acts 8:22|2 Cor 10:5
 Prov	24	9	the scorner	Prov 22:10|Prov 29:8
 Prov	24	10	thou	1 Sam 27:1|Job 4:5|Isa 40:28-31|John 4:8|2 Cor 4:1|Eph 3:13|Heb 12:3-5|Rev 2:3,13
@@ -30955,7 +30955,7 @@ Prov	24	25	them	Lev 19:17|1 Sam 3:13|1 Kgs 21:19-20|Neh 5:7-9|Neh 13:8-11,17,25,
 Prov	24	25	a good blessing	Prov 28:23
 Prov	24	26	shall	Prov 15:23|Prov 16:1|Prov 25:11-12|Gen 41:38-57|Dan 2:46-48|Mark 12:17-18,32-34
 Prov	24	26	giveth a right answer	Job 6:25
-Prov	24	27	Prepare thy work without, and make it fit for thyself in the field; and afterwards build thine house.	1 Kgs 5:17-18|1 Kgs 6:7|Luke 14:28-30
+Prov	24	27	*	1 Kgs 5:17-18|1 Kgs 6:7|Luke 14:28-30
 Prov	24	28	not	Prov 14:5|Prov 19:5,9|Prov 21:28|Exod 20:16|Exod 23:1|1 Sam 22:9-10|1 Kgs 21:9-13|Job 2:3|Ps 35:7,11|Ps 52:1|Matt 26:59-60|Matt 27:23|John 15:25
 Prov	24	28	deceive	Eph 4:25|Col 3:9|Rev 21:8|Rev 22:15
 Prov	24	29	Say	Prov 20:22|Prov 25:21-22|Matt 5:39-44|Rom 12:17-21|1 Thess 5:15
@@ -30974,7 +30974,7 @@ Prov	25	2	the glory	Deut 29:29|Job 11:7-8|Job 38:4-41|Job 39:1-30|Job 40:2|Job 4
 Prov	25	2	the honour	1 Kgs 3:9-28|1 Kgs 4:29-34|Ezra 4:15,19|Ezra 5:17|Ezra 6:1|Job 29:16
 Prov	25	3	heaven	Ps 103:11|Isa 7:11|Isa 55:9|Rom 8:39
 Prov	25	3	is unsearchable	1 Kgs 4:29|1 Pet 1:7
-Prov	25	4	Take away the dross from the silver, and there shall come forth a vessel for the finer.	Prov 17:3|Isa 1:25-27|Mal 3:3|2 Tim 2:20-21|1 Pet 1:7
+Prov	25	4	*	Prov 17:3|Isa 1:25-27|Mal 3:3|2 Tim 2:20-21|1 Pet 1:7
 Prov	25	5	away	Prov 20:8|1 Kgs 2:33,46|Esth 7:10|Esth 8:11-17|Ps 101:7-8
 Prov	25	5	his	Prov 16:12|Prov 20:28|Prov 29:14|Isa 9:7|Isa 16:5
 Prov	25	6	Put not forth thyself	Prov 25:27|Prov 27:2
@@ -30990,23 +30990,23 @@ Prov	25	10	thine	Ps 119:39
 Prov	25	11	word	Prov 15:23|Prov 24:26|Eccl 12:10|Isa 50:4
 Prov	25	12	an ear-ring	Job 42:11
 Prov	25	12	a wise	Prov 1:8-9|Prov 9:8|Prov 15:5,31-32|Prov 27:5-6|1 Sam 25:31-34|Ps 141:5
-Prov	25	13	As the cold of snow in the time of harvest, so is a faithful messenger to them that send him: for he refresheth the soul of his masters.	Prov 25:25|Prov 13:17|Prov 26:6|Phil 2:25-30
+Prov	25	13	*	Prov 25:25|Prov 13:17|Prov 26:6|Phil 2:25-30
 Prov	25	14	boasteth	Prov 20:6|1 Kgs 22:11|Luke 14:11|Luke 18:10-14|2 Cor 11:13-18,31|2 Pet 2:15-19|Jude 1:12-13,16
 Prov	25	15	long	Prov 15:1|Prov 16:14|Gen 32:4-21|1 Sam 25:14,24-44|Eccl 10:4
 Prov	25	16	Hast	Prov 24:13-14|Judg 14:8-9|1 Sam 14:25-27|Isa 7:15,22
 Prov	25	16	lest	Prov 25:27|Prov 23:8|Luke 21:34|Eph 5:18
 Prov	25	17	Withdraw thy foot from thy neighbour's	Gen 19:2-3|Judg 19:18-21
 Prov	25	17	weary	Rom 15:24
-Prov	25	18	A man that beareth false witness against his neighbour is a maul, and a sword, and a sharp arrow.	Prov 12:18|Ps 52:2|Ps 55:21|Ps 57:4|Ps 120:3-4|Ps 140:3|Jer 9:3,8|Jas 3:6
+Prov	25	18	*	Prov 12:18|Ps 52:2|Ps 55:21|Ps 57:4|Ps 120:3-4|Ps 140:3|Jer 9:3,8|Jas 3:6
 Prov	25	19	Confidence in an unfaithful man in time of trouble is like a broken tooth, and a foot out of joint.	2 Chr 28:20-21|Job 6:14-20|Isa 30:1-3|Isa 36:6|Ezek 29:6-7|2 Tim 4:16
 Prov	25	20	that taketh	Deut 24:12-17|Job 24:7-10|Isa 58:7|Jas 2:15-16
 Prov	25	20	vinegar	Prov 10:26
 Prov	25	20	so	Ps 137:3-4|Eccl 3:4|Dan 6:18|Rom 12:15|Jas 5:15
-Prov	25	21	If thine enemy be hungry, give him bread to eat; and if he be thirsty, give him water to drink:	Prov 24:17|Exod 23:4-5|Matt 5:44|Luke 10:33-36|Rom 12:20-21
+Prov	25	21	*	Prov 24:17|Exod 23:4-5|Matt 5:44|Luke 10:33-36|Rom 12:20-21
 Prov	25	22	the Lord	2 Sam 16:12|Matt 10:13|1 Cor 15:18
 Prov	25	23	north	Job 37:22
 Prov	25	23	so	Prov 26:20|Ps 15:3|Ps 101:5|Rom 1:30|2 Cor 12:20
-Prov	25	24	It is better to dwell in the corner of the housetop, than with a brawling woman and in a wide house.	Prov 19:13|Prov 21:9,19|Prov 27:15-16
+Prov	25	24	*	Prov 19:13|Prov 21:9,19|Prov 27:15-16
 Prov	25	25	cold	Gen 21:16-19|Exod 17:2-3,6|Judg 15:18-19|2 Sam 23:15|Ps 42:1-2|Ps 63:1|Isa 55:1|Jer 18:14|John 7:37|Rev 21:6|Rev 22:17
 Prov	25	25	so	Prov 15:30|Isa 52:7|Nah 1:15|Luke 2:10-11|Rom 10:15|1 Tim 1:15
 Prov	25	26	A righteous man falling down before the wicked is as a troubled fountain, and a corrupt spring.	Gen 4:8|1 Sam 22:14-18|2 Chr 24:21-22|Matt 23:34-37|Matt 26:69-74|Acts 7:52|1 Thess 2:15|Rev 17:6
@@ -31457,8 +31457,8 @@ Eccl	4	4	every	Gen 4:4-8|Gen 37:2-11|1 Sam 18:8-9,14-16,29-30|Prov 27:4|Matt 27:
 Eccl	4	4	This is	Eccl 4:16|Eccl 1:14|Eccl 2:21,26|Eccl 6:9,11|Gen 37:4,11
 Eccl	4	5	fool	Prov 6:10-11|Prov 12:27|Prov 13:4|Prov 20:4|Prov 24:33-34
 Eccl	4	5	eateth	Job 13:14|Prov 11:17|Isa 9:20
-Eccl	4	6	Better is an handful with quietness, than both the hands full with travail and vexation of spirit.	Ps 37:16|Prov 15:16-17|Prov 16:8|Prov 17:1
-Eccl	4	7	Then I returned, and I saw vanity under the sun.	Eccl 4:1|Ps 78:33|Zech 1:6
+Eccl	4	6	*	Ps 37:16|Prov 15:16-17|Prov 16:8|Prov 17:1
+Eccl	4	7	*	Eccl 4:1|Ps 78:33|Zech 1:6
 Eccl	4	8	one	Eccl 4:9-12|Gen 2:18|Isa 56:3-5
 Eccl	4	8	he hath	Gen 15:2-3
 Eccl	4	8	no	Isa 5:8
@@ -31489,7 +31489,7 @@ Eccl	5	3	a fool's	Eccl 10:12-14|Prov 10:19|Prov 15:2
 Eccl	5	4	vowest	Gen 28:20|Gen 35:1,3|Num 30:2|Deut 23:21-23|Ps 50:14|Ps 76:11|Ps 119:106|Isa 19:21|Matt 5:33
 Eccl	5	4	for	Ps 147:10-11|Mal 1:10|Heb 10:6
 Eccl	5	4	pay	Ps 66:13-14|Ps 116:14,16-18|Jonah 2:9
-Eccl	5	5	Better is it that thou shouldest not vow, than that thou shouldest vow and not pay.	Deut 23:22|Prov 20:25|Acts 5:4
+Eccl	5	5	*	Deut 23:22|Prov 20:25|Acts 5:4
 Eccl	5	6	thy mouth	Eccl 5:1-2|Jas 1:26|Jas 3:2
 Eccl	5	6	before	Lev 5:4-5|Gen 48:16|Hos 12:4-5|Mal 2:7|Mal 3:1|Acts 7:30-35|1 Cor 11:10|1 Tim 5:21|Heb 1:14
 Eccl	5	6	it was	Lev 5:4-6|Lev 27:9-10
@@ -31508,12 +31508,12 @@ Eccl	5	10	He that	Eccl 4:8|Eccl 6:7|Ps 52:1,7|Ps 62:10|Prov 30:15-16|Hab 2:5-7|M
 Eccl	5	10	this	Eccl 1:17|Eccl 2:11,17-18,26|Eccl 3:19|Eccl 4:4,8,16
 Eccl	5	11	they	Gen 12:16|Gen 13:2,5-7|1 Kgs 4:22-23|1 Kgs 5:13-16|Neh 5:17-18|Ps 119:36-37
 Eccl	5	11	what	Eccl 6:9|Eccl 11:9|Josh 7:21-25|Prov 23:5|Jer 17:11|Hab 2:13|1 John 2:16
-Eccl	5	12	The sleep of a labouring man is sweet, whether he eat little or much: but the abundance of the rich will not suffer him to sleep.	Ps 4:8|Ps 127:2|Prov 3:24|Jer 31:26
+Eccl	5	12	*	Ps 4:8|Ps 127:2|Prov 3:24|Jer 31:26
 Eccl	5	13	a sore	Eccl 4:8|Eccl 6:1-2
 Eccl	5	13	riches	Eccl 8:9|Gen 13:5-11|Gen 14:16|Gen 19:14,26,31-38|Prov 1:11-13,19,32|Prov 11:4,24-25|Isa 2:20|Isa 32:6-8|Zeph 1:18|Luke 12:16-21|Luke 16:1-13,19,22-23|Luke 18:22-23|Luke 19:8|1 Tim 6:9-10|Jas 2:5-7|Jas 5:1-4
 Eccl	5	14	those	Eccl 2:26|Job 5:5|Job 20:15-29|Job 27:16-17|Ps 39:6|Prov 23:5|Hag 1:9|Hag 2:16-17|Matt 6:19-20
 Eccl	5	14	and he	1 Sam 2:6-8,36|1 Kgs 14:26|Ps 109:9-12
-Eccl	5	15	As he came forth of his mother's womb, naked shall he return to go as he came, and shall take nothing of his labour, which he may carry away in his hand.	Job 1:21|Ps 49:17|Luke 12:20|1 Tim 6:7
+Eccl	5	15	*	Job 1:21|Ps 49:17|Luke 12:20|1 Tim 6:7
 Eccl	5	16	a sore	Eccl 5:13|Eccl 2:22-23
 Eccl	5	16	what	1 Sam 12:21|Jer 2:8|Mark 8:36
 Eccl	5	16	for	Eccl 1:3|Prov 11:29|Isa 26:18|Hos 8:7|John 6:27
@@ -31525,7 +31525,7 @@ Eccl	5	19	to whom	Eccl 2:24|Eccl 3:13|Eccl 6:2|Deut 8:18|1 Kgs 3:13
 Eccl	5	19	this is	Eccl 2:24-26
 Eccl	5	20	For he shall not much remember	Ps 37:16
 Eccl	5	20	because	Deut 28:8-12,47|Ps 4:6-7|Isa 64:5|Isa 65:13-14,21-24|Rom 5:1,5-11
-Eccl	6	1	There is an evil which I have seen under the sun, and it is common among men:	Eccl 5:13
+Eccl	6	1	*	Eccl 5:13
 Eccl	6	2	a man	Eccl 5:19|1 Kgs 3:13|1 Chr 29:25,28|2 Chr 1:11|Dan 5:18
 Eccl	6	2	so	Eccl 2:4-10|Deut 8:7-10|Judg 18:10|Job 21:9-15|Ps 17:14|Ps 73:7|Luke 12:19-20
 Eccl	6	2	but	Deut 28:33,43|Ps 39:6|Lam 5:2|Hos 7:9
@@ -31549,7 +31549,7 @@ Eccl	6	9	this	Eccl 6:2|Eccl 1:2,14|Eccl 2:11,22-23|Eccl 4:4
 Eccl	6	10	which	Eccl 1:9-11|Eccl 3:15
 Eccl	6	10	and it	Gen 3:9,17-19|Job 14:1-4|Ps 39:6|Ps 82:6-7|Ps 103:15
 Eccl	6	10	neither	Job 9:3-4,32|Job 33:13|Job 40:2|Isa 45:9-10|Jer 49:19|Rom 9:19-20
-Eccl	6	11	Seeing there be many things that increase vanity, what is man the better?	Eccl 1:6-9,17-18|Eccl 2:3-11|Eccl 3:19|Eccl 4:1-4,8,16|Eccl 5:7|Ps 73:6|Hos 12:1
+Eccl	6	11	*	Eccl 1:6-9,17-18|Eccl 2:3-11|Eccl 3:19|Eccl 4:1-4,8,16|Eccl 5:7|Ps 73:6|Hos 12:1
 Eccl	6	12	who knoweth	Eccl 2:3|Eccl 12:13|Ps 4:6|Ps 16:5|Ps 17:15|Ps 47:4|Lam 3:24-27|Mic 6:8
 Eccl	6	12	the days of his vain life	Eccl 8:13|Eccl 9:6|1 Chr 29:15|Job 8:9|Job 14:2|Ps 39:5-6|Ps 89:47|Ps 90:10-12|Ps 102:11|Ps 109:23|Ps 144:4|Jas 4:14
 Eccl	6	12	for who can	Eccl 3:22|Eccl 8:7|Job 14:21
@@ -31595,14 +31595,14 @@ Eccl	7	17	not	Jer 2:33-34|Ezek 8:17|Ezek 16:20|Jas 1:21
 Eccl	7	17	why	Gen 38:7-10|1 Sam 25:38|Job 15:32-33|Ps 55:23|Prov 10:27|Acts 5:5,10|Acts 12:23
 Eccl	7	18	good	Eccl 11:6|Prov 4:25-27|Prov 8:20|Luke 11:42
 Eccl	7	18	for	Eccl 8:12|Eccl 12:13|Ps 25:12-14|Ps 145:19-20|Jer 32:40|Mal 4:2|Luke 1:50
-Eccl	7	19	Wisdom strengtheneth the wise more than ten mighty men which are in the city.	Eccl 9:15-18|2 Sam 20:16-22|Prov 21:22|Prov 24:5|Col 1:9-11
+Eccl	7	19	*	Eccl 9:15-18|2 Sam 20:16-22|Prov 21:22|Prov 24:5|Col 1:9-11
 Eccl	7	20	there	1 Kgs 8:46|2 Chr 6:36|Job 15:14-16|Ps 130:3|Ps 143:2|Prov 20:9|Isa 53:6|Rom 3:23|Jas 3:2|1 John 1:8-10
 Eccl	7	20	doeth	Isa 64:6
 Eccl	7	21	take no heed	2 Sam 19:19
 Eccl	7	21	unto	2 Sam 16:10|Isa 29:21|1 Cor 13:5-7
 Eccl	7	22	also	1 Kgs 2:44|Matt 15:19|Matt 18:32-35|John 8:7-9|Jas 3:9
 Eccl	7	23	I said	Gen 3:5|1 Kgs 3:11-12|1 Kgs 11:1-8|Rom 1:22|1 Cor 1:20
-Eccl	7	24	That which is far off, and exceeding deep, who can find it out?	Deut 30:11-14|Job 11:7-8|Job 28:12-23,28|Ps 36:6|Ps 139:6|Isa 55:8-9|Rom 11:33|1 Tim 6:16
+Eccl	7	24	*	Deut 30:11-14|Job 11:7-8|Job 28:12-23,28|Ps 36:6|Ps 139:6|Isa 55:8-9|Rom 11:33|1 Tim 6:16
 Eccl	7	25	I applied mine heart	Eccl 1:13-17|Eccl 2:1-3,12,20
 Eccl	7	25	the reason	Eccl 7:27|Eccl 2:15|Eccl 3:16-17|Eccl 9:1-2|Jer 12:1-2|2 Pet 2:3-9|2 Pet 3:3-9
 Eccl	7	25	know	Eccl 9:3|Eccl 10:13|Gen 34:7|Josh 7:13|2 Sam 13:12|Prov 17:12|Prov 26:11
@@ -31703,7 +31703,7 @@ Eccl	10	5	an evil	Eccl 4:7|Eccl 5:13|Eccl 6:1|Eccl 9:3
 Eccl	10	5	as an	Eccl 3:16|Eccl 4:1
 Eccl	10	6	Folly	Judg 9:14-20|1 Kgs 12:13-14|Esth 3:1|Ps 12:8|Prov 28:12,28
 Eccl	10	6	the rich	Jas 2:3-5
-Eccl	10	7	I have seen servants upon horses, and princes walking as servants upon the earth.	Prov 19:10|Prov 30:22
+Eccl	10	7	*	Prov 19:10|Prov 30:22
 Eccl	10	8	that	Judg 9:5,53-57|2 Sam 17:23|2 Sam 18:15|Esth 7:10|Ps 7:15-16|Ps 9:15-16|Prov 26:27
 Eccl	10	8	a serpent	Amos 5:19|Amos 9:3
 Eccl	10	10	wisdom	Eccl 10:15|Eccl 9:15-17|Gen 41:33-39|Exod 18:19-23|1 Kgs 3:9|1 Chr 12:32|2 Chr 23:4-11|Matt 10:16|Acts 6:1-9|Acts 15:2-21|Rom 16:19|1 Cor 14:20|Eph 5:15-17|Col 4:5|Jas 1:5
@@ -31737,7 +31737,7 @@ Eccl	11	2	seven	Job 5:19|Prov 6:16|Mic 5:5|Matt 18:22|Luke 17:4
 Eccl	11	2	for	Dan 4:27|Acts 11:28-30|Gal 6:1|Eph 5:16|Heb 13:3
 Eccl	11	3	the clouds	1 Kgs 18:45|Ps 65:9-13|Isa 55:10-11|1 John 3:17
 Eccl	11	3	if the tree	Matt 3:10|Luke 13:7|Luke 16:22-26
-Eccl	11	4	He that observeth the wind shall not sow; and he that regardeth the clouds shall not reap.	Prov 3:27|Prov 20:4|Prov 22:13
+Eccl	11	4	*	Prov 3:27|Prov 20:4|Prov 22:13
 Eccl	11	5	thou knowest not what	John 3:8
 Eccl	11	5	nor	Ps 139:14-15
 Eccl	11	5	even	Eccl 7:24|Eccl 8:17|Job 5:9|Job 26:5-14|Job 36:24-33|Job 37:23|Job 38:4-41|Job 39:1-30|Ps 40:5|Ps 92:5|Ps 104:24|Isa 40:28|Rom 11:33
@@ -31771,7 +31771,7 @@ Eccl	12	5	the mourners	Gen 50:3-10|Jer 9:17-20|Mark 5:38-39
 Eccl	12	7	dust	Eccl 3:20|Gen 3:19|Gen 18:27|Job 4:19-20|Job 7:21|Job 20:11|Job 34:14-15|Ps 90:3|Ps 146:4|Dan 12:2
 Eccl	12	7	the spirit	Eccl 3:21
 Eccl	12	7	God	Gen 2:7|Num 16:22|Num 27:16|Isa 57:16|Jer 38:16|Zech 12:1|Heb 12:9,23
-Eccl	12	8	Vanity of vanities, saith the preacher; all is vanity.	Eccl 1:2,14|Eccl 2:17|Eccl 4:4|Eccl 6:12|Eccl 8:8|Ps 62:9
+Eccl	12	8	*	Eccl 1:2,14|Eccl 2:17|Eccl 4:4|Eccl 6:12|Eccl 8:8|Ps 62:9
 Eccl	12	9	he still	1 Kgs 8:12-21|1 Kgs 10:8
 Eccl	12	9	he gave	1 Kgs 4:32|Prov 1:1|Prov 10:1|Prov 25:1
 Eccl	12	10	Preacher	Eccl 1:1,12
@@ -31817,7 +31817,7 @@ Song	1	9	O my	Song 2:2,10,13|Song 4:1,7|Song 5:2|Song 6:4|John 15:14-15
 Song	1	9	to a	1 Kgs 10:28|2 Chr 1:14-17|Isa 31:1
 Song	1	10	thy cheeks	Gen 24:22,47|Isa 3:18-21|Ezek 16:11-13|2 Pet 1:3-4
 Song	1	10	thy neck	Song 4:9|Gen 41:42|Num 31:50|Prov 1:9|1 Pet 3:4
-Song	1	11	We will make thee borders of gold with studs of silver.	Song 8:9|Gen 1:26|Ps 149:4|Eph 5:25-27|Phil 3:21
+Song	1	11	*	Song 8:9|Gen 1:26|Ps 149:4|Eph 5:25-27|Phil 3:21
 Song	1	12	the king	Song 7:5|Ps 45:1|Matt 22:11|Matt 25:34
 Song	1	12	sitteth	Song 4:16|Matt 22:4|Matt 26:26-28|Luke 24:30-32|Rev 3:20
 Song	1	12	my	Song 4:13-16|John 12:3|Phil 4:18|Rev 8:3-4
@@ -31845,7 +31845,7 @@ Song	2	4	his banner	Song 6:4|Job 1:10|Ps 60:4|Isa 11:10|John 15:9-15|Rom 5:8-10|
 Song	2	5	Stay	Ps 4:6-7|Ps 42:1-2|Ps 63:1-3,8|Isa 26:8-9|Luke 24:32|Phil 1:23
 Song	2	5	flagons	2 Sam 6:19|Hos 3:1
 Song	2	5	for	Song 5:8|2 Sam 13:1-2|Ps 119:130-131
-Song	2	6	His left hand is under my head, and his right hand doth embrace me.	Song 8:3-5|Isa 54:5-10|Isa 62:4-5|Jer 32:41|Zeph 3:17|John 3:29|Eph 5:25-29
+Song	2	6	*	Song 8:3-5|Isa 54:5-10|Isa 62:4-5|Jer 32:41|Zeph 3:17|John 3:29|Eph 5:25-29
 Song	2	7	charge you	Matt 26:63
 Song	2	7	O ye	Song 1:5|Song 5:8,16
 Song	2	7	by the roes	Song 3:5|Prov 5:19
@@ -31921,7 +31921,7 @@ Song	4	5	two breasts	Song 1:13|Song 7:3,7|Song 8:1,10|Prov 5:19|Isa 66:10-12|1 P
 Song	4	5	feed	Song 2:16|Song 6:3
 Song	4	6	day	Song 2:17|Mal 4:2|Luke 1:78|2 Pet 1:19|1 John 2:8|Rev 22:16
 Song	4	6	the mountain	Exod 20:24|Exod 30:8,23-26|Exod 37:29|Deut 12:5-6|Ps 66:15|Isa 2:2|Mal 1:11|Luke 1:9-10|Rev 5:8
-Song	4	7	Thou art all fair, my love; there is no spot in thee.	Song 4:1|Song 5:16|Num 24:5|Ps 45:11,13|Eph 5:25-27|Col 1:22|2 Pet 3:14|Jude 1:24|Rev 21:2
+Song	4	7	*	Song 4:1|Song 5:16|Num 24:5|Ps 45:11,13|Eph 5:25-27|Col 1:22|2 Pet 3:14|Jude 1:24|Rev 21:2
 Song	4	8	with me	Song 2:13|Song 7:11|Ps 45:10|Prov 9:6|John 12:26|Col 3:1-2
 Song	4	8	from Lebanon	Deut 3:25
 Song	4	8	Shenir	Deut 3:9|Josh 12:1
@@ -32039,7 +32039,7 @@ Song	7	1	the joints	Dan 2:32|Eph 4:15-16|Col 2:19
 Song	7	1	the work	Exod 28:15|Exod 35:35
 Song	7	2	navel	Prov 3:8
 Song	7	2	thy belly	Song 5:14|Ps 45:16|Isa 46:3|Jer 1:5|Rom 7:4
-Song	7	3	Thy two breasts are like two young roes that are twins.	Song 4:5|Song 6:6
+Song	7	3	*	Song 4:5|Song 6:6
 Song	7	4	neck	Song 1:10|Song 4:4
 Song	7	4	ivory	Song 5:14|1 Kgs 10:18,22|1 Kgs 22:39|Ps 45:8|Ps 144:12
 Song	7	4	thine eyes	Song 4:1,9|Song 6:5|Eph 1:17-18|Eph 3:18-19
@@ -32051,7 +32051,7 @@ Song	7	5	head	Isa 35:2|Eph 1:22|Eph 4:15-16|Col 1:18|Col 2:19
 Song	7	5	Carmel	Mic 7:14
 Song	7	5	the hair	Song 4:1|Song 5:11|Rev 1:14
 Song	7	5	the king	Song 1:17|Gen 32:26|Ps 68:24|Ps 87:2|Matt 18:20|Matt 28:20
-Song	7	6	How fair and how pleasant art thou, O love, for delights!	Song 7:10|Song 1:15-16|Song 2:14|Song 4:7,10|Ps 45:11|Isa 62:4-5|Zeph 3:17
+Song	7	6	*	Song 7:10|Song 1:15-16|Song 2:14|Song 4:7,10|Ps 45:11|Isa 62:4-5|Zeph 3:17
 Song	7	7	thy stature	Ps 92:12|Jer 10:5|Eph 4:13
 Song	7	7	thy breasts	Song 7:3,8|Song 1:13|Song 4:5|Song 8:8|Isa 66:10|Eph 3:17
 Song	7	8	I will go	Song 4:16|Song 5:1|Jer 32:41|John 14:21-23
@@ -32079,7 +32079,7 @@ Song	8	2	bring	Song 3:4|Gal 4:26
 Song	8	2	who	Luke 16:29-31|John 5:39,46-47|Acts 17:11-12|2 Tim 3:15|1 Pet 1:10-12|2 Pet 1:19|Rev 19:10
 Song	8	2	I would cause	Song 4:10-16|Song 5:1|Song 7:9,12
 Song	8	2	spiced	Prov 9:2
-Song	8	3	His left hand should be under my head, and his right hand should embrace me.	Song 2:6|Deut 33:27|Isa 62:4-5|2 Cor 12:9
+Song	8	3	*	Song 2:6|Deut 33:27|Isa 62:4-5|2 Cor 12:9
 Song	8	4	charge	Song 2:7|Song 3:5
 Song	8	5	Who is this	Song 3:6|Song 6:10
 Song	8	5	from the	Song 4:8|Ps 45:10-11|Ps 107:2-8|Isa 40:3|Isa 43:19|Jer 2:2|Rev 12:6
@@ -33757,7 +33757,7 @@ Isa	35	2	and rejoice	Isa 42:10-12|Isa 49:13|Isa 55:12-13|1 Chr 16:33|Ps 65:12-13
 Isa	35	2	the glory	Isa 33:9|Isa 41:19|Isa 60:13,21|Isa 61:3|Isa 65:8-10|Ps 72:16|Hos 14:6-7
 Isa	35	2	the excellency	Isa 60:13|Ezek 34:25-26|Amos 9:13-15|Mic 7:14-15|Zeph 3:19-20|Zech 14:20-21|Acts 4:32-33
 Isa	35	2	they shall	Isa 6:3|Isa 40:5|Isa 60:1-3,19|Isa 66:18-19|Exod 33:18-19|Ps 50:2|Ps 72:19|Ps 97:6|Ps 102:15-16|Hab 2:14|John 12:41|John 17:24|2 Cor 3:18|2 Cor 4:6|Rev 21:23
-Isa	35	3	Strengthen ye the weak hands, and confirm the feeble knees.	Isa 40:1-2|Isa 52:1-2|Isa 57:14-16|Judg 7:11|Job 4:3-4|Job 16:5|Luke 22:32,43|Acts 18:23|Heb 12:12
+Isa	35	3	*	Isa 40:1-2|Isa 52:1-2|Isa 57:14-16|Judg 7:11|Job 4:3-4|Job 16:5|Luke 22:32,43|Acts 18:23|Heb 12:12
 Isa	35	4	fearful	Isa 28:16|Isa 32:4|Ps 116:11|Hab 2:3
 Isa	35	4	Be strong	Isa 44:2|Josh 1:6-7|1 Chr 28:20|Dan 10:19|Hag 2:4|Eph 6:10|2 Tim 2:1
 Isa	35	4	fear not	Isa 41:10-14|Isa 43:1-6|Isa 54:4-5|Zeph 3:16-17|Rev 2:10
@@ -35319,7 +35319,7 @@ Isa	66	5	Your	Ps 38:20|Song 1:6|Matt 5:10-12|Matt 10:22|Luke 6:22-23|John 9:34|J
 Isa	66	5	Let	Isa 5:19
 Isa	66	5	but	Acts 2:33-47|2 Thess 1:6-10|Titus 2:13|Heb 9:28|1 Pet 4:12-14
 Isa	66	6	a voice of the Lord	Isa 34:8|Isa 59:18|Isa 65:5-7|Joel 3:7-16|Amos 1:2
-Isa	66	7	Before she travailed, she brought forth; before her pain came, she was delivered of a man child.	Isa 54:1|Gal 4:26|Rev 12:1-5
+Isa	66	7	*	Isa 54:1|Gal 4:26|Rev 12:1-5
 Isa	66	8	hath heard	Isa 64:4|1 Cor 2:9
 Isa	66	8	shall a nation	Isa 49:20-22|Acts 2:41|Acts 4:4|Acts 21:20|Rom 15:18-21
 Isa	66	9	bring to	Isa 37:3|Gen 18:14
@@ -35338,7 +35338,7 @@ Isa	66	14	your bones	Isa 26:19|Prov 3:8|Prov 17:22|Ezek 37:1-14|Hos 14:4-8
 Isa	66	14	the hand	Isa 66:5|Isa 65:12-16|Ezra 7:9|Ezra 8:18,22,31|Mal 3:18|Heb 10:27
 Isa	66	15	the Lord	Isa 30:27-28,33|Ps 11:6|Ps 21:9|Ps 50:3|Ps 97:3|Amos 7:4|Matt 22:7|2 Thess 1:6-9|2 Pet 3:10-12
 Isa	66	15	with his	Jer 4:3|Dan 11:40
-Isa	66	16	For by fire and by his sword will the LORD plead with all flesh: and the slain of the LORD shall be many.	Isa 27:1|Isa 34:5-10|Ezek 38:21-22|Ezek 39:2-10|Rev 19:11-21
+Isa	66	16	*	Isa 27:1|Isa 34:5-10|Ezek 38:21-22|Ezek 39:2-10|Rev 19:11-21
 Isa	66	17	sanctify	Isa 1:29|Isa 65:3-4
 Isa	66	17	eating	Lev 11:2-8|Deut 14:3-8
 Isa	66	18	I know	Isa 37:28|Deut 31:21|Amos 5:12|John 5:42|Rev 2:2,9,13
@@ -35355,7 +35355,7 @@ Isa	66	20	bring all	Isa 43:6|Isa 49:12-26|Isa 54:3|Isa 60:3-14
 Isa	66	20	an offering	Rom 12:1-2|Rom 15:16|Phil 2:17|1 Pet 2:5
 Isa	66	20	upon horses	Isa 60:9
 Isa	66	20	my holy	Isa 11:9|Isa 56:7|Isa 65:11,25
-Isa	66	21	And I will also take of them for priests and for Levites, saith the LORD.	Isa 61:6|Exod 19:6|Jer 13:18-22|1 Pet 2:5,9|Rev 1:6|Rev 5:10|Rev 20:6
+Isa	66	21	*	Isa 61:6|Exod 19:6|Jer 13:18-22|1 Pet 2:5,9|Rev 1:6|Rev 5:10|Rev 20:6
 Isa	66	22	the new	Isa 65:17|Heb 12:27-28|2 Pet 3:13|Rev 21:1
 Isa	66	22	so shall	Matt 28:20|John 10:27-29|1 Pet 1:4-5
 Isa	66	23	that from	Isa 1:13-14|2 Kgs 4:23|Ps 81:3-4|Ezek 46:1,6|Col 2:16-17
@@ -36006,7 +36006,7 @@ Jer	9	26	Egypt	Jer 25:9-26|Jer 27:3-7|Jer 46:1-28|Isa 13:1-22|Ezek 24:1-27|Amos 
 Jer	9	26	Judah	Isa 19:24-25
 Jer	9	26	in the utmost corners	Jer 25:23|Jer 49:32
 Jer	9	26	uncircumcised in	Jer 4:4|Lev 26:41|Deut 30:6|Ezek 44:7,9|Acts 7:51|Rom 2:28-29
-Jer	10	1	Hear ye the word which the LORD speaketh unto you, O house of Israel:	Jer 2:4|Jer 13:15-17|Jer 22:2|Jer 42:15|1 Kgs 22:19|Ps 50:7|Isa 1:10|Isa 28:14|Hos 4:1|Amos 7:16|1 Thess 2:13|Rev 2:29
+Jer	10	1	*	Jer 2:4|Jer 13:15-17|Jer 22:2|Jer 42:15|1 Kgs 22:19|Ps 50:7|Isa 1:10|Isa 28:14|Hos 4:1|Amos 7:16|1 Thess 2:13|Rev 2:29
 Jer	10	2	Learn	Lev 18:3|Lev 20:23|Deut 12:30-31|Ezek 20:32
 Jer	10	2	be	Isa 47:12-14|Luke 21:25-28
 Jer	10	3	customs	Jer 10:8|Jer 2:5|Lev 18:30|1 Kgs 18:26-28|Matt 6:7|Rom 1:21|1 Pet 1:18
@@ -36699,7 +36699,7 @@ Jer	23	1	Woe	Jer 2:8,26|Ezek 13:3|Ezek 34:2|Zech 11:17|Matt 23:13-29|Luke 11:42-
 Jer	23	1	pastors	Jer 23:2,11-15|Jer 2:8|Jer 10:21|Jer 12:10|Jer 22:22|Jer 25:34-36|Jer 50:6|Isa 56:9-12|Ezek 22:25-29|Ezek 34:2-10,21|Mic 3:11-12|Zeph 3:3-4|Zech 11:5-7,15-17|Matt 9:36|Matt 15:14|John 10:10,12
 Jer	23	2	and have	Matt 25:36,43|Jas 1:27
 Jer	23	2	I	Jer 23:34|Jer 5:9,29|Jer 8:12|Jer 11:22|Jer 13:21|Exod 32:34|Hos 2:13|Mic 7:4
-Jer	23	3	And I will gather the remnant of my flock out of all countries whither I have driven them, and will bring them again to their folds; and they shall be fruitful and increase.	Jer 29:14|Jer 30:3|Jer 31:8|Jer 32:37|Deut 30:3-5|Ps 106:47|Isa 11:11-16|Isa 27:12-13|Isa 43:5-6|Ezek 11:17|Ezek 34:13-31|Ezek 36:24,37|Ezek 37:21-27|Ezek 39:27-28|Amos 9:14-15|Mic 7:12|Zeph 3:19-20|Zech 10:8-12
+Jer	23	3	*	Jer 29:14|Jer 30:3|Jer 31:8|Jer 32:37|Deut 30:3-5|Ps 106:47|Isa 11:11-16|Isa 27:12-13|Isa 43:5-6|Ezek 11:17|Ezek 34:13-31|Ezek 36:24,37|Ezek 37:21-27|Ezek 39:27-28|Amos 9:14-15|Mic 7:12|Zeph 3:19-20|Zech 10:8-12
 Jer	23	4	I	Jer 3:14-15|Jer 33:26|Ps 78:70-72|Isa 11:11|Ezek 34:23-31|Hos 3:3-5|Mic 5:2,4-5|Mic 7:14|John 21:15-17|Acts 20:28-29|1 Pet 5:1-4
 Jer	23	4	neither	Num 31:49|John 6:39-40|John 10:27-30|John 17:12|John 18:9|1 Pet 1:5
 Jer	23	5	the days	Jer 30:3|Jer 31:27,31-38|Jer 33:14|Heb 8:8
@@ -37011,7 +37011,7 @@ Jer	29	2	eunuchs	2 Kgs 9:32|2 Kgs 20:18|Dan 1:3-21
 Jer	29	3	Shaphan	Jer 26:24|Jer 39:14|2 Kgs 22:8|Ezek 8:11
 Jer	29	3	Gemariah	Jer 36:25|2 Kgs 22:12|2 Chr 34:20
 Jer	29	4	whom	Jer 24:5|Isa 5:5|Isa 10:5-6|Isa 45:7|Isa 59:1-2|Amos 3:6
-Jer	29	5	Build ye houses, and dwell in them; and plant gardens, and eat the fruit of them;	Jer 29:10,28|Ezek 28:26
+Jer	29	5	*	Jer 29:10,28|Ezek 28:26
 Jer	29	6	Take ye	Jer 16:2-4|Gen 1:27-28|Gen 9:7|1 Tim 5:14
 Jer	29	6	take wives	Gen 21:21|Gen 24:3-4,51,60|Gen 28:1-4|Gen 29:19|Gen 34:4|Judg 1:12-14|Judg 12:9|Judg 14:2|1 Cor 7:36-38
 Jer	29	7	seek	Dan 4:27|Dan 6:4-5|Rom 13:1,5|1 Pet 2:13-17
@@ -37236,7 +37236,7 @@ Jer	32	2	in the	Neh 3:25
 Jer	32	3	Zedekiah	Jer 2:30|Jer 5:3|2 Kgs 6:31-32|2 Chr 28:22
 Jer	32	3	Wherefore	Jer 26:8-9|Jer 38:4|Exod 5:4|Amos 7:13|Luke 20:2|Acts 6:12-14
 Jer	32	3	Behold	Jer 32:28-29|Jer 21:4-7|Jer 27:8|Jer 34:2-3|Jer 37:6-10|Jer 38:8
-Jer	32	4	And Zedekiah king of Judah shall not escape out of the hand of the Chaldeans, but shall surely be delivered into the hand of the king of Babylon, and shall speak with him mouth to mouth, and his eyes shall behold his eyes;	Jer 37:17|Jer 38:18,23|Jer 39:4-7|Jer 52:8-11|2 Kgs 25:4-7|Ezek 12:12-13|Ezek 17:13-21|Ezek 21:25-26
+Jer	32	4	*	Jer 37:17|Jer 38:18,23|Jer 39:4-7|Jer 52:8-11|2 Kgs 25:4-7|Ezek 12:12-13|Ezek 17:13-21|Ezek 21:25-26
 Jer	32	5	until	Jer 27:22|Jer 34:4-5
 Jer	32	5	though	Jer 2:37|Jer 21:4-5|Jer 33:5|Jer 37:10|Num 14:41|2 Chr 13:12|2 Chr 24:20|Prov 21:30|Ezek 17:9-10,15
 Jer	32	7	Behold	1 Kgs 14:5|Mark 11:2-6|Mark 14:13-16
@@ -37304,7 +37304,7 @@ Jer	32	36	now	Jer 16:12-15|Isa 43:24-25|Isa 57:17-18|Ezek 36:31-32|Hos 2:14|Rom 
 Jer	32	36	It	Jer 32:3,24,28
 Jer	32	37	I will gather	Jer 23:3,8|Jer 29:14|Jer 30:18|Jer 31:10|Jer 33:7|Deut 30:3-6|Ps 106:47|Isa 11:11-16|Ezek 11:17|Ezek 34:12-14|Ezek 36:24|Ezek 37:21-25|Ezek 39:25-29|Hos 1:11|Hos 3:5|Amos 9:14-15|Obad 1:17-21|Zeph 3:20
 Jer	32	37	I will cause	Jer 23:6|Jer 33:16|Ezek 34:25-28|Joel 3:20|Zech 2:4-5|Zech 3:10|Zech 14:11
-Jer	32	38	And they shall be my people, and I will be their God:	Jer 24:7|Jer 30:22|Jer 31:1,33|Gen 17:7|Deut 26:17-19|Ps 144:15|Ezek 11:19-20|Ezek 36:28|Ezek 37:27|Ezek 39:22,28|Zech 13:9|Heb 8:10|Heb 11:16|Rev 21:7
+Jer	32	38	*	Jer 24:7|Jer 30:22|Jer 31:1,33|Gen 17:7|Deut 26:17-19|Ps 144:15|Ezek 11:19-20|Ezek 36:28|Ezek 37:27|Ezek 39:22,28|Zech 13:9|Heb 8:10|Heb 11:16|Rev 21:7
 Jer	32	39	I	2 Chr 30:12|Isa 52:8|Ezek 11:19-20|Ezek 36:26|Ezek 37:22|John 17:21|Acts 4:32|2 Cor 13:11|Phil 2:1-2
 Jer	32	39	one way	Jer 6:16|Isa 35:8|John 14:6|Heb 10:20
 Jer	32	39	they may	Jer 32:40|Gen 22:12|Ps 112:1|Prov 14:26-27|Prov 23:17|Acts 9:31
@@ -38717,7 +38717,7 @@ Lam	3	11	pulled	Job 16:12-13|Ps 50:22|Jer 5:6|Jer 51:20-22|Dan 2:40-44|Dan 7:23|
 Lam	3	11	he hath made	Lam 1:13|Job 16:7|Isa 3:26|Jer 6:8|Jer 9:10-11|Jer 19:8|Jer 32:43|Matt 23:38|Rev 18:19
 Lam	3	12	bent	Job 6:4|Job 7:20|Job 16:12-13|Ps 7:12-13|Ps 38:2
 Lam	3	13	arrows	Deut 32:23|Job 6:4|Job 41:28
-Lam	3	14	I was a derision to all my people; and their song all the day.	Lam 3:63|Neh 4:2-4|Job 30:1-9|Ps 22:6-7|Ps 35:15-16|Ps 44:13|Ps 69:11-12|Ps 79:4|Ps 123:3-4|Ps 137:3|Jer 20:7|Jer 48:27|Matt 27:39-44|1 Cor 4:9-13
+Lam	3	14	*	Lam 3:63|Neh 4:2-4|Job 30:1-9|Ps 22:6-7|Ps 35:15-16|Ps 44:13|Ps 69:11-12|Ps 79:4|Ps 123:3-4|Ps 137:3|Jer 20:7|Jer 48:27|Matt 27:39-44|1 Cor 4:9-13
 Lam	3	15	filled	Lam 3:19|Ruth 1:20|Job 9:18|Ps 60:3|Isa 51:17-22|Jer 9:15|Jer 23:15|Jer 25:15-18,27
 Lam	3	16	broken	Job 4:10|Ps 3:7|Ps 58:6
 Lam	3	16	gravel	Prov 20:17|Matt 7:9|Luke 11:11
@@ -38774,7 +38774,7 @@ Lam	3	45	as	Lam 3:14|Lam 2:15|Lam 4:14-15|Deut 28:13,37,44|1 Cor 4:13
 Lam	3	46	have	Lam 2:16|Exod 11:7|Job 30:9-11|Ps 22:6-8|Ps 44:13-14|Ps 79:4,10|Matt 27:38-45
 Lam	3	47	Fear	Isa 24:17-18|Isa 51:19|Jer 48:43-44|Luke 21:35
 Lam	3	47	desolation	Lam 1:4,13|Lam 2:1-9
-Lam	3	48	Mine eye runneth down with rivers of water for the destruction of the daughter of my people.	Lam 2:11,18|Ps 119:136|Jer 4:19|Jer 9:1,18|Jer 13:17|Rom 9:1-3
+Lam	3	48	*	Lam 2:11,18|Ps 119:136|Jer 4:19|Jer 9:1,18|Jer 13:17|Rom 9:1-3
 Lam	3	49	and	Lam 1:16|Ps 77:2|Jer 14:17
 Lam	3	50	Till the LORD look down, and behold from heaven.	Lam 2:20|Lam 5:1|Ps 80:14-16|Ps 102:19-20|Isa 62:6-7|Isa 63:15|Isa 64:1|Dan 9:16-19
 Lam	3	51	eye	Gen 44:34|1 Sam 30:3-4|Jer 4:19-21|Jer 14:18|Luke 19:41-44
@@ -38971,7 +38971,7 @@ Ezek	2	10	spread	Isa 30:8-11|Hab 2:2
 Ezek	2	10	lamentations	Isa 3:11|Jer 36:29-32|Rev 8:13|Rev 9:12|Rev 11:14
 Ezek	3	1	eat	Ezek 3:10|Ezek 2:8-9|1 Tim 4:15|Rev 10:9-10
 Ezek	3	1	go	Ezek 3:11,15,17-21|Ezek 2:3|Jer 24:1-7
-Ezek	3	2	So I opened my mouth, and he caused me to eat that roll.	Jer 25:17|Acts 26:19
+Ezek	3	2	*	Jer 25:17|Acts 26:19
 Ezek	3	3	and fill	Ezek 2:10|Job 32:18-19|Jer 6:11|Jer 20:9|John 7:38|Col 3:16
 Ezek	3	3	Then	Ps 119:11|Jer 15:16|John 6:53-63
 Ezek	3	3	it was	Job 23:12|Ps 19:10|Ps 119:97,103|Prov 2:10-11|Rev 10:9-10
@@ -41208,7 +41208,7 @@ Ezek	43	21	burn	Exod 29:14|Lev 4:12|Lev 8:17|Heb 13:11-12
 Ezek	43	22	a kid	Ezek 43:25|Exod 29:15-18|Lev 8:18-21|Isa 53:6,10|1 Pet 1:19
 Ezek	43	22	and they	Ezek 43:20,26
 Ezek	43	24	cast salt	Lev 2:13|Num 18:19|2 Chr 13:5|Matt 5:13|Mark 9:49-50|Col 4:6
-Ezek	43	25	Seven days shalt thou prepare every day a goat for a sin offering: they shall also prepare a young bullock, and a ram out of the flock, without blemish.	Exod 29:35-37|Lev 8:33
+Ezek	43	25	*	Exod 29:35-37|Lev 8:33
 Ezek	43	26	they shall	Lev 8:34
 Ezek	43	26	consecrate themselves	Exod 29:24|Exod 32:29
 Ezek	43	27	that upon	Lev 9:1
@@ -41447,7 +41447,7 @@ Ezek	48	30	the goings	Ezek 48:16,32-35|Rev 21:16
 Ezek	48	31	And the gates of the city shall be after the names of the tribes of Israel: three gates northward; one gate of Reuben, one gate of Judah, one gate of Levi.	Isa 26:1-2|Isa 54:12|Isa 60:11|Rev 21:12-13,21,25
 Ezek	48	35	and the name	Gen 22:14|Jer 33:16|Zech 14:21
 Ezek	48	35	The Lord	Exod 15:26|Exod 17:15|Judg 6:24|Ps 46:5|Ps 48:3,14|Ps 68:18|Ps 77:13|Ps 132:14|Isa 12:6|Isa 14:32|Isa 24:23|Jer 3:17|Joel 3:21|Zech 2:10|Rev 21:3|Rev 22:3
-Dan	1	1	In the third year of the reign of Jehoiakim king of Judah came Nebuchadnezzar king of Babylon unto Jerusalem, and besieged it.	2 Kgs 24:1-2,13|2 Chr 36:5-7
+Dan	1	1	*	2 Kgs 24:1-2,13|2 Chr 36:5-7
 Dan	1	2	the Lord	Dan 2:37-38|Dan 5:18|Deut 28:49-52|Deut 32:30|Judg 2:14|Judg 3:8|Judg 4:2|Ps 106:41-42|Isa 42:24
 Dan	1	2	with part	Dan 5:2|2 Chr 36:7|Jer 27:19-20
 Dan	1	2	Shinar	Gen 10:10|Gen 11:2|Isa 11:11|Zech 5:11
@@ -42944,7 +42944,7 @@ Joel	2	2	many generations	Deut 32:7|Ps 10:6
 Joel	2	3	fire	Joel 1:19-20|Ps 50:3|Amos 7:4
 Joel	2	3	the land	Gen 2:8|Gen 13:10|Isa 51:3|Ezek 31:8-9
 Joel	2	3	and behind	Joel 1:4-7|Exod 10:5,15|Jer 5:17|Zech 7:14
-Joel	2	4	The appearance of them is as the appearance of horses; and as horsemen, so shall they run.	Rev 9:7
+Joel	2	4	*	Rev 9:7
 Joel	2	5	the noise	Nah 2:3-4|Nah 3:2-3|Rev 9:9
 Joel	2	5	like the noise of a	Isa 5:24|Isa 30:30|Matt 3:12
 Joel	2	6	all	Ps 119:83|Isa 13:8|Jer 8:21|Jer 30:6|Lam 4:8|Nah 2:10
@@ -43017,7 +43017,7 @@ Joel	2	28	that I	Prov 1:23|Isa 32:15|Isa 44:3|Ezek 39:29|John 7:39|Acts 2:16-18
 Joel	2	28	upon	Isa 40:5|Isa 49:6|Zech 12:10|Luke 3:6|Acts 2:2-4,33,39|Acts 10:44-47|Acts 11:15-18|Acts 15:7-8
 Joel	2	28	your daughters	Isa 54:13|Acts 21:9|Gal 3:28
 Joel	2	28	dream	Gen 37:5-10|Num 12:6|Jer 23:28
-Joel	2	29	And also upon the servants and upon the handmaids in those days will I pour out my spirit.	1 Cor 12:13|Gal 3:28|Col 3:11
+Joel	2	29	*	1 Cor 12:13|Gal 3:28|Col 3:11
 Joel	2	30	I will	Matt 24:29|Mark 13:24|Luke 21:11,25-26|Acts 2:19-20|Rev 6:12-17
 Joel	2	30	pillars	Gen 19:28|Josh 8:20|Judg 20:38,40|Song 3:6|Rev 18:9,18
 Joel	2	31	sun	Joel 2:10|Joel 3:1,15|Isa 13:9-10|Isa 34:4-5|Matt 24:29|Matt 27:45|Mark 13:24-25|Luke 21:25|Rev 6:12-13
@@ -43061,7 +43061,7 @@ Joel	3	13	for their	Gen 13:13|Gen 15:16|Gen 18:20
 Joel	3	14	multitudes	Joel 3:2|Isa 34:2-8|Isa 63:1-7|Ezek 38:8-23|Ezek 39:8-20|Rev 16:14-16|Rev 19:19-21
 Joel	3	14	decision	Phil 3:2
 Joel	3	14	or, threshing	Joel 2:1|Ps 37:13|2 Pet 3:7
-Joel	3	15	The sun and the moon shall be darkened, and the stars shall withdraw their shining.	Joel 2:10,31|Isa 13:10|Matt 24:29|Luke 21:25-26|Rev 6:12-13
+Joel	3	15	*	Joel 2:10,31|Isa 13:10|Matt 24:29|Luke 21:25-26|Rev 6:12-13
 Joel	3	16	roar	Joel 2:11|Isa 42:13|Jer 25:30-31|Hos 11:10|Amos 1:2|Amos 3:8
 Joel	3	16	and the heavens	Joel 2:10|Ezek 38:19|Hag 2:6|Heb 12:26|Rev 11:13,19|Rev 16:18
 Joel	3	16	hope	Ps 18:2|Ps 46:1-11|Ps 61:3|Ps 91:1-2|Prov 18:10|Isa 33:16,21|Isa 51:5-6,16
@@ -44497,7 +44497,7 @@ Zech	1	4	as	2 Chr 29:6-10|2 Chr 30:7|2 Chr 34:21|Ezra 9:7|Neh 9:16|Ps 78:8|Ps 10
 Zech	1	4	unto	Zech 7:11-13|2 Chr 24:19-22|2 Chr 36:15-16|Neh 9:26,30|Isa 30:9-11|Jer 6:16-17|Jer 13:16-18|Jer 17:19-23|Jer 25:3-7|Jer 35:15|Jer 36:2-10|Jer 44:4-5|Ezek 3:7-9|Mic 2:6|Acts 7:51-52|1 Thess 2:15-16
 Zech	1	4	Turn	Zech 1:3|Isa 1:16-19|Isa 31:6|Jer 3:12|Jer 7:3-7|Jer 18:11|Ezek 18:30-32|Ezek 33:11|Hos 14:1|Amos 5:13-15,24|Matt 3:8-10|Acts 3:19|Acts 26:20
 Zech	1	4	but	Jer 11:6-8|Jer 13:9-10|Jer 26:5|Jer 36:23-24|Jer 44:16
-Zech	1	5	Your fathers, where are they? and the prophets, do they live for ever?	Job 14:10-12|Ps 90:10|Eccl 1:4|Eccl 9:1-3|Eccl 12:5,7|Acts 13:36|Heb 7:23-24|Heb 9:27|2 Pet 3:2-4
+Zech	1	5	*	Job 14:10-12|Ps 90:10|Eccl 1:4|Eccl 9:1-3|Eccl 12:5,7|Acts 13:36|Heb 7:23-24|Heb 9:27|2 Pet 3:2-4
 Zech	1	6	my words	Isa 55:1
 Zech	1	6	did	Num 23:19|Num 32:23|2 Chr 36:17-21|Isa 44:26|Jer 26:15|Jer 44:28|Ezek 12:25-28|Dan 9:11-12|Matt 24:35
 Zech	1	6	take hold of	Deut 28:15,45|Jer 12:16|Amos 9:10|1 Thess 5:4
@@ -47547,8 +47547,8 @@ Mark	3	10	pressed	Mark 5:27-28|Mark 6:56|Matt 14:36|Acts 5:15|Acts 19:11-12
 Mark	3	10	as many	Mark 5:29|Gen 12:17|Num 11:33|Luke 7:2|Heb 12:6
 Mark	3	11	unclean	Mark 1:23-24|Mark 5:5-6|Matt 8:31|Luke 4:41|Acts 16:17|Acts 19:13-17|Jas 2:19
 Mark	3	11	the Son	Mark 1:1|Matt 4:3,6|Matt 8:29|Matt 14:33|Luke 8:28
-Mark	3	12	And he straitly charged them that they should not make him known.	Mark 1:25,34|Matt 12:16|Acts 16:18
-Mark	3	13	And he goeth up into a mountain, and calleth unto him whom he would: and they came unto him.	Matt 10:1-4|Luke 6:12-16
+Mark	3	12	*	Mark 1:25,34|Matt 12:16|Acts 16:18
+Mark	3	13	*	Matt 10:1-4|Luke 6:12-16
 Mark	3	14	he ordained	John 15:16|Acts 1:24-25|Gal 1:1,15-20
 Mark	3	14	and	Luke 9:1-6|Luke 10:1-11|Luke 24:47|Acts 1:8
 Mark	3	16	Simon	Mark 1:16|Matt 16:16-18|John 1:42|1 Cor 1:12|1 Cor 3:22|1 Cor 9:5|Gal 2:7-9
@@ -47576,11 +47576,11 @@ Mark	3	23	in parables	Ps 49:4|Matt 13:34
 Mark	3	23	How	Matt 12:25-30|Luke 11:17-23
 Mark	3	24	And if a kingdom be divided against itself, that kingdom cannot stand.	Judg 9:23-57|Judg 12:1-6|2 Sam 20:1,6|1 Kgs 12:16-20|Isa 9:20-21|Isa 19:2-3|Ezek 37:22|Zech 11:14|John 17:21|1 Cor 1:10-13|Eph 4:3-6
 Mark	3	25	And if a house be divided against itself, that house cannot stand.	Gen 13:7-8|Gen 37:4|Ps 133:1|Gal 5:15|Jas 3:16
-Mark	3	27	No man can enter into a strong man's house, and spoil his goods, except he will first bind the strong man; and then he will spoil his house.	Gen 3:15|Isa 27:1|Isa 49:24-26|Isa 53:12|Isa 61:1|Matt 12:29|Luke 10:17-20|Luke 11:21-23|John 12:31|Rom 16:20|Eph 6:10-13|Col 2:15|Heb 2:14|1 John 3:8|1 John 4:4|Rev 12:7-9|Rev 20:1-3
-Mark	3	28	Verily I say unto you, All sins shall be forgiven unto the sons of men, and blasphemies wherewith soever they shall blaspheme:	Matt 12:31-32|Luke 12:10|Heb 6:4-8|Heb 10:26-31|1 John 5:16
+Mark	3	27	*	Gen 3:15|Isa 27:1|Isa 49:24-26|Isa 53:12|Isa 61:1|Matt 12:29|Luke 10:17-20|Luke 11:21-23|John 12:31|Rom 16:20|Eph 6:10-13|Col 2:15|Heb 2:14|1 John 3:8|1 John 4:4|Rev 12:7-9|Rev 20:1-3
+Mark	3	28	*	Matt 12:31-32|Luke 12:10|Heb 6:4-8|Heb 10:26-31|1 John 5:16
 Mark	3	29	but is	Mark 12:40|Matt 25:46|2 Thess 1:9|Jude 1:7,13
 Mark	3	30	Because they said, He hath an unclean spirit.	Mark 3:22|John 10:20
-Mark	3	31	There came then his brethren and his mother, and, standing without, sent unto him, calling him.	Matt 12:46-48|Luke 8:19-21
+Mark	3	31	*	Matt 12:46-48|Luke 8:19-21
 Mark	3	33	Who	Deut 33:9|Luke 2:49|John 2:4|2 Cor 5:16
 Mark	3	33	or	Mark 3:21|Mark 6:3|John 7:3-5
 Mark	3	34	Behold	Ps 22:22|Song 4:9-10|Song 5:1-2|Matt 12:49-50|Matt 25:40-45|Matt 28:10|Luke 11:27-28|John 20:17|Rom 8:29|Heb 2:11-12
@@ -47622,7 +47622,7 @@ Mark	4	20	which	Mark 4:8|Matt 13:23|Luke 8:15|John 15:4-5|Rom 7:4|Gal 5:22-23|Ph
 Mark	4	20	an hundred	Gen 26:12
 Mark	4	21	Is a	Isa 60:1-3|Matt 5:15|Luke 8:16|Luke 11:33|1 Cor 12:7|Eph 5:3-15|Phil 2:15-16
 Mark	4	22	For there is nothing hid, which shall not be manifested; neither was any thing kept secret, but that it should come abroad.	Ps 40:9-10|Ps 78:2-4|Eccl 12:14|Matt 10:26-27|Luke 8:17|Luke 12:2-3|Acts 4:20|Acts 20:27|1 Cor 4:5|1 John 1:1-3
-Mark	4	23	If any man have ears to hear, let him hear.	Mark 4:9|Matt 11:15|Rev 2:7,11,17,29
+Mark	4	23	*	Mark 4:9|Matt 11:15|Rev 2:7,11,17,29
 Mark	4	24	Take	Prov 19:27|Luke 8:18|Acts 17:11|Heb 2:1|1 John 4:1|1 Pet 2:2|2 Pet 2:1-3
 Mark	4	24	with	Matt 7:2|Luke 6:37-38|2 Cor 9:6
 Mark	4	24	hear	Mark 9:7|Isa 55:3|John 5:25|John 10:16,27
@@ -47878,7 +47878,7 @@ Mark	7	36	And he charged them that they should tell no man: but the more he char
 Mark	7	37	were	Mark 1:27|Mark 2:12|Mark 4:41|Mark 5:42|Mark 6:51|Ps 139:14|Acts 2:7-12|Acts 3:10-13|Acts 14:11
 Mark	7	37	He hath	Gen 1:31|Luke 23:41
 Mark	7	37	he maketh	Exod 4:10-11
-Mark	8	1	In those days the multitude being very great, and having nothing to eat, Jesus called his disciples unto him, and saith unto them,	Matt 15:32-39
+Mark	8	1	*	Matt 15:32-39
 Mark	8	2	compassion	Mark 1:41|Mark 5:19|Mark 6:34|Mark 9:22|Ps 103:13|Ps 145:8,15|Mic 7:19|Matt 9:36|Matt 14:14|Matt 20:34|Luke 7:13|Luke 15:20|Heb 2:17|Heb 4:15|Heb 5:2
 Mark	8	2	and have	Matt 4:2-4|Matt 6:32-33|John 4:6-8,30-34
 Mark	8	3	And if I send them away fasting to their own houses, they will faint by the way: for divers of them came from far.	Judg 8:4-6|1 Sam 14:28-31|1 Sam 30:10-12|Isa 40:31
@@ -48090,7 +48090,7 @@ Mark	10	23	enter	Mark 10:15|Matt 18:3|John 3:5|2 Pet 1:11
 Mark	10	24	astonished	Matt 19:25|Luke 18:26-27|John 6:60
 Mark	10	24	Children	John 13:33|John 21:5|Gal 4:19|1 John 2:1|1 John 4:4|1 John 5:21
 Mark	10	24	trust	Job 31:24-25|Ps 17:14|Ps 49:6-7|Ps 52:7|Ps 62:10|Prov 11:28|Prov 18:11|Prov 23:5|Jer 9:23|Ezek 28:4-5|Hab 2:9|Zeph 1:18|Luke 12:16-21|Luke 16:14|1 Tim 6:17|Jas 5:1-3|Rev 3:17
-Mark	10	25	It is easier for a camel to go through the eye of a needle, than for a rich man to enter into the kingdom of God.	Jer 13:23|Matt 7:3-5|Matt 19:24-25|Matt 23:24|Luke 18:25
+Mark	10	25	*	Jer 13:23|Matt 7:3-5|Matt 19:24-25|Matt 23:24|Luke 18:25
 Mark	10	26	out	Mark 6:51|Mark 7:37|2 Cor 11:23
 Mark	10	26	Who	Luke 13:23|Luke 18:26|Acts 16:31|Rom 10:9-13
 Mark	10	27	With men	Gen 18:13-14|Num 11:21-23|2 Kgs 7:2|Zech 8:6|Matt 19:26|Luke 18:27
@@ -48188,7 +48188,7 @@ Mark	11	27	as he	Mal 3:1|Matt 21:23-27|Luke 20:1-8|John 10:23|John 18:20
 Mark	11	27	the chief	Mark 14:1|Ps 2:1-5|Acts 4:5-8,27-28
 Mark	11	28	And say unto him, By what authority doest thou these things? and who gave thee this authority to do these things?	Exod 2:14|Num 16:3,13|Acts 7:27-28,38-39,51
 Mark	11	29	I will	Isa 52:13|Matt 21:24|Luke 20:3-8
-Mark	11	30	The baptism of John, was it from heaven, or of men? answer me.	Mark 1:1-11|Mark 9:13|Matt 3:1-17|Luke 3:1-20|John 1:6-8,15-36|John 3:25-36
+Mark	11	30	*	Mark 1:1-11|Mark 9:13|Matt 3:1-17|Luke 3:1-20|John 1:6-8,15-36|John 3:25-36
 Mark	11	31	Why	Matt 11:7-14|Matt 21:25-27,31-32|John 1:15,29,34,36|John 3:29-36
 Mark	11	32	they	Mark 6:20|Mark 12:12|Matt 14:5|Matt 21:46|Luke 20:19|Luke 22:2|Acts 5:26
 Mark	11	32	for	Matt 3:5-6|Matt 21:31-32|Luke 7:26-29|Luke 20:6-8|John 10:41
@@ -48366,7 +48366,7 @@ Mark	14	14	where I	Rev 3:20
 Mark	14	15	he will	2 Chr 6:30|Ps 110:3|Prov 16:1|Prov 21:1-2|John 2:24-25|John 21:17|2 Tim 2:19|Heb 4:13
 Mark	14	15	upper	Acts 1:13|Acts 20:8
 Mark	14	16	and found	Luke 22:13,35|John 16:4
-Mark	14	17	And in the evening he cometh with the twelve.	Matt 26:20|Luke 22:14
+Mark	14	17	*	Matt 26:20|Luke 22:14
 Mark	14	18	as	Matt 26:21
 Mark	14	18	Verily	Mark 14:9,25|Mark 3:28|Mark 6:11|Mark 8:12|Mark 9:1,41|Mark 10:15,29|Matt 5:18|Matt 6:2,5,16|Luke 4:24|Luke 11:51|John 1:51|John 3:3,5,11|John 5:19,24-25|John 6:26,32,47|John 13:38|John 21:18
 Mark	14	18	One	Ps 41:9|Ps 55:13-14|John 6:70|John 13:21
@@ -48390,7 +48390,7 @@ Mark	14	26	sung	Ps 47:6-7|Acts 16:25|1 Cor 14:15|Eph 5:18-20|Col 3:16|Jas 5:13|R
 Mark	14	26	hymn	Matt 26:30|Luke 22:39|Judg 18:1-4
 Mark	14	27	All	Matt 26:31|Luke 22:31-32|John 16:1,32|2 Tim 4:16
 Mark	14	27	for	Zech 13:7
-Mark	14	28	But after that I am risen, I will go before you into Galilee.	Mark 16:7|Matt 16:21|Matt 26:32|Matt 28:7,10,16|John 21:1|1 Cor 15:4-6
+Mark	14	28	*	Mark 16:7|Matt 16:21|Matt 26:32|Matt 28:7,10,16|John 21:1|1 Cor 15:4-6
 Mark	14	29	Although	Matt 26:33-35|Luke 22:33-34|John 13:36-38|John 21:15
 Mark	14	30	this day	Gen 1:5,8,13,19,23
 Mark	14	30	before	Mark 14:66-72|Matt 26:69-75|Luke 22:54-62|John 18:17,25-27|1 Cor 10:12
@@ -48417,20 +48417,20 @@ Mark	14	40	neither	Mark 9:33-34|Gen 44:16|Rom 3:19
 Mark	14	41	Sleep	Mark 7:9|Judg 10:14|1 Kgs 18:27|1 Kgs 22:15|2 Kgs 3:13|Eccl 11:9|Ezek 20:39|Matt 26:45-46
 Mark	14	41	the hour	John 7:30|John 8:20|John 12:23,27|John 13:1|John 17:1
 Mark	14	41	the Son	Mark 14:10,18|Mark 9:31|Mark 10:33-34|Matt 26:2|John 13:2|Acts 7:52
-Mark	14	42	Rise up, let us go; lo, he that betrayeth me is at hand.	Matt 26:46|John 18:1-2
+Mark	14	42	*	Matt 26:46|John 18:1-2
 Mark	14	43	while	Matt 26:47|Luke 22:47-48|John 18:3-9|Acts 1:16
 Mark	14	43	and with	Ps 2:1-2|Ps 3:1-2|Ps 22:11-13
 Mark	14	44	a token	Exod 12:13|Josh 2:12|Phil 1:28|2 Thess 3:17
 Mark	14	44	Whomsoever	2 Sam 20:9-10|Ps 55:20-21|Prov 27:6|Matt 26:48-50
 Mark	14	44	and lead	1 Sam 23:22-23|Acts 16:23
 Mark	14	45	Master	Mark 12:14|Isa 1:3|Mal 1:6|Matt 23:8-10|Luke 6:46|John 13:13-14|John 20:16
-Mark	14	46	And they laid their hands on him, and took him.	Judg 16:21|Lam 4:20|John 18:12|Acts 2:23
-Mark	14	47	And one of them that stood by drew a sword, and smote a servant of the high priest, and cut off his ear.	Matt 26:51-54|Luke 22:49-51|John 18:10-11
+Mark	14	46	*	Judg 16:21|Lam 4:20|John 18:12|Acts 2:23
+Mark	14	47	*	Matt 26:51-54|Luke 22:49-51|John 18:10-11
 Mark	14	48	Are	1 Sam 24:14-15|1 Sam 26:18|Matt 26:55|Luke 22:52-53
 Mark	14	49	was	Mark 11:15-18,27|Mark 12:35|Matt 21:23-27|Luke 19:47-48|Luke 20:1-2|Luke 21:37-38|John 7:28-30,37|John 8:2,12|John 10:23|John 18:20
 Mark	14	49	but	Ps 22:1-31|Ps 69:1-36|Isa 53:1-12|Dan 9:24-26|Matt 26:54,56|Luke 22:37|Luke 24:25-27,44-45
-Mark	14	50	And they all forsook him, and fled.	Mark 14:27|Job 19:13-14|Ps 38:11|Ps 88:7-8,18|Isa 63:3|John 16:32|John 18:8|2 Tim 4:16
-Mark	14	52	And he left the linen cloth, and fled from them naked.	Mark 13:14-16|Gen 39:12|Job 2:4
+Mark	14	50	*	Mark 14:27|Job 19:13-14|Ps 38:11|Ps 88:7-8,18|Isa 63:3|John 16:32|John 18:8|2 Tim 4:16
+Mark	14	52	*	Mark 13:14-16|Gen 39:12|Job 2:4
 Mark	14	53	they led	Isa 53:7|Matt 26:57-68|Luke 22:54-62|John 18:13-14,24
 Mark	14	53	and with	Mark 15:1|Matt 26:3|Acts 4:5-6
 Mark	14	54	Peter	Mark 14:29-31,38|1 Sam 13:7|Matt 26:58
@@ -48440,16 +48440,16 @@ Mark	14	54	and warmed	Luke 22:44
 Mark	14	55	sought	1 Kgs 21:10,13|Ps 27:12|Ps 35:11|Matt 26:59-60|Acts 6:11-13|Acts 24:1-13
 Mark	14	55	and found	Dan 6:4|1 Pet 3:16-18
 Mark	14	57	and bare	Mark 15:29|Jer 26:8-9,18|Matt 26:60-61|Matt 27:40|John 2:18-21|Acts 6:13-14
-Mark	14	58	We heard him say, I will destroy this temple that is made with hands, and within three days I will build another made without hands.	Dan 2:34,45|Acts 7:48|2 Cor 5:1|Heb 9:11,24
-Mark	14	60	And the high priest stood up in the midst, and asked Jesus, saying, Answerest thou nothing? what is it which these witness against thee?	Mark 15:3-5|Matt 26:62-63|John 19:9-10
+Mark	14	58	*	Dan 2:34,45|Acts 7:48|2 Cor 5:1|Heb 9:11,24
+Mark	14	60	*	Mark 15:3-5|Matt 26:62-63|John 19:9-10
 Mark	14	61	he held	Ps 39:1-2,9|Isa 53:7|Matt 27:12-14|Acts 8:32|1 Pet 2:23
 Mark	14	61	Art	Mark 15:2|Matt 11:3-5|Matt 16:16|Matt 26:63-64|Luke 22:67-70|John 10:24|John 18:37
 Mark	14	61	the Son	Ps 2:7|Ps 119:12|Isa 9:6-7|Matt 3:17|Matt 8:29|John 1:34,49-51|John 5:18-25|John 10:30-31,36|John 19:7|1 Tim 1:11|1 Tim 6:15
 Mark	14	62	I am	Mark 15:2|Matt 26:64|Matt 27:11|Luke 23:3
 Mark	14	62	the Son	Mark 13:26|Mark 16:19|Ps 110:1|Dan 7:13-14|Matt 24:30|Luke 22:69|Acts 1:9-11|2 Thess 1:7-10|Heb 1:3|Heb 8:1,10,12-13|Heb 12:2|Rev 1:7|Rev 20:11
 Mark	14	63	his	Isa 36:22|Isa 37:1|Jer 36:23-24|Acts 14:13-14
-Mark	14	64	Ye have heard the blasphemy: what think ye? And they all condemned him to be guilty of death.	Lev 24:16|1 Kgs 21:9-13|Matt 26:65-66|Luke 22:71|John 5:18|John 8:58-59|John 10:31-33|John 19:7
-Mark	14	65	And some began to spit on him, and to cover his face, and to buffet him, and to say unto him, Prophesy: and the servants did strike him with the palms of their hands.	Mark 15:19|Num 12:14|Job 30:10|Isa 50:6|Isa 52:14|Isa 53:3|Mic 5:1|Matt 26:67-68|Luke 22:63-64|John 18:22|John 19:3|Acts 23:2|Heb 12:2
+Mark	14	64	*	Lev 24:16|1 Kgs 21:9-13|Matt 26:65-66|Luke 22:71|John 5:18|John 8:58-59|John 10:31-33|John 19:7
+Mark	14	65	*	Mark 15:19|Num 12:14|Job 30:10|Isa 50:6|Isa 52:14|Isa 53:3|Mic 5:1|Matt 26:67-68|Luke 22:63-64|John 18:22|John 19:3|Acts 23:2|Heb 12:2
 Mark	14	66	as	Mark 14:54|Matt 26:58,69-70|Luke 22:55-57
 Mark	14	66	One	John 18:15-18
 Mark	14	67	Jesus	Mark 10:47|Matt 2:23|Matt 21:11|John 1:45-49|John 19:19|Acts 10:38
@@ -48459,13 +48459,13 @@ Mark	14	69	a maid	John 18:17
 Mark	14	69	and began	Mark 14:38|Luke 22:58|John 18:25|Gal 6:1
 Mark	14	70	a little	Matt 26:73-74|Luke 22:59-60|John 18:26-27
 Mark	14	70	for	Judg 12:6|Acts 2:7
-Mark	14	71	But he began to curse and to swear, saying, I know not this man of whom ye speak.	2 Kgs 8:12-15|2 Kgs 10:32|Jer 17:9|1 Cor 10:12
+Mark	14	71	*	2 Kgs 8:12-15|2 Kgs 10:32|Jer 17:9|1 Cor 10:12
 Mark	14	72	the second	Mark 14:30,68|Matt 26:34,74
 Mark	14	72	Peter	2 Sam 24:10|Ps 119:59-60|Jer 31:18-20|Ezek 16:63|Ezek 36:31|Luke 15:17-19|Luke 22:60
 Mark	14	72	when he thought thereon, he wept	Ezek 7:16|Matt 26:75|Luke 22:62|2 Cor 7:10
 Mark	15	1	straightway	Ps 2:2|Matt 27:1-2|Luke 22:66|Acts 4:5-6,25-28
 Mark	15	1	and delivered	Mark 10:33-34|Matt 20:18-19|Luke 18:32-33|Luke 23:1-5|John 18:28-38|Acts 3:13
-Mark	15	2	And Pilate asked him, Art thou the King of the Jews? And he answering said unto him, Thou sayest it.	Matt 2:2|Matt 27:11|Luke 23:3|John 18:33-37|John 19:19-22|1 Tim 6:13
+Mark	15	2	*	Matt 2:2|Matt 27:11|Luke 23:3|John 18:33-37|John 19:19-22|1 Tim 6:13
 Mark	15	3	the chief	Matt 27:12|Luke 23:2-5|John 18:29-31|John 19:6-7,12
 Mark	15	3	but	Mark 15:5|Mark 14:60-61|Isa 53:7
 Mark	15	4	Answerest	Matt 26:62|Matt 27:13|John 19:10
@@ -48541,7 +48541,7 @@ Mark	15	47	And Mary Magdalene and Mary the mother of Joses beheld where he was l
 Mark	16	1	when	Mark 15:42|Matt 28:1-10|Luke 23:54,56|Luke 24:1-12|John 19:31|John 20:1-10
 Mark	16	1	Mary Magdalene	Mark 15:40,47|Luke 24:10|John 19:25
 Mark	16	1	sweet	Mark 14:3,8|2 Chr 16:14|John 19:40
-Mark	16	2	And very early in the morning the first day of the week, they came unto the sepulchre at the rising of the sun.	Matt 28:1|Luke 24:1|John 20:1
+Mark	16	2	*	Matt 28:1|Luke 24:1|John 20:1
 Mark	16	3	Who	Mark 15:46-47|Matt 27:60-66
 Mark	16	4	they saw	Matt 28:2-4|Luke 24:2|John 20:1
 Mark	16	5	entering	Luke 24:3|John 20:8
@@ -49390,17 +49390,17 @@ Luke	8	55	and he	Luke 24:41-43|Mark 5:43|John 11:44
 Luke	8	56	he charged	Luke 5:14|Matt 8:4|Matt 9:30|Mark 5:42-43
 Luke	9	1	he	Luke 6:13-16|Matt 10:2-5|Mark 3:13-19|Mark 6:7-13
 Luke	9	1	gave	Luke 10:19|Matt 10:1|Matt 16:19|Mark 6:7|Mark 16:17-18|John 14:12|Acts 1:8|Acts 3:16|Acts 4:30|Acts 9:34
-Luke	9	2	And he sent them to preach the kingdom of God, and to heal the sick.	Luke 10:1,9,11|Luke 16:16|Matt 3:2|Matt 10:7-8|Matt 13:19|Matt 24:14|Mark 1:14-15|Mark 6:12|Mark 16:15|Heb 2:3-4
+Luke	9	2	*	Luke 10:1,9,11|Luke 16:16|Matt 3:2|Matt 10:7-8|Matt 13:19|Matt 24:14|Mark 1:14-15|Mark 6:12|Mark 16:15|Heb 2:3-4
 Luke	9	3	Take	Luke 10:4-12|Luke 12:22|Luke 22:35|Ps 37:3|Matt 10:9-10|Mark 6:8-9|2 Tim 2:4
 Luke	9	3	two	Luke 3:11|Luke 5:29|Luke 12:28
-Luke	9	4	And whatsoever house ye enter into, there abide, and thence depart.	Luke 10:5-8|Matt 10:11|Mark 6:10|Acts 16:15
+Luke	9	4	*	Luke 10:5-8|Matt 10:11|Mark 6:10|Acts 16:15
 Luke	9	5	whosoever	Luke 9:48|Luke 10:10-12,16|Matt 10:14-15|Mark 6:11|Mark 9:37|Acts 13:51|Acts 18:6
 Luke	9	5	shake	Luke 9:53-56|Neh 5:13
 Luke	9	5	a testimony	Luke 5:14|Matt 10:18
-Luke	9	6	And they departed, and went through the towns, preaching the gospel, and healing every where.	Luke 9:1-2|Mark 6:12-13|Mark 16:20|Acts 4:30|Acts 5:15
+Luke	9	6	*	Luke 9:1-2|Mark 6:12-13|Mark 16:20|Acts 4:30|Acts 5:15
 Luke	9	7	Herod	Job 18:11-12|Ps 73:19|Matt 14:1-12|Mark 6:14-28
 Luke	9	7	he	Luke 21:25|Isa 22:5|Mic 7:4
-Luke	9	8	And of some, that Elias had appeared; and of others, that one of the old prophets was risen again.	Luke 9:19|Matt 17:10|Mark 6:15|Mark 8:28|John 1:21
+Luke	9	8	*	Luke 9:19|Matt 17:10|Mark 6:15|Mark 8:28|John 1:21
 Luke	9	9	And he	Luke 13:31-32|Luke 23:8
 Luke	9	10	the apostles	Luke 10:17|Zech 1:10|Mark 6:30|Heb 13:17
 Luke	9	10	he took	Matt 14:13|Mark 2:7|Mark 6:31-32
@@ -49426,7 +49426,7 @@ Luke	9	19	John	Luke 9:7-8|Mal 4:5|Matt 14:2|John 1:21,25
 Luke	9	19	old	Mark 6:15|John 7:40|John 9:17
 Luke	9	20	whom	Matt 5:47|Matt 16:15|Matt 22:42
 Luke	9	20	The	Luke 22:67|Matt 16:16-17|Matt 26:63|Mark 8:29|Mark 14:61|John 1:41,49|John 4:29,42|John 6:69|John 7:41|John 11:27|John 20:31|Acts 8:37|Acts 9:22|Acts 17:3|1 John 5:1
-Luke	9	21	And he straitly charged them, and commanded them to tell no man that thing;	Matt 16:20|Matt 17:9|Mark 8:31
+Luke	9	21	*	Matt 16:20|Matt 17:9|Mark 8:31
 Luke	9	22	Saying, The Son of man must suffer many things, and be rejected of the elders and chief priests and scribes, and be slain, and be raised the third day.	Luke 9:44|Luke 18:31-34|Luke 24:7,26|Gen 3:15|Ps 22:1-31|Ps 69:1-36|Isa 53:1-12|Dan 9:26|Zech 13:7|Matt 16:21|Matt 17:12,22|Mark 8:31|Mark 9:31|Mark 10:33-34|Acts 4:25-28|Acts 13:27-29|1 Cor 15:4|1 Pet 1:11
 Luke	9	23	If	Luke 14:26-27|Matt 10:38-39|Matt 16:22-25|Mark 8:34-38|John 12:25-26|Rom 8:13|Col 3:5|2 Tim 3:12
 Luke	9	23	deny	Titus 2:12
@@ -49459,7 +49459,7 @@ Luke	9	34	and they	Judg 6:22|Judg 13:22|Dan 10:8|Rev 1:17
 Luke	9	35	This	Luke 3:22|Matt 3:17|John 3:16,35-36|2 Pet 1:17-18
 Luke	9	35	hear	Deut 18:18-19|Isa 55:3-4|John 5:22-24|Acts 3:22-23|Heb 2:3|Heb 3:7-8,15|Heb 5:9|Heb 12:25-26
 Luke	9	36	And they	Eccl 3:7|Matt 17:9|Mark 9:6,10
-Luke	9	37	And it came to pass, that on the next day, when they were come down from the hill, much people met him.	Matt 17:14-21|Mark 9:14-29
+Luke	9	37	*	Matt 17:14-21|Mark 9:14-29
 Luke	9	38	look	Luke 7:12|Luke 8:41-42|Matt 15:22|John 4:47
 Luke	9	38	for	Gen 44:20|Zech 12:10
 Luke	9	39	lo	Luke 4:35|Luke 8:29|Mark 5:4-5|Mark 9:20,26|John 8:44|1 Pet 5:8|Rev 9:11
@@ -49476,7 +49476,7 @@ Luke	9	44	these	Luke 1:66|Luke 2:19,51|Isa 32:9-10|John 16:4|1 Thess 3:3-4|Heb 2
 Luke	9	44	for	Luke 9:22|Luke 18:31|Luke 24:6-7,44|Matt 16:21|Matt 17:22-23|Matt 20:18-19|Matt 21:38-39|Matt 26:2|Mark 8:31|Mark 9:31|John 2:19-22|John 19:11|Acts 2:23|Acts 3:13-15|Acts 4:27-28
 Luke	9	44	into	2 Sam 24:14
 Luke	9	45	But they understood not this saying, and it was hid from them, that they perceived it not: and they feared to ask him of that saying.	Luke 9:46|Luke 2:50|Luke 18:34|Matt 16:22|Mark 8:16-18,32-33|Mark 9:10,32|John 12:16,34|John 14:5|John 16:17-18|2 Cor 3:14-16
-Luke	9	46	Then there arose a reasoning among them, which of them should be greatest.	Luke 14:7-11|Luke 22:24-27|Matt 18:1-5|Matt 20:20-22|Matt 23:6-7|Mark 9:33-37|Rom 12:3,10|Gal 5:20-21,25-26|Phil 2:3,14|3 John 1:9
+Luke	9	46	*	Luke 14:7-11|Luke 22:24-27|Matt 18:1-5|Matt 20:20-22|Matt 23:6-7|Mark 9:33-37|Rom 12:3,10|Gal 5:20-21,25-26|Phil 2:3,14|3 John 1:9
 Luke	9	47	perceiving	Luke 5:22|Luke 7:39-40|Ps 139:2,23|Jer 17:10|John 2:25|John 16:30|John 21:17|Heb 4:13|Rev 2:23
 Luke	9	47	took	Matt 18:2-4|Matt 19:13-15|Mark 10:14-15|1 Cor 14:20|1 Pet 2:1-2
 Luke	9	48	Whosoever shall receive this	Luke 10:16|Matt 10:40-42|Matt 18:5-6,10,14|Matt 25:40,45|Mark 9:37|John 12:44-45|John 13:20|John 14:21|1 Thess 4:8
@@ -49489,7 +49489,7 @@ Luke	9	51	he stedfastly	Luke 12:50|Isa 50:5-9|Acts 20:22-24|Acts 21:11-14|Phil 3
 Luke	9	52	sent	Luke 7:27|Luke 10:1|Mal 3:1
 Luke	9	52	and they	Matt 10:5
 Luke	9	52	the Samaritans	Luke 10:33|Luke 17:16|2 Kgs 17:24-33|Ezra 4:1-5|John 8:48
-Luke	9	53	And they did not receive him, because his face was as though he would go to Jerusalem.	Luke 9:48|John 4:9,40-42
+Luke	9	53	*	Luke 9:48|John 4:9,40-42
 Luke	9	54	wilt	2 Sam 21:2|2 Kgs 10:16,31|Jas 1:19-20|Jas 3:14-18
 Luke	9	54	fire	2 Kgs 1:10-14|Acts 4:29-30|Rev 13:3
 Luke	9	55	and rebuked	1 Sam 24:4-7|1 Sam 26:8-11|2 Sam 19:22|Job 31:29-31|Prov 9:8|Matt 16:23|Rev 3:19
@@ -49796,7 +49796,7 @@ Luke	12	50	I have	Matt 20:17-22|Mark 10:32-38
 Luke	12	50	and	Ps 40:8|John 4:34|John 7:6-8,10|John 10:39-41|John 12:27-28|John 18:11|John 19:30|Acts 20:22
 Luke	12	51	But	Luke 12:49|Zech 11:7-8,10-11,14|Matt 10:34-36|Matt 24:7-10
 Luke	12	52	For from henceforth there shall be five in one house divided, three against two, and two against three.	Ps 41:9|Mic 7:5-6|John 7:41-43|John 9:16|John 10:19-21|John 15:18-21|John 16:2|Acts 13:43-46|Acts 14:1-4|Acts 28:24
-Luke	12	53	The father shall be divided against the son, and the son against the father; the mother against the daughter, and the daughter against the mother; the mother in law against her daughter in law, and the daughter in law against her mother in law.	Mic 7:6|Zech 13:2-6|Matt 10:21-22|Matt 24:10
+Luke	12	53	*	Mic 7:6|Zech 13:2-6|Matt 10:21-22|Matt 24:10
 Luke	12	54	When	1 Kgs 18:44-45|Matt 16:2-4
 Luke	12	55	And when ye see the south wind blow, ye say, There will be heat; and it cometh to pass.	Job 37:17
 Luke	12	56	ye can	1 Chr 12:32|Matt 11:25|Matt 16:3|Matt 24:32-33
@@ -51653,7 +51653,7 @@ John	11	33	the Jews	Rom 12:15
 John	11	33	he groaned	John 11:38|John 12:27|Mark 3:5|Mark 9:19|Mark 14:33-35|Heb 4:15|Heb 5:7-8
 John	11	33	was troubled	Gen 43:30-31|Gen 45:1-5
 John	11	34	And said, Where have ye laid him? They said unto him, Lord, come and see.	John 1:39|John 20:2|Matt 28:6|Mark 15:47|Mark 16:6
-John	11	35	Jesus wept.	John 11:33|Gen 43:30|Job 30:25|Ps 35:13-15|Ps 119:136|Isa 53:3|Isa 63:9|Jer 9:1|Jer 13:17|Jer 14:17|Lam 1:16|Luke 19:11,41|Rom 9:2-3|Heb 2:16-17|Heb 4:15
+John	11	35	*	John 11:33|Gen 43:30|Job 30:25|Ps 35:13-15|Ps 119:136|Isa 53:3|Isa 63:9|Jer 9:1|Jer 13:17|Jer 14:17|Lam 1:16|Luke 19:11,41|Rom 9:2-3|Heb 2:16-17|Heb 4:15
 John	11	36	Behold	John 14:21-23|John 21:15-17|2 Cor 8:8-9|Eph 5:2,25|1 John 3:1|1 John 4:9-10|Rev 1:5
 John	11	37	Could	John 9:6|Ps 78:19-20|Matt 27:40-42|Mark 15:32|Luke 23:35,39
 John	11	38	groaning	John 11:33|Ezek 9:4|Ezek 21:6|Mark 8:12
@@ -51916,7 +51916,7 @@ John	14	13	whatsoever	John 15:7,16|John 16:23,26|Matt 7:7|Matt 21:22|Mark 11:24|
 John	14	13	in my	John 14:6|Eph 2:18|Eph 3:12,14,21|Col 3:17|Heb 4:15|Heb 7:25|Heb 13:15|1 Pet 2:5
 John	14	13	will	John 14:14|John 4:10,14|John 5:19|John 7:37|John 10:30|John 16:7|2 Cor 12:8-10|Phil 4:13
 John	14	13	that	John 12:44|John 13:31|John 17:4-5|Phil 2:9-11
-John	14	15	If ye love me, keep my commandments.	John 14:21-24|John 8:42|John 15:10-14|John 21:15-17|Matt 10:37|Matt 25:34-40|1 Cor 16:22|2 Cor 5:14-15|2 Cor 8:8-9|Gal 5:6|Eph 3:16-18|Eph 6:24|Phil 1:20-23|Phil 3:7-11|1 Pet 1:8|1 John 2:3-5|1 John 4:19-20|1 John 5:2-3
+John	14	15	*	John 14:21-24|John 8:42|John 15:10-14|John 21:15-17|Matt 10:37|Matt 25:34-40|1 Cor 16:22|2 Cor 5:14-15|2 Cor 8:8-9|Gal 5:6|Eph 3:16-18|Eph 6:24|Phil 1:20-23|Phil 3:7-11|1 Pet 1:8|1 John 2:3-5|1 John 4:19-20|1 John 5:2-3
 John	14	16	I will	John 14:14|John 16:26-27|John 17:9-11,15,20|Rom 8:34|Heb 7:25|1 John 2:1
 John	14	16	another	John 14:18,26|John 15:26|John 16:7-15|Acts 9:31|Acts 13:52|Rom 5:5|Rom 8:15-16,26-27|Rom 14:17|Rom 15:13|Gal 5:22|Phil 2:1
 John	14	16	abide	John 4:14|John 16:22|Matt 28:20|Eph 1:13-14|Col 3:3-4|2 Thess 2:16
@@ -54148,7 +54148,7 @@ Acts	20	32	and to the	Acts 20:24|Heb 13:9
 Acts	20	32	to build	Acts 9:31|John 15:3|John 17:17|1 Cor 3:9-10|Eph 2:20-22|Eph 4:12,16|Col 2:7|Jude 1:20
 Acts	20	32	and to give	Acts 26:18|Jer 3:19|Eph 1:18|Col 1:12|Col 3:24|Heb 9:15|1 Pet 1:4-5
 Acts	20	32	which are	1 Cor 1:2|1 Cor 6:11|Heb 2:11|Heb 10:14|Jude 1:1
-Acts	20	33	I have coveted no man's silver, or gold, or apparel.	Num 16:15|1 Sam 12:3-5|1 Cor 9:12,15,18|2 Cor 7:2|2 Cor 11:9|2 Cor 12:14,17|1 Pet 5:2
+Acts	20	33	*	Num 16:15|1 Sam 12:3-5|1 Cor 9:12,15,18|2 Cor 7:2|2 Cor 11:9|2 Cor 12:14,17|1 Pet 5:2
 Acts	20	34	that these	Acts 18:3|1 Cor 4:12|1 Thess 2:9|2 Thess 3:8-9
 Acts	20	35	shewed	Acts 20:20,27
 Acts	20	35	how that	Isa 35:3|Rom 15:1|1 Cor 9:12|2 Cor 11:9,12|2 Cor 12:13|Eph 4:28|1 Thess 4:11|1 Thess 5:14|Heb 12:12-13|Heb 13:3
@@ -57626,7 +57626,7 @@ Gal	3	23	the faith	Luke 10:23-24|Heb 11:13,39-40|1 Pet 1:11-12
 Gal	3	24	the law	Gal 3:25|Gal 2:19|Gal 4:2-3|Matt 5:17-18|Acts 13:38-39|Rom 3:20-22|Rom 7:7-9,24-25|Rom 10:4|Col 2:17|Heb 7:18-19|Heb 9:8-16|Heb 10:1-14
 Gal	3	24	justified	Gal 2:16|Acts 13:39
 Gal	3	25	we	Gal 4:1-6|Rom 6:14|Rom 7:4|Heb 7:11-19|Heb 8:3-13|Heb 10:15-18
-Gal	3	26	For ye are all the children of God by faith in Christ Jesus.	Gal 4:5-6|John 1:12-13|John 20:17|Rom 8:14-17|2 Cor 6:18|Eph 1:5|Eph 5:1|Phil 2:15|Heb 2:10-15|1 John 3:1-2|Rev 21:7
+Gal	3	26	*	Gal 4:5-6|John 1:12-13|John 20:17|Rom 8:14-17|2 Cor 6:18|Eph 1:5|Eph 5:1|Phil 2:15|Heb 2:10-15|1 John 3:1-2|Rev 21:7
 Gal	3	27	as many	Matt 28:19-20|Mark 16:15-16|Acts 2:38|Acts 8:36-38|Acts 9:18|Acts 16:15,31-33|Rom 6:3-4|1 Cor 12:13|Col 2:10-12|1 Pet 3:21
 Gal	3	27	put	Job 29:14|Isa 61:10|Luke 15:22|Rom 3:22|Rom 13:14|Eph 4:24|Col 3:10
 Gal	3	28	neither	Gal 5:6|Rom 1:16|Rom 2:9-10|Rom 3:29-30|Rom 4:11-12|Rom 9:24|Rom 10:12-15|1 Cor 7:19|1 Cor 12:13|Eph 3:5-10|Col 3:11
@@ -57729,7 +57729,7 @@ Gal	5	7	run	Matt 13:21|1 Cor 9:24|Heb 12:1
 Gal	5	7	hinder you	Gal 3:1
 Gal	5	7	obey	Acts 6:7|Rom 2:8|Rom 6:17|Rom 10:16|Rom 15:18|Rom 16:26|2 Cor 10:5|2 Thess 1:8|Heb 5:9|Heb 11:8|1 Pet 1:22
 Gal	5	8	him	Gal 1:6
-Gal	5	9	A little leaven leaveneth the whole lump.	Matt 23:33|Matt 16:6-12|Mark 8:15|Luke 12:1|Luke 13:21|1 Cor 5:6-7|1 Cor 15:33|2 Tim 2:17
+Gal	5	9	*	Matt 23:33|Matt 16:6-12|Mark 8:15|Luke 12:1|Luke 13:21|1 Cor 5:6-7|1 Cor 15:33|2 Tim 2:17
 Gal	5	10	confidence	Gal 4:11,20|2 Cor 1:15|2 Cor 2:3|2 Cor 7:16|2 Cor 8:22|2 Thess 3:4|Phlm 1:21
 Gal	5	10	but	Gal 1:7|Gal 2:4|Gal 3:1|Gal 4:17|Gal 6:12-13,17|Acts 15:1-2,24|1 John 2:18-26
 Gal	5	10	bear	Gal 5:12|1 Cor 5:5|2 Cor 2:6|2 Cor 10:2,6|2 Cor 13:10|1 Tim 1:20
@@ -57825,7 +57825,7 @@ Eph	1	1	an	Rom 1:1|1 Cor 1:1|Gal 1:1
 Eph	1	1	to the saints	Rom 1:7|1 Cor 1:2|2 Cor 1:1
 Eph	1	1	which	Eph 6:21|Num 12:7|Luke 16:10|Acts 16:15|1 Cor 4:12,17|Gal 3:9|Col 1:2|Rev 2:10,13|Rev 17:14
 Eph	1	1	faithful	Acts 19:1-20
-Eph	1	2	Grace be to you, and peace, from God our Father, and from the Lord Jesus Christ.	Rom 1:7|2 Cor 1:2|Gal 1:3|Titus 1:4
+Eph	1	2	*	Rom 1:7|2 Cor 1:2|Gal 1:3|Titus 1:4
 Eph	1	3	Blessed	Gen 14:20|1 Chr 29:20|Neh 9:5|Ps 72:19|Dan 4:34|Luke 2:28|2 Cor 1:3|1 Pet 1:3|Rev 4:9-11|Rev 5:9-14
 Eph	1	3	God	Eph 1:17|John 10:29-30|John 20:17|Rom 15:6|2 Cor 1:3|2 Cor 11:31|Phil 2:11
 Eph	1	3	who	Gen 12:2-3|Gen 22:18|1 Chr 4:10|Ps 72:17|Ps 134:3|Isa 61:9|Gal 3:9
@@ -57925,7 +57925,7 @@ Eph	2	7	in his	Titus 3:4
 Eph	2	8	by	Eph 2:5|Rom 3:24|2 Thess 1:9
 Eph	2	8	through	Mark 16:16|Luke 7:50|John 3:14-18,36|John 5:24|John 6:27-29,35,40|Acts 13:39|Acts 15:7-9|Acts 16:31|Rom 3:22-26|Rom 4:5,16|Rom 10:9-10|Gal 3:14,22|1 John 5:10-12
 Eph	2	8	that	Eph 2:10|Eph 1:19|Matt 16:17|John 1:12-13|John 6:37,44,65|Acts 14:27|Acts 16:14|Rom 10:14,17|Phil 1:29|Col 2:12|Jas 1:16-18
-Eph	2	9	Not of works, lest any man should boast.	Rom 3:20,27-28|Rom 4:2|Rom 9:11,16|Rom 11:6|1 Cor 1:29-31|2 Tim 1:9|Titus 3:3-5
+Eph	2	9	*	Rom 3:20,27-28|Rom 4:2|Rom 9:11,16|Rom 11:6|1 Cor 1:29-31|2 Tim 1:9|Titus 3:3-5
 Eph	2	10	we are	Deut 32:6|Ps 100:3|Ps 138:8|Isa 19:25|Isa 29:23|Isa 43:21|Isa 44:21|Isa 60:21|Isa 61:3|Jer 31:33|Jer 32:39-40|John 3:3-6,21|1 Cor 3:9|2 Cor 5:5,17|Phil 1:6|Phil 2:13|Heb 13:21
 Eph	2	10	created	Eph 4:24|Ps 51:10|2 Cor 5:17|Gal 6:15|Col 3:10
 Eph	2	10	good	Matt 5:16|Acts 9:36|2 Cor 9:8|Col 1:10|2 Thess 2:17|1 Tim 2:10|1 Tim 5:10,25|1 Tim 6:18|2 Tim 2:21|2 Tim 3:17|Titus 2:7,14|Titus 3:1,8,14|Heb 10:24|Heb 13:21|1 Pet 2:12
@@ -58087,7 +58087,7 @@ Eph	4	18	blindness	Dan 5:20|Matt 13:15|John 12:40|Rom 11:25
 Eph	4	19	past	1 Tim 4:2
 Eph	4	19	given	Eph 4:17|Rom 1:24-26|1 Pet 4:3
 Eph	4	19	with	Job 15:16|Isa 56:11|2 Pet 2:12-14,22|Jude 1:11|Rev 17:1-6|Rev 18:3
-Eph	4	20	But ye have not so learned Christ;	Luke 24:47|John 6:45|Rom 6:1-2|2 Cor 5:14-15|Titus 2:11-14|1 John 2:27
+Eph	4	20	*	Luke 24:47|John 6:45|Rom 6:1-2|2 Cor 5:14-15|Titus 2:11-14|1 John 2:27
 Eph	4	21	heard	Matt 17:5|Luke 10:16|John 10:27|Acts 3:22-23|Heb 3:7-8
 Eph	4	21	as	Eph 1:13|Ps 45:4|Ps 85:10-11|John 1:17|John 14:6,17|2 Cor 1:20|2 Cor 11:10|1 John 5:10-12,20
 Eph	4	22	ye	Eph 4:25|1 Sam 1:14|Job 22:23|Ezek 18:30-32|Col 2:11|Col 3:8-9|Heb 12:1|Jas 1:21|1 Pet 2:1-2
@@ -58149,7 +58149,7 @@ Eph	5	6	vain	2 Kgs 18:20|Jer 23:14-16
 Eph	5	6	cometh	Num 32:13-14|Josh 22:17-18|Ps 78:31|Rom 1:18|Col 3:6
 Eph	5	6	children	Eph 2:2-3
 Eph	5	6	disobedience	Heb 3:19|1 Pet 2:8
-Eph	5	7	Be not ye therefore partakers with them.	Eph 5:11|Num 16:26|Ps 50:18|Prov 1:10-17|Prov 9:6|Prov 13:20|1 Tim 5:22|Rev 18:4
+Eph	5	7	*	Eph 5:11|Num 16:26|Ps 50:18|Prov 1:10-17|Prov 9:6|Prov 13:20|1 Tim 5:22|Rev 18:4
 Eph	5	8	ye were	Eph 2:11-12|Eph 4:18|Eph 6:12|Ps 74:20|Isa 9:2|Isa 42:16|Isa 60:2|Jer 13:16|Matt 4:16|Luke 1:79|Acts 17:30|Acts 26:18|Rom 1:21|Rom 2:19|2 Cor 6:14|Col 1:13|Titus 3:3|1 Pet 2:9|1 John 2:8
 Eph	5	8	but	Isa 42:6-7|Isa 49:6,9|Isa 60:1,3,19-20|John 1:4-5,9|John 8:12|John 12:46|1 Cor 1:30|2 Cor 3:18|2 Cor 4:6|1 Thess 5:4-8|1 John 2:9-11
 Eph	5	8	walk	Eph 5:2|Isa 2:5|Luke 16:8|John 12:36|Gal 5:25|1 Pet 2:9-11|1 John 1:7
@@ -58205,8 +58205,8 @@ Eph	5	27	but	Eph 1:4|2 Cor 11:2|Col 1:22,28|1 Thess 5:23|Jude 1:21|Rev 21:27
 Eph	5	28	as	Eph 5:31,33|Gen 2:21-24|Matt 19:5
 Eph	5	29	hated	Eph 5:31|Prov 11:17|Eccl 4:5|Rom 1:31
 Eph	5	29	nourisheth	Isa 40:11|Ezek 34:14-15,27|Matt 23:37|John 6:50-58
-Eph	5	30	For we are members of his body, of his flesh, and of his bones.	Eph 1:23|Gen 2:23|Rom 12:5|1 Cor 6:15|1 Cor 12:12-27|Col 2:19
-Eph	5	31	For this cause shall a man leave his father and mother, and shall be joined unto his wife, and they two shall be one flesh.	Gen 2:24|Matt 19:5|Mark 10:7-8|1 Cor 6:16
+Eph	5	30	*	Eph 1:23|Gen 2:23|Rom 12:5|1 Cor 6:15|1 Cor 12:12-27|Col 2:19
+Eph	5	31	*	Gen 2:24|Matt 19:5|Mark 10:7-8|1 Cor 6:16
 Eph	5	32	a great	Eph 6:19|Col 2:2|1 Tim 3:8,16
 Eph	5	32	speak	Ps 45:9-17|Song 1:1-8|Isa 54:5|Isa 62:4-5|John 3:29|2 Cor 11:2|Rev 19:7-8|Rev 21:2
 Eph	5	33	let	Eph 5:25,28-29|Col 3:19|1 Pet 3:7
@@ -59168,7 +59168,7 @@ Col	4	18	Grace	Rom 16:20,24|2 Cor 13:14|1 Tim 6:21|2 Tim 4:22|Heb 13:25
 1 Thess	5	20	Despise not prophesyings.	1 Thess 4:8|Num 11:25-29|1 Sam 10:5-6,10-13|1 Sam 19:20-24|Acts 19:6|1 Cor 11:4|1 Cor 12:10,28|1 Cor 13:2,9|1 Cor 14:1,3-6,22-25,29-32,37-39|Eph 4:11-12|Rev 11:3-11
 1 Thess	5	21	Prove	Isa 8:20|Matt 7:15-20|Mark 7:14-16|Luke 12:57|Acts 17:11|Rom 12:2|1 Cor 2:11,14-15|1 Cor 14:28|Eph 5:10|Phil 1:10|1 John 4:1|Rev 2:2
 1 Thess	5	21	hold	Deut 11:6-9|Deut 32:46-47|Prov 3:1,21-24|Prov 4:13|Prov 6:21-23|Prov 23:23|Song 3:4|John 8:31|John 15:4|Acts 11:23|Acts 14:22|Rom 12:9|1 Cor 15:58|Phil 3:16|Phil 4:8|2 Thess 2:15|2 Tim 1:15|2 Tim 3:6|2 Tim 4:14|Heb 10:23|Rev 2:25|Rev 3:3,11
-1 Thess	5	22	Abstain from all appearance of evil.	1 Thess 4:12|Exod 23:7|Isa 33:15|Matt 17:26-27|Rom 12:17|1 Cor 8:13|1 Cor 10:31-33|2 Cor 6:3|2 Cor 8:20-21|Phil 4:8|Jude 1:23
+1 Thess	5	22	*	1 Thess 4:12|Exod 23:7|Isa 33:15|Matt 17:26-27|Rom 12:17|1 Cor 8:13|1 Cor 10:31-33|2 Cor 6:3|2 Cor 8:20-21|Phil 4:8|Jude 1:23
 1 Thess	5	23	God	Rom 15:5,13,33|Rom 16:20|1 Cor 14:33|2 Cor 5:19|Phil 4:9|2 Thess 3:16|Heb 13:20|1 Pet 5:10
 1 Thess	5	23	sanctify	1 Thess 3:13|1 Thess 4:3|Lev 20:8,26|Ezek 37:28|John 17:19|Acts 20:32|Acts 26:18|1 Cor 1:2|Heb 2:11|1 Pet 1:2|Jude 1:1
 1 Thess	5	23	your	Heb 4:12
@@ -59316,7 +59316,7 @@ Col	4	18	Grace	Rom 16:20,24|2 Cor 13:14|1 Tim 6:21|2 Tim 4:22|Heb 13:25
 2 Thess	3	16	The Lord be	2 Thess 3:18|1 Sam 17:37|1 Sam 20:13|Ps 46:7,11|Isa 8:10|Matt 1:23|Matt 28:20|2 Tim 4:22|Phlm 1:25
 2 Thess	3	17	with	1 Cor 16:21|Col 4:18
 2 Thess	3	17	the token	2 Thess 1:5|Josh 2:12|1 Sam 17:18
-2 Thess	3	18	The grace of our Lord Jesus Christ be with you all. Amen.	Rom 16:20,24
+2 Thess	3	18	*	Rom 16:20,24
 1 Tim	1	1	an apostle	Rom 1:1|1 Cor 1:1
 1 Tim	1	1	by	1 Tim 2:7|Acts 9:15|Acts 26:16-18|1 Cor 9:17|Gal 1:1,11|2 Tim 1:11|Titus 1:3
 1 Tim	1	1	God	1 Tim 2:3|1 Tim 4:10|Ps 106:21|Isa 12:2|Isa 43:3,11|Isa 45:15,21|Isa 49:26|Isa 60:16|Isa 63:8|Hos 13:4|Luke 1:47|Luke 2:11|2 Tim 1:10|Titus 1:3|Titus 2:10,13|Titus 3:4,6|2 Pet 1:1|1 John 4:14|Jude 1:25
@@ -59480,7 +59480,7 @@ Col	4	18	Grace	Rom 16:20,24|2 Cor 13:14|1 Tim 6:21|2 Tim 4:22|Heb 13:25
 1 Tim	3	11	not	Ps 15:3|Ps 50:20|Ps 101:5|Prov 10:18|Prov 25:13|Jer 9:4|Matt 4:1|John 6:70|2 Tim 3:3|Titus 2:3|Rev 12:9-10
 1 Tim	3	11	sober	1 Tim 3:2|1 Thess 5:6-8|2 Tim 4:5|Titus 3:2|1 Pet 5:8
 1 Tim	3	11	faithful	1 Tim 1:12|1 Tim 6:2
-1 Tim	3	12	Let the deacons be the husbands of one wife, ruling their children and their own houses well.	1 Tim 3:2,4-5
+1 Tim	3	12	*	1 Tim 3:2,4-5
 1 Tim	3	13	they	Matt 25:21|Luke 16:10-12|Luke 19:17
 1 Tim	3	13	used	Matt 20:28|Rom 12:7-8|1 Cor 16:15|Heb 6:10|1 Pet 4:10-11
 1 Tim	3	13	degree	Acts 21:35
@@ -61016,7 +61016,7 @@ Heb	13	7	word	Luke 8:11|Acts 4:31|Acts 13:46|Rom 10:17|1 Thess 2:13|Rev 1:9|Rev 
 Heb	13	7	whose	Heb 6:12|Song 1:8|1 Cor 4:16|1 Cor 11:1|Phil 3:17|1 Thess 1:6|2 Thess 3:7,9
 Heb	13	7	considering	Acts 7:55-60
 Heb	13	7	the end	1 Cor 10:13
-Heb	13	8	Jesus Christ the same yesterday, and to day, and for ever.	Heb 1:12|Ps 90:2,4|Ps 102:27-28|Ps 103:17|Isa 41:4|Isa 44:6|Mal 3:6|John 8:56-58|Jas 1:17|Rev 1:4,8,11,17-18
+Heb	13	8	*	Heb 1:12|Ps 90:2,4|Ps 102:27-28|Ps 103:17|Isa 41:4|Isa 44:6|Mal 3:6|John 8:56-58|Jas 1:17|Rev 1:4,8,11,17-18
 Heb	13	9	carried	Matt 24:4,24|Acts 20:30|Rom 16:17-18|2 Cor 11:11-15|Gal 1:6-9|Eph 4:14|Eph 5:6|Col 2:4,8|2 Thess 2:2|1 Tim 4:1-3|1 Tim 6:3-5,20|1 John 4:1|Jude 1:3
 Heb	13	9	it is	Acts 20:32|2 Cor 1:21|Gal 6:1|2 Thess 2:17|2 Tim 2:1-2
 Heb	13	9	not with	Heb 9:9-10|Lev 11:1-47|Deut 14:3-21|Acts 10:14-16|Rom 14:2,6,17|1 Cor 6:13|1 Cor 8:8|Col 2:16-20|1 Tim 4:3-5|Titus 1:14-15
@@ -61115,7 +61115,7 @@ Jas	1	18	kind	Lev 23:10|Jer 2:3|Amos 6:1|Heb 12:23|Rev 14:4
 Jas	1	19	let	Neh 8:2-3,12-14,18|Neh 9:3|Prov 8:32-35|Eccl 5:1|Mark 2:2|Mark 12:37|Luke 15:1|Luke 19:48|Acts 2:42|Acts 10:33|Acts 13:42-44,48|Acts 17:11|1 Thess 2:13
 Jas	1	19	slow to speak	Jas 1:26|Jas 3:1-2|Prov 10:19|Prov 13:3|Prov 15:2|Prov 17:27|Prov 18:13,21|Prov 21:23|Eccl 5:2-3
 Jas	1	19	slow to wrath	Neh 9:17|Prov 14:17,29|Prov 15:18|Prov 16:32|Prov 17:14|Prov 19:11,19|Prov 25:28|Eccl 7:8-9|Matt 5:22|Gal 5:20-21|Eph 4:26,31|Col 3:8,15
-Jas	1	20	For the wrath of man worketh not the righteousness of God.	Jas 3:17-18|Num 20:11-12|2 Tim 2:24-25
+Jas	1	20	*	Jas 3:17-18|Num 20:11-12|2 Tim 2:24-25
 Jas	1	21	lay	Isa 2:20|Isa 30:22|Ezek 18:31|Rom 13:12-13|Eph 4:22|Col 3:5-8|Heb 12:1|1 Pet 2:1,11
 Jas	1	21	filthiness	Jas 4:8|Ezek 36:25|2 Cor 7:1|Eph 5:4
 Jas	1	21	and receive	Ps 25:9|Isa 29:19|Isa 61:1|Zeph 2:3|Matt 5:5|Acts 10:33|1 Thess 1:5|1 Thess 2:13
@@ -61123,7 +61123,7 @@ Jas	1	21	the engrafted	John 6:63,68|Rom 6:17|Rom 11:17|Heb 4:2
 Jas	1	21	which	Acts 13:26|Rom 1:16|1 Cor 15:2|Eph 1:13|2 Tim 3:15-17|Titus 2:11|Heb 2:3|1 Pet 1:9
 Jas	1	22	be	Jas 4:17|Matt 7:21-25|Matt 12:50|Matt 28:20|Luke 6:46-48|Luke 11:28|Luke 12:47-48|John 13:17|Rom 2:13|Phil 4:8|Col 3:17|1 John 2:3|1 John 3:7|3 John 1:11|Rev 22:7
 Jas	1	22	deceiving	Jas 1:26|Isa 44:20|Obad 1:3|1 Cor 3:18|1 Cor 6:9|1 Cor 15:33|Gal 6:3,7|2 Tim 3:13|Titus 3:3|2 Pet 2:13|1 John 1:8|Rev 12:9
-Jas	1	23	For if any be a hearer of the word, and not a doer, he is like unto a man beholding his natural face in a glass:	Jas 2:14-26|Jer 44:16|Ezek 33:31-32|Matt 7:26-27|Luke 6:47-49
+Jas	1	23	*	Jas 2:14-26|Jer 44:16|Ezek 33:31-32|Matt 7:26-27|Luke 6:47-49
 Jas	1	24	what	Judg 8:18|Matt 8:27|Luke 1:66|Luke 7:39|1 Thess 1:5|2 Pet 3:11
 Jas	1	25	looketh	Prov 14:15|Isa 8:20|2 Cor 13:5|Heb 12:15
 Jas	1	25	the perfect	Jas 2:12|Ps 19:7-10|Ps 119:32,45,96-105|Rom 7:12,22-23
@@ -61288,7 +61288,7 @@ Jas	4	13	and buy	Isa 24:2|Isa 56:11|Ezek 7:12|1 Cor 7:30
 Jas	4	14	a vapour	Jas 1:10|Job 7:6-7|Job 9:25-26|Job 14:1-2|Ps 39:5|Ps 89:47|Ps 90:5-7|Ps 102:3|Isa 38:12|1 Pet 1:24|1 Pet 4:7|1 John 2:17
 Jas	4	15	If	2 Sam 15:25-26|Prov 19:21|Lam 3:37|Acts 18:21|Rom 1:10|Rom 15:32|1 Cor 4:19|1 Cor 16:7|Heb 6:3
 Jas	4	16	But now ye rejoice in your boastings: all such rejoicing is evil.	Jas 3:14|Ps 52:1,7|Prov 25:14|Prov 27:1|Isa 47:7-8,10|1 Cor 4:7-8|1 Cor 5:6|Rev 18:7
-Jas	4	17	Therefore to him that knoweth to do good, and doeth it not, to him it is sin.	Luke 12:47-48|John 9:41|John 13:17|John 15:22|Rom 1:20-21,32|Rom 2:17-23|Rom 7:13
+Jas	4	17	*	Luke 12:47-48|John 9:41|John 13:17|John 15:22|Rom 1:20-21,32|Rom 2:17-23|Rom 7:13
 Jas	5	1	Go	Jas 4:13
 Jas	5	1	ye	Jas 1:11|Jas 2:6|Deut 8:12-14|Deut 32:15|Neh 9:25-26|Job 20:15-29|Ps 17:14|Ps 49:6-20|Ps 73:3-9,18-20|Prov 11:4,28|Eccl 5:13-14|Jer 9:23|Mic 6:12|Zeph 1:18|Matt 19:23-24|Luke 6:24|Luke 12:16-21|Luke 16:19-25|1 Tim 6:9-10|Rev 6:15-17
 Jas	5	1	weep	Jas 4:9|Isa 13:6|Isa 22:12-13|Jer 4:8|Ezek 19:2|Joel 1:5,11,13|Amos 6:6-7|Zech 11:2-3|Luke 6:25|Luke 23:28-29
@@ -63013,7 +63013,7 @@ Rev	11	13	and the tenth	Rev 8:9-12|Rev 13:1-3|Rev 16:10,19
 Rev	11	13	men	Rev 3:4|Gen 6:4|Acts 1:15
 Rev	11	13	and the remnant	Rev 11:11
 Rev	11	13	gave	Rev 14:7|Rev 15:4|Rev 16:9|Josh 7:19|1 Sam 6:5|Isa 26:15-16|Jer 13:16|Mal 2:2
-Rev	11	14	The second woe is past; and, behold, the third woe cometh quickly.	Rev 8:13|Rev 9:12|Rev 15:1|Rev 16:1-21
+Rev	11	14	*	Rev 8:13|Rev 9:12|Rev 15:1|Rev 16:1-21
 Rev	11	15	the seventh	Rev 8:2-6,12|Rev 9:1,13|Rev 10:7
 Rev	11	15	and there	Rev 12:10|Rev 16:17|Rev 19:6|Isa 27:13|Isa 44:23|Luke 15:6,10
 Rev	11	15	The kingdoms	Rev 12:10|Rev 15:4|Rev 17:14|Rev 20:4|Ps 22:27-28|Ps 72:11|Ps 86:9|Ps 89:15-17|Isa 2:2-3|Isa 49:6-7,22-23|Isa 55:5|Isa 60:3-14|Jer 16:19|Dan 2:44-45|Dan 7:14,18,22,27|Hos 2:23|Amos 9:11-12|Mic 4:1-2|Zeph 3:9-10|Zech 2:11|Zech 8:20-23|Zech 14:9|Mal 1:11
@@ -63118,7 +63118,7 @@ Rev	13	8	all	Rev 13:3-4,14-15
 Rev	13	8	whose	Rev 3:5,20|Rev 12:15|Rev 21:27|Exod 32:32|Isa 4:3|Dan 12:1|Luke 10:20|Phil 4:3
 Rev	13	8	Lamb	Rev 5:6-9,12|John 1:29
 Rev	13	8	from	Rev 17:8|Eph 1:4|Titus 1:2|1 Pet 1:19-20
-Rev	13	9	If any man have an ear, let him hear.	Rev 2:7,11,17,29
+Rev	13	9	*	Rev 2:7,11,17,29
 Rev	13	10	that leadeth	Exod 21:23-25|Isa 14:2|Isa 33:1|Matt 7:2
 Rev	13	10	shall go into captivity	Jer 15:2|Jer 43:11
 Rev	13	10	he that killeth	Rev 16:6|Gen 9:5-6|Isa 26:21|Matt 26:52
@@ -63675,4 +63675,4 @@ Rev	22	19	and from	Rev 22:12|Rev 1:3|Rev 2:7,11,17,26|Rev 3:4-5,12,21|Rev 7:9-17
 Rev	22	20	which	Rev 22:18
 Rev	22	20	Surely	Rev 22:7,10,12
 Rev	22	20	Amen	Rev 1:18|Song 8:14|Isa 25:9|John 21:25|2 Tim 4:8|Heb 9:28|2 Pet 3:12-14
-Rev	22	21	The grace of our Lord Jesus Christ be with you all. Amen.	Rev 1:4|Rom 1:7|Rom 16:20,24|2 Cor 13:14|Eph 6:23-24|2 Thess 3:18
+Rev	22	21	*	Rev 1:4|Rom 1:7|Rom 16:20,24|2 Cor 13:14|Eph 6:23-24|2 Thess 3:18

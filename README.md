@@ -91,6 +91,29 @@ The json folder includes everything you need to get started with your own app or
     ]
   },
 ```
+
+### Anchors on the entire verse
+From `v3.0`, an anchor on the entire verse can be marked with `whole_verse` instead of repeating the verse as its phrase:
+
+```jsonc
+{
+    "verse_id": 266330,   // John 11:35, "Jesus wept."
+    "sort": 1,
+    "whole_verse": true,  // Only there when true
+    "kjv": "",            // Always empty in all four translations
+    "bsb": "",
+    "aov": "",
+    "s21": "",
+    "refs": [ ... ]
+  },
+```
+
+- **A missing `whole_verse` means false.**
+- An empty phrase _without_ `whole_verse` still means that the anchor has no phrase in that translation.
+- The anchor covers the whole text of its `verse_id`, in every translation. It is only used for verses that are a single record in every translation.
+- In the TSV files its `anchor` is `*`.
+- Anchors are being converted progressively. Until then, an anchor on the entire verse still has the verse's text as its phrase.
+
 ### TSV
 Each translation has a single TSV file with five columns:
 
@@ -99,7 +122,7 @@ Each translation has a single TSV file with five columns:
 | `book` | Book abbreviation in the translation's language |
 | `chapter` | Chapter number |
 | `verse` | Verse number |
-| `anchor` | The phrase in the verse that the cross-references are anchored to |
+| `anchor` | The phrase in the verse that the cross-references are anchored to. `*` means the entire verse; empty means there is no phrase in this translation |
 | `references` | Target references, separated by `\|` |
 
 Example (`tsv/crossreferences_bsb.tsv`):
@@ -114,6 +137,12 @@ Example (`tsv/crossreferences_s21.tsv`):
 Gn	1	1	commencement	Pr 8:22-24|Pr 16:4|Mc 13:19|Jn 1:1-3|He 1:10|1 Jn 1:1
 ```
 
+Example of an anchor on the entire verse:
+
+```
+John	11	35	*	John 11:33|Gen 43:30|Job 30:25|Ps 35:13-15|Ps 119:136|Isa 53:3|Isa 63:9|Jer 9:1|Jer 13:17|Jer 14:17|Lam 1:16|Luke 19:11,41|Rom 9:2-3|Heb 2:16-17|Heb 4:15
+```
+
 ### SQL
 
 The [`queries`](queries/) folder has a few [DuckDB](https://duckdb.org) queries that run
@@ -123,7 +152,7 @@ Run them from inside that folder, since the paths are relative:
 cd queries
 duckdb < verses_most_often_cited.sql
 ```
-They double as worked examples if you want to write your own.
+They double as worked examples if you want to write your own. When you read `cross_references.json`, name its columns, as shown in [the JSON readme](json/Readme.md#reading-it-with-duckdb).
 
 
 ## Translations
