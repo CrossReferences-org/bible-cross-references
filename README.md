@@ -168,7 +168,13 @@ They double as worked examples if you want to write your own. When you read `cro
 
 ## License
 
-The cross-reference data in this repository is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+The cross-reference data in this repository is dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). You may use, change and share it for any purpose, also commercially, without asking.
+
+### A request, not a condition
+
+If you use this data, please mention [CrossReferences.org](https://crossreferences.org) somewhere, so that others can find it and be helped by it too.
+
+Releases before v3.1 required this, for that same reason. But we don't want to hinder anyone, so now we simply ask.
 
 ## Corrections
 
