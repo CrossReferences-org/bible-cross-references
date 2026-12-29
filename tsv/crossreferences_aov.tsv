@@ -1023,7 +1023,7 @@ Gen	22	20	berig gebring	Spr 25:25
 Gen	22	20	Milka	Gen 11:29|Gen 24:15,24
 Gen	22	20	Nahor	Gen 11:26|Gen 24:10,24|Gen 31:53
 Gen	22	21	Us	Job 1:1
-Gen	22	21	Bus	Job 32:2
+Gen	22	21	Us	Job 32:2
 Gen	22	21	Aram	Gen 24:10|Num 23:7|Ps 60:1-3|Ps 60:4-14
 Gen	22	23	Bétuel	Gen 24:15,24,47|Gen 25:20|Gen 28:2,5
 Gen	22	23	Rebekka	Gen 24:51,60,67|Rom 9:10
@@ -1631,7 +1631,7 @@ Gen	33	15	guns in die oë van my heer vind	Gen 34:11|Gen 47:25|Rut 2:13|1 Sam 25
 Gen	33	17	Sukkot	Jos 13:27|Rig 8:5,8,16|1 Kon 7:46|Ps 60:8
 Gen	33	18	behoue	Joh 3:23|Joh 4:5|Hand 7:16
 Gen	33	18	stad Sigem	Jos 24:1|Rig 9:1|Joh 4:5|Hand 7:16
-Gen	33	18	Paddan-Aram	Gen 25:20|Gen 28:6-7|Gen 35:9|Gen 46:15
+Gen	33	18	stad Sigem	Gen 25:20|Gen 28:6-7|Gen 35:9|Gen 46:15
 Gen	33	19	gekoop	Gen 23:17-20|Gen 49:30-32|Jos 24:32|Joh 4:5|Hand 7:16
 Gen	33	19	Hemor	Gen 34:2-31|Hand 7:16
 Gen	33	20	altaar	Gen 8:20|Gen 12:7-8|Gen 13:18|Gen 21:33
@@ -2292,9 +2292,9 @@ Gen	46	20	Manasse en Efraim	Gen 41:50-52|Gen 48:4-5,13-14,20|Num 1:32-35|Num 26:
 Gen	46	20	priester	Gen 41:45,50
 Gen	46	21	Benjamin	Gen 49:27|Num 1:11,36-37|Deut 33:12|1 Kron 7:6-12|1 Kron 8:1-7
 Gen	46	21	Egi	Num 26:38
-Gen	46	21		Num 26:39
-Gen	46	21		1 Kron 7:12
-Gen	46	21		Num 26:39
+Gen	46	21	Egi	Num 26:39
+Gen	46	21	Muppim	1 Kron 7:12
+Gen	46	21	Muppim	Num 26:39
 Gen	46	23	Dan	Gen 30:6|Gen 35:25|Gen 49:16-17|Num 1:12,38-39|Num 10:25|Deut 33:22|1 Kron 2:2|1 Kron 7:12|1 Kron 12:35
 Gen	46	23	Husim	Num 26:42-43
 Gen	46	24	Náftali	Gen 30:7-8|Gen 35:25|Gen 49:21|Num 1:15,42-43|Num 26:48-50|Deut 33:23|2 Kon 15:29|1 Kron 2:2|1 Kron 12:34
@@ -2581,7 +2581,7 @@ Eks	2	16	gekom om te put	Gen 24:11,14-20|Gen 29:6-10|1 Sam 9:11
 Eks	2	17	veewagters	Gen 21:25|Gen 26:15-22
 Eks	2	17	laat hulle vee drink	Eks 2:12|Gen 29:10
 Eks	2	18	hul vader Réhuel	Eks 3:1|Eks 4:18|Eks 18:1-12
-Eks	2	18		Num 19:20
+Eks	2	18	hul vader Réhuel	Num 19:20
 Eks	2	19	Egiptiese man	Gen 50:11
 Eks	2	19	ook volop vir ons geput	Gen 29:10
 Eks	2	20	Roep hom	Gen 24:31-33|Gen 18:5|Gen 19:2-3|Gen 29:13|Gen 31:54|Gen 43:25|Job 31:32|Job 42:11|1 Tim 5:10|Heb 13:2
@@ -3311,8 +3311,8 @@ Eks	17	7	HERE versoek	Ps 95:8|Heb 3:8-9,12-13
 Eks	17	7	Is die HERE in ons midde	Rig 6:13|Eks 34:9|Deut 31:17|Jos 22:31|Jes 12:6|Miga 3:11|Joh 1:14|Hand 7:37-39
 Eks	17	8	Ámalek	Gen 36:12,16|Num 24:20|Deut 25:17|1 Sam 15:2|1 Sam 30:1|Ps 83:8
 Eks	17	9	Josua	Eks 17:13|Eks 24:13|Num 11:28|Num 13:16
-Eks	17	9		Deut 32:44
-Eks	17	9		Hand 7:45|Heb 4:8
+Eks	17	9	Josua	Deut 32:44
+Eks	17	9	Josua	Hand 7:45|Heb 4:8
 Eks	17	9	Kies vir ons manne	Num 31:3-4
 Eks	17	9	staf van God	Eks 4:2,20
 Eks	17	10	Josua	Jos 11:15|Matt 28:20|Joh 2:5|Joh 15:14
@@ -6905,7 +6905,7 @@ Num	26	10	die aarde het sy mond oopgemaak	Num 16:2,31-35,38|Num 27:3|Eks 16:35|P
 Num	26	10	hulle het tot ’n teken geword	Num 16:38|1 Sam 2:34|Jer 29:22|Eseg 14:8|1 Kor 10:6-10|2 Pet 2:6|Jud 1:7
 Num	26	11	*	Num 16:5|Eks 6:23|1 Kron 6:22-28|Ps 42:1-2|Ps 44:1-2|Ps 45:1-2|Ps 46:1-2|Ps 47:1-2|Ps 48:1-2|Ps 49:1-2|Ps 50:1
 Num	26	12	Némuel	Gen 46:10|Eks 6:14
-Num	26	12	Jagin	1 Kon 7:21|1 Kron 4:24
+Num	26	12	Némuel	1 Kon 7:21|1 Kron 4:24
 Num	26	13	Serag	Gen 46:10
 Num	26	14	*	Num 1:22-23|Num 2:12-13
 Num	26	15	Sefon	Num 2:14|Gen 46:16
@@ -7120,7 +7120,7 @@ Num	32	1	land van Jaéser	Jos 13:25|2 Sam 24:5|Jes 16:8-9
 Num	32	1	die plek	Num 32:26|Gen 13:2,5,10-11|Gen 47:4|Jer 50:19|Miga 7:14|1 Joh 2:16
 Num	32	3	Átarot	Num 32:1,34-38|Jos 13:17|Jes 15:2-4|Jer 48:22-23
 Num	32	3	Nimra	Jes 15:6
-Num	32	3	Hesbon	Num 21:25-26,28|Rig 11:26|Neh 9:22|Jes 15:4|Jes 16:8-9|Jer 48:2,34,45
+Num	32	3	Nimra	Num 21:25-26,28|Rig 11:26|Neh 9:22|Jes 15:4|Jes 16:8-9|Jer 48:2,34,45
 Num	32	3	Sebam	Jos 13:19|Jes 16:8|Jer 48:32
 Num	32	4	die land wat die HERE voor die vergadering van Israel uit verower het	Num 21:24,34|Deut 2:24-35
 Num	32	5	As ons genade in u oë gevind het	Gen 19:19|Rut 2:10|1 Sam 20:3|2 Sam 14:22|Est 5:2|Jer 31:2
@@ -7242,8 +7242,8 @@ Num	34	8	ingang na Hamat	Num 13:21|Jos 13:5-6|2 Sam 8:9|2 Kon 14:25|Jer 39:5|Ese
 Num	34	9	Hasar-Enan	Eseg 47:17
 Num	34	11	Haribla	2 Kon 23:33|2 Kon 25:6|Jer 39:5-6|Jer 52:10,26-27
 Num	34	11	meer Kinnéret	Deut 3:17|Jos 11:2
-Num	34	11		Jos 19:35|Matt 14:34|Luk 5:1
-Num	34	11		Joh 6:1
+Num	34	11	meer Kinnéret	Jos 19:35|Matt 14:34|Luk 5:1
+Num	34	11	meer Kinnéret	Joh 6:1
 Num	34	12	Soutsee	Num 34:3|Gen 13:10|Gen 14:3|Gen 19:24-26
 Num	34	13	Dit is die land	Num 34:1|Jos 14:1-2
 Num	34	14	*	Num 32:23,33|Deut 3:12-17|Jos 13:8-12|Jos 14:2-3
@@ -7406,7 +7406,7 @@ Deut	2	21	die HERE het dié voor hulle uit verdelg	Deut 2:22|Rig 11:24|Jer 27:7-
 Deut	2	22	kinders van Esau	Gen 36:8
 Deut	2	22	Horiete	Deut 2:12|Gen 14:6|Gen 36:20-30|1 Kron 1:38-42
 Deut	2	23	Awiete	Jos 13:3
-Deut	2	23		1 Kon 4:24|Jer 25:20|Sef 2:4|Sag 9:5
+Deut	2	23	Awiete	1 Kon 4:24|Jer 25:20|Sef 2:4|Sag 9:5
 Deut	2	23	Gasa	Gen 10:14|Jer 47:4|Amos 9:7|Hand 17:26
 Deut	2	24	Arnonrivier	Deut 2:36|Num 21:13-15|Rig 11:18-21
 Deut	2	24	Kyk	Jos 6:16|2 Kron 36:23|Esra 1:2|Jer 27:5|Eseg 29:20|Dan 2:38|Dan 4:17
@@ -8973,7 +8973,7 @@ Deut	34	10	aangesig tot aangesig	Deut 5:4-5|Eks 33:11|Num 12:6-8
 Deut	34	11	tekens en die wonders	Deut 4:34|Deut 7:19|Ps 78:43-58|Ps 105:26-38
 Jos	1	1	dood	Jos 12:6|Deut 33:1|Deut 34:5|Hand 13:36-37|Rom 1:1|Tit 1:1|Jak 1:1|Opb 1:18
 Jos	1	1	Josua	Eks 17:9-13|Num 13:8,16|Deut 1:38|Deut 31:3,23|Deut 34:9|Hand 7:45
-Jos	1	1	dienaar van Moses	Eks 24:13|Num 11:28|1 Kon 19:16|2 Kon 3:11|2 Kon 4:27-29|2 Kon 5:25-27|Matt 20:26-27|Luk 16:10
+Jos	1	1	Josua	Eks 24:13|Num 11:28|1 Kon 19:16|2 Kon 3:11|2 Kon 4:27-29|2 Kon 5:25-27|Matt 20:26-27|Luk 16:10
 Jos	1	2	Moses	Jos 1:1|Jes 42:1|Heb 3:5-6|Heb 7:23-24
 Jos	1	2	maak jou dan nou klaar	Num 27:16-21|Deut 3:28|Deut 31:7
 Jos	1	3	*	Jos 14:9|Deut 11:24|Tit 1:2
@@ -9084,8 +9084,8 @@ Jos	3	15	Jordaan vol was	Jos 4:18|1 Kron 12:15|Jer 12:5|Jer 49:19
 Jos	3	15	al die dae	Jos 5:10-12|Lev 23:10-16|Deut 16:1-9
 Jos	3	16	opgerys	Jos 3:13|Ps 29:10|Ps 77:20|Ps 114:3|Matt 8:26-27|Matt 14:24-33
 Jos	3	16	Sartan	1 Kon 4:12
-Jos	3	16		1 Kon 7:46
-Jos	3	16		Jos 15:2|Gen 14:3|Num 34:3|Deut 3:17
+Jos	3	16	Sartan	1 Kon 7:46
+Jos	3	16	Sartan	Jos 15:2|Gen 14:3|Num 34:3|Deut 3:17
 Jos	3	17	onbeweeglik bly staan	Jos 4:3|2 Kon 2:8
 Jos	3	17	die hele Israel	Eks 14:22,29|Ps 66:6|Jes 25:8|Heb 11:29
 Jos	4	1	voleindig het	Jos 3:17|Deut 27:2
@@ -9207,7 +9207,7 @@ Jos	7	1	Agan, die seun van Karmi, die seun van Sabdi, die seun van Serag	Jos 6:1
 Jos	7	1	toorn	Jos 22:18|2 Sam 24:1|1 Kron 21:7|Pred 9:18|Jona 1:7|1 Kor 5:1-6|Heb 12:15-16
 Jos	7	2	Ai	Jos 12:9|Gen 12:8
 Jos	7	2	Ai	Neh 11:31
-Jos	7	2	Bet-el	Jos 18:12|Gen 28:19|Hos 4:15
+Jos	7	2	Ai	Jos 18:12|Gen 28:19|Hos 4:15
 Jos	7	2	Trek op	Jos 2:1|Spr 20:18|Spr 24:6|Matt 10:16|Ef 5:15
 Jos	7	3	vermoei	Spr 13:4|Spr 21:25|Luk 13:24|Heb 4:11|Heb 6:11-12|2 Pet 1:5,10
 Jos	7	4	vlug	Lev 26:17|Deut 28:25|Deut 32:30|Jes 30:17|Jes 59:2
@@ -9437,8 +9437,8 @@ Jos	11	1	Jabin	Jos 11:10|Jos 12:19|Jos 19:36|Rig 4:2,17
 Jos	11	1	het hy gestuur	Jos 10:3-4|Ps 2:1-4|Ps 83:1-4|Jes 26:11|Jes 43:2,5-7
 Jos	11	2	Noorde	Jos 11:21|Jos 10:6,40|Luk 1:39
 Jos	11	2	Kínnerot	Jos 12:3|Num 34:11
-Jos	11	2		Luk 5:1
-Jos	11	2	Dor	Jos 12:23|Jos 17:11|Rig 1:27|1 Kon 4:11
+Jos	11	2	Kínnerot	Luk 5:1
+Jos	11	2	Kínnerot	Jos 12:23|Jos 17:11|Rig 1:27|1 Kon 4:11
 Jos	11	3	Jebusiete	Jos 15:63|Num 13:29|2 Sam 24:16
 Jos	11	3	Hewiete	Rig 3:3
 Jos	11	3	Hermon	Jos 13:11|Deut 4:48|Ps 89:13|Ps 133:3|Hoogl 4:8
@@ -9489,7 +9489,7 @@ Jos	12	1	berg Hermon	Jos 11:3,17|Deut 3:8-9|Deut 4:48|Ps 133:3
 Jos	12	2	Sihon	Num 21:23-30|Deut 2:24-37|Deut 3:6-17|Neh 9:22|Ps 135:11|Ps 136:19-20
 Jos	12	2	Jabbokrivier	Gen 32:22|Rig 11:13,22
 Jos	12	3	Kínnerotsee	Jos 11:2|Deut 3:17|Joh 6:1
-Jos	12	3	Soutsee	Jos 3:16|Jos 15:2,5|Gen 14:3|Gen 19:25|Deut 3:17
+Jos	12	3	Kínnerotsee	Jos 3:16|Jos 15:2,5|Gen 14:3|Gen 19:25|Deut 3:17
 Jos	12	3	Bet-Hajésimot	Jos 13:20
 Jos	12	3	hange van Pisga	Num 21:20|Deut 3:17|Deut 4:49
 Jos	12	4	grondgebied van Og	Num 21:33-35|Deut 3:1-7,10
@@ -9572,7 +9572,7 @@ Jos	13	14	*	Jos 14:3-4|Num 18:20-24|Deut 10:9|Deut 12:12,19|Deut 18:2
 Jos	13	16	*	Jos 13:9|Jos 12:2|Num 21:28-30|Num 32:33-38|Deut 3:12|Jes 15:1-2,4|Jes 16:7-9|Jer 48:21-24
 Jos	13	17	Bamot-Baäl	Num 21:19|Num 22:41|Num 32:38
 Jos	13	18	Jahas	Jos 21:36-37|Num 21:23
-Jos	13	18		1 Kron 6:78-79
+Jos	13	18	Jahas	1 Kron 6:78-79
 Jos	13	19	Kirjatáim	Num 32:37-38
 Jos	13	20	Bet-Peor	Num 25:3|Deut 4:46
 Jos	13	20	hange van die Pisga	Jos 12:3|Deut 3:17
@@ -9592,7 +9592,7 @@ Jos	13	27	Bet-Haram	Num 32:36
 Jos	13	27	Bet-Nimra	Num 32:3,36
 Jos	13	27	Sukkot	Gen 33:17|Rig 8:5-6,14-16|1 Kon 7:46
 Jos	13	27	Kinnéretsee	Jos 11:2|Jos 12:3
-Jos	13	27		Num 34:11|Deut 3:17|Luk 5:1
+Jos	13	27	Kinnéretsee	Num 34:11|Deut 3:17|Luk 5:1
 Jos	13	30	*	Jos 13:26|Num 32:39-41|Deut 3:13-15|1 Kron 2:21-23
 Jos	13	31	Ástarot	Jos 12:4
 Jos	13	31	helfte van die kinders van Magir volgens hulle geslagte	Num 32:39-40
@@ -9736,7 +9736,7 @@ Jos	17	1	Gílead	Num 26:29|Num 32:33,40|Deut 3:13-15
 Jos	17	2	ander kinders	Num 26:29-32
 Jos	17	2	kinders van Abiëser	Rig 6:11|Rig 8:2|1 Kron 7:18
 Jos	17	2	Abiëser	Num 26:30
-Jos	17	2	Helek	Num 26:31
+Jos	17	2	Abiëser	Num 26:31
 Jos	17	2	kinders van Hefer	Num 26:32
 Jos	17	3	*	Num 26:33|Num 27:1|Num 36:2-11
 Jos	17	4	Eleásar	Jos 14:1|Num 34:17-29
@@ -9808,13 +9808,13 @@ Jos	18	23	Ofra	1 Sam 13:17
 Jos	18	24	Gaba	Jos 21:17|Esra 2:26|Neh 7:30
 Jos	18	25	Gíbeon	Jos 9:17|Jos 10:2|1 Kon 3:4-5|1 Kon 9:2|Jes 28:21
 Jos	18	25	Rama	1 Sam 1:1
-Jos	18	25		Jos 7:17|Jos 15:34|Jer 31:15|Matt 27:57
+Jos	18	25	Rama	Jos 7:17|Jos 15:34|Jer 31:15|Matt 27:57
 Jos	18	26	Mispe	Rig 10:17
 Jos	18	26	Kefíra	Jos 9:17|Esra 2:25
 Jos	18	28	Sela	2 Sam 21:14
 Jos	18	28	Jebúsi	Jos 18:16|Jos 15:8,63|2 Sam 5:8
 Jos	18	28	Gíbeat	Rig 19:12-15|Rig 20:4-5|1 Sam 10:26|1 Sam 13:15-16|Jes 10:29|Hos 10:9
-Jos	18	28	Kirjat	Num 26:54|Num 33:54
+Jos	18	28	Gíbeat	Num 26:54|Num 33:54
 Jos	19	1	tweede lot	Jos 18:6-11
 Jos	19	1	in die middel	Jos 19:9|Gen 49:5-7
 Jos	19	2	Beër-Seba en Seba en Mólada	Jos 15:28|Gen 21:31|1 Kron 4:28-30
@@ -9850,11 +9850,11 @@ Jos	19	24	die stam van die kinders van Aser	Luk 2:26-38
 Jos	19	25	Helkat	2 Sam 2:16
 Jos	19	25	Agsaf	Jos 11:1|Jos 12:20
 Jos	19	26	Miseal	Jos 21:30|1 Kron 6:74
-Jos	19	26	Karmel	1 Sam 15:12|1 Kon 18:20,42|Hoogl 7:5|Jes 33:9|Jes 35:2|Jes 37:24|Jer 46:18
+Jos	19	26	Miseal	1 Sam 15:12|1 Kon 18:20,42|Hoogl 7:5|Jes 33:9|Jes 35:2|Jes 37:24|Jer 46:18
 Jos	19	27	Bet-Dagon	1 Sam 5:2
 Jos	19	27	Kabul	1 Kon 9:13
 Jos	19	28	Kana	Joh 2:1,11|Joh 4:46
-Jos	19	28	Groot-Sidon	Jos 11:8|Rig 1:31|Jes 23:2,4,12
+Jos	19	28	Kana	Jos 11:8|Rig 1:31|Jes 23:2,4,12
 Jos	19	29	Tirus	2 Sam 5:11|Jes 23:1-18|Eseg 26:1-21
 Jos	19	29	Agsib	Gen 38:5|Rig 1:31|Miga 1:14
 Jos	19	30	Afek	Jos 12:18|Jos 13:4|1 Sam 4:1|1 Kon 20:30
@@ -9927,7 +9927,7 @@ Jos	21	13	Libna	Jos 10:29|Jos 15:42|1 Kron 6:57|Jes 37:8
 Jos	21	14	Jattir	Jos 15:48|1 Sam 30:27-28
 Jos	21	14	Estemóa	Jos 15:50
 Jos	21	15	Holon	Jos 15:51|1 Kron 6:58
-Jos	21	15	Debir	Jos 12:13|Jos 15:49
+Jos	21	15	Holon	Jos 12:13|Jos 15:49
 Jos	21	16	Ajin	Jos 15:42|1 Kron 6:59
 Jos	21	16	Jutta	Jos 15:55
 Jos	21	16	Bet-Semes	Jos 15:10|1 Sam 6:9,12|1 Kron 6:59
@@ -9941,13 +9941,13 @@ Jos	21	21	Geser	Jos 16:10|1 Kon 9:15-17|1 Kron 6:67
 Jos	21	22	Bet-Horon	Jos 16:3,5|Jos 18:13-14|1 Kron 6:68
 Jos	21	23	Élteke	Jos 19:44-45
 Jos	21	24	Ájalon	Jos 10:12|Jos 19:42
-Jos	21	24	Gat-Rimmon	1 Kron 6:69
+Jos	21	24	Ájalon	1 Kron 6:69
 Jos	21	25	Táänag	Jos 17:11|Rig 5:19
 Jos	21	27	Golan	Jos 20:8|Deut 1:4|Deut 4:43|1 Kron 6:71
 Jos	21	28	Daberat	Jos 19:12|1 Kron 6:72-73
 Jos	21	29	Jarmut	Jos 10:3,23|Jos 12:11
 Jos	21	30	Miseal	Jos 19:25-28
-Jos	21	30	Abdon	1 Kron 6:74-75
+Jos	21	30	Miseal	1 Kron 6:74-75
 Jos	21	31	Rehob	Rig 1:31|Rig 18:21|1 Kron 6:75
 Jos	21	32	Kedes	Jos 19:37|Jos 20:7|1 Kron 6:76
 Jos	21	32	Hammot-Dor	Jos 19:35
@@ -9960,7 +9960,7 @@ Jos	21	38	Ramot	Jos 20:8|1 Kon 22:3|1 Kron 6:80
 Jos	21	38	Mahanáim	Gen 32:2|2 Sam 17:24|2 Sam 19:32
 Jos	21	39	Hesbon	Jos 13:17,21|Num 21:26-30|Num 32:37|1 Kron 6:81
 Jos	21	39	Jaéser	Num 32:1,3,35
-Jos	21	39		Jes 16:8-9|Jer 48:32
+Jos	21	39	Jaéser	Jes 16:8-9|Jer 48:32
 Jos	21	41	tussen die besitting	Gen 49:7|Num 35:1-8|Deut 33:10
 Jos	21	43	wat Hy hulle vaders met ’n eed beloof het om hulle te gee	Gen 12:7|Gen 13:15|Gen 15:13-21|Gen 26:3-4|Gen 28:4,13-14|Eks 3:8|Eks 23:27-31|Ps 44:4|Ps 106:42-45
 Jos	21	44	*	Jos 1:15|Jos 11:23|Jos 22:4,9|Deut 7:22-24|Deut 31:3-5|Heb 4:9
@@ -10144,7 +10144,7 @@ Rig	1	16	Palmstad	Rig 3:13|Deut 34:3|2 Kron 28:16
 Rig	1	16	suide van Arad	Num 21:1|Jos 12:14
 Rig	1	16	met die volk saamgewoon	Num 10:29-32|1 Sam 15:6
 Rig	1	17	Sefat	2 Kron 14:10
-Rig	1	17	Horma	Num 14:45|Num 21:3|Jos 19:4
+Rig	1	17	Sefat	Num 14:45|Num 21:3|Jos 19:4
 Rig	1	18	Gasa	Rig 3:3|Rig 16:1-2,21|Eks 23:31|Jos 11:22|Jos 13:3|Jos 15:45-47|1 Sam 6:17
 Rig	1	19	HERE was met Juda	Rig 1:2|Rig 6:12-13|Gen 39:2,21|Jos 1:5,9|Jos 14:12|2 Sam 5:10|2 Kon 18:7|Ps 46:8,12|Ps 60:14|Pred 9:11|Jes 7:14|Jes 8:10|Jes 41:10,14-15|Matt 1:23|Rom 8:31
 Rig	1	19	kon hy nie verdrywe nie	Rig 1:27-32|Jos 7:12|Matt 14:30-31|Matt 17:19-20|Fil 4:13
@@ -10672,7 +10672,7 @@ Rig	10	17	Mispa	Rig 11:11,29|Gen 31:49
 Rig	10	18	Wie is die man	Rig 1:1|Rig 11:5-8|Jes 3:1-8|Jes 34:12
 Rig	10	18	Hy sal hoof wees	Rig 11:11|Rig 12:7|1 Sam 17:25
 Rig	11	1	Jefta	Heb 11:32
-Rig	11	1	dapper held	Rig 6:12|2 Kon 5:1
+Rig	11	1	Jefta	Rig 6:12|2 Kon 5:1
 Rig	11	2	weggejaag	Gen 12:10|Deut 23:2|Gal 4:30
 Rig	11	2	ander vrou	Spr 2:16|Spr 5:3,20|Spr 6:24-26
 Rig	11	3	ligsinnige manne	Rig 9:4|1 Sam 22:2|1 Sam 27:2|1 Sam 30:22-24|Job 30:1-10|Hand 17:5
@@ -10928,7 +10928,7 @@ Rig	18	5	God	Rig 18:14|Rig 17:5,13
 Rig	18	6	Gaan in vrede	1 Kon 22:6,12,15|Jer 23:21-22,32
 Rig	18	6	voor die HERE	Deut 11:12|Ps 33:18|1 Thess 3:11
 Rig	18	7	Lais	Jos 19:47
-Rig	18	7	rustig en onbesorg	Rig 18:27-28|Opb 18:7
+Rig	18	7	Lais	Rig 18:27-28|Opb 18:7
 Rig	18	7	niemand wat in enigiets leed doen	1 Sam 3:13|1 Kon 1:6|Rom 13:3|1 Pet 2:14
 Rig	18	8	Sórea en Estáol	Rig 18:2,11|Rig 13:2|Rig 16:31
 Rig	18	9	Maak klaar	Num 13:30|Num 14:7-9|Jos 2:23-24
@@ -11809,7 +11809,7 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 1 Sam	14	1	nie te kenne gegee nie	1 Sam 25:19|Rig 6:27|Rig 14:6|Miga 7:5
 1 Sam	14	2	op die grens	1 Sam 13:15-16|Jes 10:28-29
 1 Sam	14	3	Ahía	1 Sam 22:9-12,20
-1 Sam	14	3	broer van Íkabod	1 Sam 4:21
+1 Sam	14	3	Ahía	1 Sam 4:21
 1 Sam	14	3	skouerkleed gedra	1 Sam 2:28|Eks 28:26-32
 1 Sam	14	4	passe	1 Sam 13:23
 1 Sam	14	6	onbesnedenes	1 Sam 17:26,36|Gen 17:7-11|Rig 15:18|2 Sam 1:20|Jer 9:23,26|Ef 2:11-12|Fil 3:3
@@ -12226,8 +12226,8 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 1 Sam	20	43	opgestaan	1 Sam 23:18
 1 Sam	21	1	Nob	1 Sam 22:19|Neh 11:32|Jes 10:32
 1 Sam	21	1	Ahiméleg	1 Sam 14:3
-1 Sam	21	1		1 Sam 22:9-19
-1 Sam	21	1		Mark 2:26
+1 Sam	21	1	Ahiméleg	1 Sam 22:9-19
+1 Sam	21	1	Ahiméleg	Mark 2:26
 1 Sam	21	1	bewend	1 Sam 16:4
 1 Sam	21	2	koning	1 Sam 19:17|1 Sam 22:22|Gen 27:20,24|1 Kon 13:18|Ps 119:29|Gal 2:12|Kol 3:9
 1 Sam	21	3	by u	1 Sam 21:4|Rig 9:29|Jes 3:6
@@ -12655,10 +12655,10 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 1 Sam	30	26	geskenk	1 Sam 25:27|Gen 33:11|2 Kon 5:15|2 Kor 9:5
 1 Sam	30	27	Bet-el	Gen 28:19|Jos 16:2|Rig 1:22-23|1 Kon 12:29
 1 Sam	30	27	Ramot in die Suidland	Jos 19:8
-1 Sam	30	27	Jattir	Jos 15:48|Jos 21:14
+1 Sam	30	27	Ramot in die Suidland	Jos 15:48|Jos 21:14
 1 Sam	30	28	Ároër	Jos 13:16
 1 Sam	30	28	Estemóa	Jos 15:50
-1 Sam	30	28		Jos 21:14
+1 Sam	30	28	Estemóa	Jos 21:14
 1 Sam	30	29	Ragal	1 Sam 23:19
 1 Sam	30	29	Jeragmeëliete	1 Sam 27:10
 1 Sam	30	29	Keniete	Rig 1:16
@@ -12753,7 +12753,7 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 2 Sam	2	7	laat julle hande sterk wees	2 Sam 10:12|Gen 15:1|1 Sam 4:9|1 Sam 31:7,12|1 Kor 16:13|Ef 6:10
 2 Sam	2	8	Abner	1 Sam 14:50|1 Sam 17:55|1 Sam 26:14
 2 Sam	2	8	Isbóset	2 Sam 3:7-8|2 Sam 4:5-6|1 Kron 8:33|1 Kron 9:39
-2 Sam	2	8	Mahanáim	2 Sam 17:26-27|Gen 32:2
+2 Sam	2	8	Isbóset	2 Sam 17:26-27|Gen 32:2
 2 Sam	2	9	Gílead	Num 32:1-42|Jos 13:8-11|Ps 108:9
 2 Sam	2	9	Asuriete	Gen 30:13|Num 1:40
 2 Sam	2	9	Jísreël	Jos 19:18
@@ -12920,17 +12920,17 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 2 Sam	5	24	geruis van voetstappe	2 Kon 7:6
 2 Sam	5	24	gou maak	Rig 4:14|Rig 7:15|1 Sam 14:9-12|1 Kron 14:15|Fil 2:11-12
 2 Sam	5	25	Gíbeon	1 Kron 14:16
-2 Sam	5	25	Geser	Jos 16:10
+2 Sam	5	25	Gíbeon	Jos 16:10
 2 Sam	6	1	*	2 Sam 5:1|1 Kon 8:1|1 Kron 13:1-4|Ps 132:1-6
 2 Sam	6	2	Báäle-Juda	Jos 15:9-10,60
-2 Sam	6	2		1 Sam 7:1|1 Kron 13:5-6
+2 Sam	6	2	Báäle-Juda	1 Sam 7:1|1 Kron 13:5-6
 2 Sam	6	2	waaroor die Naam uitgeroep is	Lev 24:11-16|Jes 47:4|Jes 54:5
 2 Sam	6	2	op die gérubs troon	Eks 25:18-22|1 Sam 4:4|1 Kon 8:6-7|Ps 80:1-2|1 Pet 1:12
 2 Sam	6	3	nuwe wa vervoer	Num 4:5-12|Num 7:9|1 Sam 6:7
 2 Sam	6	4	*	1 Sam 7:1-2|1 Kron 13:7
 2 Sam	6	5	gespeel met allerhande instrumente	1 Sam 10:5|1 Sam 16:16|2 Kon 3:15|1 Kron 13:8|1 Kron 15:10-24|Ps 47:6|Ps 68:26-28|Ps 150:3-5|Dan 3:5,7,10,15|Amos 5:23|Amos 6:5
 2 Sam	6	6	Nagon	1 Kron 13:9
-2 Sam	6	6		Num 4:15,19-20
+2 Sam	6	6	Nagon	Num 4:15,19-20
 2 Sam	6	7	God het hom daar getref	Lev 10:1-3|1 Sam 6:19|1 Kron 13:10|1 Kron 15:2,13|1 Kor 11:30-32
 2 Sam	6	8	ontroerd geword	1 Kron 13:11-12|Jona 4:1,9
 2 Sam	6	9	bevrees geword	Num 17:12-13|1 Sam 5:10-11|1 Sam 6:20|Ps 119:120|Jes 6:5|Luk 5:8-9|1 Pet 3:6
@@ -13082,7 +13082,7 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 2 Sam	9	3	seun van Jónatan	2 Sam 4:4|2 Sam 19:26
 2 Sam	9	4	Magir	2 Sam 17:27-29
 2 Sam	9	6	Mefibóset	1 Kron 8:34|1 Kron 9:40
-2 Sam	9	6	neergebuig	Gen 18:2|Gen 33:3|1 Sam 20:41|1 Sam 25:23
+2 Sam	9	6	Mefibóset	Gen 18:2|Gen 33:3|1 Sam 20:41|1 Sam 25:23
 2 Sam	9	7	Wees nie bevrees nie	Gen 43:18,23|Gen 50:18-21|1 Sam 12:19-20,24|Jes 35:3-4|Mark 5:33-34|Luk 1:12-13,29-30
 2 Sam	9	7	guns bewys	2 Sam 9:1,3|Rut 2:11-12|2 Tim 1:16-18
 2 Sam	9	7	brood eet	2 Sam 9:11|2 Sam 19:28,33|1 Kon 2:7|Ps 41:10|Jer 25:33-34|Matt 6:11|Luk 22:30|Opb 3:20
@@ -13160,7 +13160,7 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 2 Sam	11	17	dienaars van Dawid, geval	2 Sam 12:9|Ps 51:16
 2 Sam	11	21	Abiméleg	Rig 9:53
 2 Sam	11	21	Jerubbéset	Rig 6:32|Rig 7:1
-2 Sam	11	21		2 Sam 3:27,34|Ps 39:9|Jes 14:10|Eseg 16:51-52
+2 Sam	11	21	Jerubbéset	2 Sam 3:27,34|Ps 39:9|Jes 14:10|Eseg 16:51-52
 2 Sam	11	25	swaard verteer	Jos 7:8-9|1 Sam 6:9|Pred 9:1-3,11-12
 2 Sam	11	25	veg net dapper	2 Sam 12:26
 2 Sam	11	26	gerouklaag	2 Sam 3:31|2 Sam 14:2|Gen 27:41
@@ -13281,7 +13281,7 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 2 Sam	14	1	Joab	2 Sam 2:18|1 Kron 2:16
 2 Sam	14	1	aan Absalom verkleef	2 Sam 13:39|2 Sam 18:33|2 Sam 19:2,4|Spr 29:26
 2 Sam	14	2	na Tekóa	2 Kron 11:6|2 Kron 20:20|Neh 3:5,27|Jer 6:1|Amos 1:1
-2 Sam	14	2	salf jou nie met olie	2 Sam 11:26|Rut 3:3|Ps 104:15|Pred 9:8|Matt 6:17
+2 Sam	14	2	na Tekóa	2 Sam 11:26|Rut 3:3|Ps 104:15|Pred 9:8|Matt 6:17
 2 Sam	14	3	woorde in haar mond gelê	2 Sam 14:19|Eks 4:15|Num 23:5|Deut 18:18|Jes 51:16|Jes 59:21|Jer 1:9
 2 Sam	14	4	op haar aangesig op die grond geval	2 Sam 1:2|1 Sam 20:41|1 Sam 25:23
 2 Sam	14	4	Help	2 Kon 6:26-28|Job 29:12-14|Luk 18:3-5
@@ -13379,7 +13379,7 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 2 Sam	15	21	sekerlik ook wees	Rut 1:16-17|Spr 17:17|Spr 18:24|Matt 8:19-20|Joh 6:66-69|Hand 11:23|Hand 21:13|2 Kor 7:3
 2 Sam	15	23	hele land het hardop gehuil	Rom 12:15
 2 Sam	15	23	spruit Kidron	1 Kon 2:37|Joh 18:1
-2 Sam	15	23	op pad na die woestyn	2 Sam 16:2|Matt 3:1,3|Luk 1:80
+2 Sam	15	23	spruit Kidron	2 Sam 16:2|Matt 3:1,3|Luk 1:80
 2 Sam	15	24	Sadok	2 Sam 15:27,35|2 Sam 8:17|2 Sam 20:25|1 Kon 1:8|1 Kon 2:35|1 Kon 4:2-4|1 Kron 6:8-12|Eseg 48:11
 2 Sam	15	24	verbondsark van God dra	2 Sam 6:13|Num 4:15|Num 7:9|Jos 3:3,6,15-17|Jos 4:16-18|Jos 6:4,6|1 Sam 4:3-5,11|1 Kron 15:2
 2 Sam	15	25	Bring die ark van God terug	2 Sam 12:10-11|1 Sam 4:3-11|Jer 7:4
@@ -13748,7 +13748,7 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 2 Sam	21	12	Gilbóa	2 Sam 1:6,21|1 Sam 28:4|1 Sam 31:1|1 Kron 10:1,8
 2 Sam	21	14	begrawe	2 Sam 3:32|2 Sam 4:12
 2 Sam	21	14	Sela	Jos 18:28|1 Sam 10:2
-2 Sam	21	14	God Hom oor die land ontferm	2 Sam 24:25|Eks 32:27-29|Num 25:13|Jos 7:26|1 Kon 18:40-41|Jer 14:1-7|Joel 2:18-19|Amos 7:1-6|Jona 1:15|Sag 6:8
+2 Sam	21	14	Sela	2 Sam 24:25|Eks 32:27-29|Num 25:13|Jos 7:26|1 Kon 18:40-41|Jer 14:1-7|Joel 2:18-19|Amos 7:1-6|Jona 1:15|Sag 6:8
 2 Sam	21	15	Filistyne	2 Sam 5:17,22|1 Kron 20:4
 2 Sam	21	15	moeg geword	Jos 14:10-11|Ps 71:9,18|Ps 73:26|Pred 12:3|Jes 40:28-30|Jer 9:23-24|1 Pet 1:24-25
 2 Sam	21	16	kinders van die Refaïete	Gen 6:4|Num 13:32-33|Deut 1:28|Deut 2:10,21|Deut 3:11|Deut 9:2|1 Sam 17:4-5
@@ -13907,7 +13907,7 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 2 Sam	23	7	heeltemal verbrand	2 Sam 22:8-10|Jes 27:4|Matt 3:10-12|Matt 13:42|Luk 19:14,27|Joh 15:6|2 Thess 1:8|2 Thess 2:8|Heb 6:8
 2 Sam	23	8	Tagkemoniet	1 Kron 11:11-12|1 Kron 27:2,32
 2 Sam	23	9	Eleásar	1 Kron 11:12-14|1 Kron 27:4
-2 Sam	23	9	uitgedaag	Num 23:7-8|1 Sam 17:10,26,36,45-46
+2 Sam	23	9	Dodo	Num 23:7-8|1 Sam 17:10,26,36,45-46
 2 Sam	23	9	weggetrek	Jes 63:3,5|Mark 14:50
 2 Sam	23	10	HERE	Jos 10:10,42|Jos 11:8|Rig 15:14,18|1 Sam 11:13|1 Sam 14:6,23|1 Sam 19:5|2 Kon 5:1|Ps 108:14|Ps 144:10|Rom 15:18|2 Kor 4:5|Ef 6:10-18
 2 Sam	23	10	manskappe	Ps 68:13|Jes 53:12
@@ -13944,17 +13944,17 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 2 Sam	23	26	Tekoïet	2 Sam 14:2
 2 Sam	23	27	Abiëser	1 Kron 11:28
 2 Sam	23	27	Ánatotiet	1 Kron 27:12
-2 Sam	23	27		1 Kron 11:19
+2 Sam	23	27	Ánatotiet	1 Kron 11:19
 2 Sam	23	28	Máharai	1 Kron 11:30|1 Kron 27:13
 2 Sam	23	29	Heleb	1 Kron 11:30
-2 Sam	23	29		1 Kron 27:15
-2 Sam	23	29		1 Kron 11:31
+2 Sam	23	29	Heleb	1 Kron 27:15
+2 Sam	23	29	Heleb	1 Kron 11:31
 2 Sam	23	30	Benája	1 Kron 11:31|1 Kron 27:14
 2 Sam	23	30	Pirhatoniet	Rig 12:15
 2 Sam	23	30	Híddai	1 Kron 11:32
 2 Sam	23	30	Nahale-Gaäs	Deut 1:24|Rig 2:9
 2 Sam	23	31	Abi-Albon	1 Kron 11:32
-2 Sam	23	31		1 Kron 11:33
+2 Sam	23	31	Abi-Albon	1 Kron 11:33
 2 Sam	23	32	Jasen	1 Kron 11:34
 2 Sam	23	33	Samma	1 Kron 11:27
 2 Sam	23	33	Sarar	1 Kron 11:35
@@ -14004,7 +14004,7 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 2 Sam	24	16	HERE berou	Gen 6:6|1 Sam 15:11|Ps 78:38|Ps 90:13|Ps 135:14|Jer 18:7-10|Joel 2:13-14|Amos 7:3,6|Hab 3:2
 2 Sam	24	16	Genoeg	Eks 9:28|1 Kon 19:4|Jes 27:8|Jes 40:1-2|Jes 57:16|Joel 2:13-14|Mark 14:41|2 Kor 2:6
 2 Sam	24	16	Arauna	2 Sam 24:18|1 Kron 21:15|2 Kron 3:1
-2 Sam	24	16	Jebusiet	2 Sam 5:8|Gen 10:16|Jos 15:63|Rig 1:21|Rig 19:11|Sag 9:7
+2 Sam	24	16	Arauna	2 Sam 5:8|Gen 10:16|Jos 15:63|Rig 1:21|Rig 19:11|Sag 9:7
 2 Sam	24	17	gespreek	1 Kron 21:16-17
 2 Sam	24	17	ék het gesondig	2 Sam 24:10|Job 7:20|Job 42:6|Ps 51:4-7|Jes 6:5
 2 Sam	24	17	hierdie skape	1 Kon 22:17|Ps 44:12|Ps 74:1|Eseg 34:2-6,23-24|Sag 13:7
@@ -14219,7 +14219,7 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 1 Kon	2	36	Símeï	1 Kon 2:8-9|2 Sam 16:5-9|Spr 20:8,26
 1 Kon	2	36	Bou	1 Kon 1:53|2 Sam 14:24,28
 1 Kon	2	37	oor die spruit Kidron	1 Kon 15:13|2 Sam 15:23|2 Kon 23:6|2 Kron 29:16|Jer 31:40|Joh 18:1
-1 Kon	2	37	bloed sal op jou hoof wees	1 Kon 2:31,33|Lev 20:9|Jos 2:19|2 Sam 1:16|Eseg 18:13
+1 Kon	2	37	Kidron	1 Kon 2:31,33|Lev 20:9|Jos 2:19|2 Sam 1:16|Eseg 18:13
 1 Kon	2	38	Dit is goed	1 Kon 20:4|2 Kon 20:19
 1 Kon	2	39	Agis	1 Sam 21:10|1 Sam 27:2-3
 1 Kon	2	40	maak Símeï klaar	Spr 15:27|Luk 12:15|1 Tim 6:10
@@ -14296,7 +14296,7 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 1 Kon	4	2	hoofamptenare	Eks 18:21|2 Sam 8:15-18|2 Sam 20:23-26|1 Kor 12:28
 1 Kon	4	2	Asárja	1 Kron 6:8-10|1 Kron 27:17
 1 Kon	4	3	Sisa	2 Sam 20:25
-1 Kon	4	3		1 Kron 18:6
+1 Kon	4	3	Sisa	1 Kron 18:6
 1 Kon	4	3	kanselier	2 Sam 8:16|2 Sam 20:24|1 Kron 18:15|Jes 62:6
 1 Kon	4	4	Benája	1 Kon 2:35
 1 Kon	4	4	Sadok	1 Kon 2:26-27,35
@@ -14359,7 +14359,7 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 1 Kon	4	33	vee	Gen 1:20-25
 1 Kon	4	34	*	1 Kon 10:1|2 Kron 9:1,23|Jes 2:2|Sag 8:23
 1 Kon	5	1	Hiram	1 Kon 5:10,13|1 Kon 9:12-14|2 Kron 2:3
-1 Kon	5	1	koning van Tirus	2 Sam 8:10|2 Sam 10:1-2|Ps 45:13
+1 Kon	5	1	Hiram	2 Sam 8:10|2 Sam 10:1-2|Ps 45:13
 1 Kon	5	1	want Hiram	2 Sam 5:11|1 Kron 14:1|Amos 1:9
 1 Kon	5	2	*	2 Kron 2:3
 1 Kon	5	3	kon bou nie	2 Sam 7:5-11|1 Kron 22:4-6|2 Kron 6:6-8
@@ -14484,8 +14484,8 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 1 Kon	7	45	potte	Eks 27:3|Eks 38:3|Lev 8:31|1 Sam 2:13-14|2 Kron 4:16|Eseg 46:20-24|Sag 14:21
 1 Kon	7	46	Sukkot	Gen 33:17
 1 Kon	7	46	Sartan	1 Kon 4:12
-1 Kon	7	46		Jos 3:16
-1 Kon	7	46		2 Kron 4:17
+1 Kon	7	46	Sartan	Jos 3:16
+1 Kon	7	46	Sartan	2 Kron 4:17
 1 Kon	7	47	baie groot menigte	2 Kron 4:18
 1 Kon	7	47	nie bereken nie	1 Kron 22:14,16
 1 Kon	7	48	altaar	Eks 30:1-5|Eks 37:25-28|Eks 39:38|Eks 40:26|2 Kron 4:19
@@ -14771,7 +14771,7 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 1 Kon	11	4	hart nie volkome	1 Kon 11:6,38|1 Kon 6:12-13|1 Kon 8:61|1 Kon 9:4|1 Kon 15:3,14|2 Kon 20:3|1 Kron 28:9|1 Kron 29:19|2 Kron 17:3|2 Kron 25:2|2 Kron 31:20-21|2 Kron 34:2
 1 Kon	11	5	Astárte	1 Kon 11:33|Rig 2:13|Rig 10:6|1 Sam 7:3-4|1 Sam 12:10|2 Kon 23:13|Jer 2:10-13
 1 Kon	11	5	Milkom	1 Kon 11:7|Lev 18:21|Lev 20:2-5
-1 Kon	11	5		Sef 1:5
+1 Kon	11	5	Milkom	Sef 1:5
 1 Kon	11	6	nie volgehou	Num 14:24|Jos 14:8,14
 1 Kon	11	7	hoogte gebou	Lev 26:30|Num 33:52|2 Kon 21:2-3|2 Kon 23:13-14|Ps 78:58|Eseg 20:28-29
 1 Kon	11	7	Kamos	Num 21:29|Rig 11:24|Jer 48:13
@@ -14809,7 +14809,7 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 1 Kon	11	22	laat my tog maar gaan	2 Sam 18:22-23|Ps 37:8|Mark 14:31
 1 Kon	11	23	God het ook	1 Kon 11:14|2 Sam 16:11|Esra 1:1|Jes 13:17|Jes 37:26|Jes 45:5|Eseg 38:16
 1 Kon	11	23	Hadadéser	2 Sam 8:3|2 Sam 10:8,15-18|1 Kron 18:3-9|1 Kron 19:6,16-19
-1 Kon	11	23		Ps 60:1-3
+1 Kon	11	23	Hadadéser	Ps 60:1-3
 1 Kon	11	24	na Damaskus	1 Kon 19:15|1 Kon 20:34|Gen 14:15|Hand 9:2
 1 Kon	11	25	al die dae	1 Kon 5:4|2 Kron 15:2
 1 Kon	11	25	afsku van Israel	Gen 34:30|Deut 23:7|2 Sam 16:21|Ps 106:40|Sag 11:8
@@ -14879,8 +14879,8 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 1 Kon	12	16	Daarop het Israel	Rig 8:35|2 Sam 15:13|2 Sam 16:11
 1 Kon	12	17	kinders van Israel	1 Kon 11:13,36|2 Kron 10:17|2 Kron 11:13-17
 1 Kon	12	18	Adóram	1 Kon 4:6|1 Kon 5:14
-1 Kon	12	18		2 Sam 20:24|2 Kron 10:18
-1 Kon	12	18		Eks 17:4|Num 14:10|2 Kron 24:21|Hand 5:26|Hand 7:57-58
+1 Kon	12	18	Adóram	2 Sam 20:24|2 Kron 10:18
+1 Kon	12	18	Adóram	Eks 17:4|Num 14:10|2 Kron 24:21|Hand 5:26|Hand 7:57-58
 1 Kon	12	18	na Jerusalem te vlug	1 Kon 20:18-20|Spr 28:1-2|Amos 2:16
 1 Kon	12	19	Israeliete	1 Sam 10:19|2 Kon 17:21|2 Kron 10:19|2 Kron 13:5-7,17|Jes 7:17
 1 Kon	12	19	afvallig geword	Heb 6:6
@@ -15147,7 +15147,7 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 1 Kon	16	33	te terg	1 Kon 16:30|1 Kon 21:19,25|1 Kon 22:6,8
 1 Kon	16	34	volgens die woord van die HERE	Jos 6:26|Jos 23:14-15|Sag 1:5|Matt 24:35
 1 Kon	17	1	Elía	Matt 11:14|Matt 16:14|Matt 27:47,49|Luk 1:17|Luk 4:25-26|Luk 9:30,33,54|Joh 1:21,25|Rom 11:2
-1 Kon	17	1	Tisbiet	1 Kon 22:14|2 Kon 3:14|2 Kon 5:16|Jes 49:18|Matt 7:29|Luk 1:17
+1 Kon	17	1	Elía	1 Kon 22:14|2 Kon 3:14|2 Kon 5:16|Jes 49:18|Matt 7:29|Luk 1:17
 1 Kon	17	1	voor wie se aangesig	Deut 10:8|Jer 15:19|Luk 1:19|Luk 21:36|Hand 27:23
 1 Kon	17	1	dou of reën	Luk 4:25|Jak 5:17|Opb 11:6
 1 Kon	17	2	*	1 Kon 12:22|1 Kron 17:3|Jer 7:1|Jer 11:1|Jer 18:1|Hos 1:1-2
@@ -15158,7 +15158,7 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 1 Kon	17	7	spruit opgedroog	Jes 40:30-31|Jes 54:10
 1 Kon	17	8	woord van die HERE	1 Kon 17:2|Gen 22:14|Jes 41:17|Heb 13:6
 1 Kon	17	9	Sarfat	Obad 1:20|Luk 4:26
-1 Kon	17	9	Sidon	Matt 15:21-22
+1 Kon	17	9	Sarfat	Matt 15:21-22
 1 Kon	17	9	weduwee	1 Kon 17:4|Rig 7:2,4|Rom 4:17-21|2 Kor 4:7
 1 Kon	17	10	Gaan haal	Gen 21:15|Gen 24:17|Joh 4:7|2 Kor 11:27|Heb 11:37
 1 Kon	17	11	Terwyl sy loop	Gen 24:18-19|Matt 10:42|Matt 25:35-40|Heb 13:2
@@ -15325,7 +15325,7 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 1 Kon	19	15	Hásael	2 Kon 8:8-15,28|2 Kon 9:14|Amos 1:4
 1 Kon	19	16	Jehu	2 Kon 9:1-3,6-14
 1 Kon	19	16	Elísa	1 Kon 19:19-21|Luk 4:27
-1 Kon	19	16	Abel-Mehóla	1 Kon 4:12|Rig 7:22
+1 Kon	19	16	Elísa	1 Kon 4:12|Rig 7:22
 1 Kon	19	17	vryraak	Jes 24:17-18|Amos 2:14|Amos 5:19
 1 Kon	19	17	swaard van Hásael	2 Kon 8:12|2 Kon 10:32|2 Kon 13:3,22
 1 Kon	19	17	swaard van Jehu	2 Kon 9:14-26|2 Kon 10:6-11
@@ -15575,7 +15575,7 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 2 Kon	1	2	tralievenster	Rig 5:28|Hoogl 2:9|Hand 20:9
 2 Kon	1	2	siek geword	1 Kon 22:34|2 Kron 21:14-15|Job 31:3
 2 Kon	1	2	Baäl-Sebub	2 Kon 1:3,6,16|Matt 10:25|Matt 12:24-27|Mark 3:22|Luk 11:15
-2 Kon	1	2	die god van Ekron	Rig 11:24|1 Sam 5:10|1 Kon 11:33|Jes 37:12,19
+2 Kon	1	2	Baäl-Sebub	Rig 11:24|1 Sam 5:10|1 Kon 11:33|Jes 37:12,19
 2 Kon	1	2	gesond sal word	2 Kon 8:7-10|1 Kon 14:3
 2 Kon	1	3	Engel	2 Kon 1:15|1 Kon 19:5,7|Hand 8:26|Hand 12:7-11
 2 Kon	1	3	Elía	2 Kon 1:8|1 Kon 17:1
@@ -15659,7 +15659,7 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 2 Kon	2	24	kinders verskeur	Eks 20:5|1 Kon 13:24|1 Kon 19:17|1 Kon 20:36
 2 Kon	2	25	berg Karmel	2 Kon 4:25|1 Kon 18:19,42
 2 Kon	3	1	Joram	2 Kon 1:17|2 Kon 8:16
-2 Kon	3	1		1 Kon 22:52
+2 Kon	3	1	Joram	1 Kon 22:52
 2 Kon	3	2	gedoen wat verkeerd was	2 Kon 6:31-32|2 Kon 21:6,20|1 Sam 15:19|1 Kon 16:19
 2 Kon	3	2	maar nie	1 Kon 16:33|1 Kon 21:20,25
 2 Kon	3	2	sy moeder	2 Kon 9:22,34|1 Kon 21:5-15,25
@@ -16182,7 +16182,7 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 2 Kon	11	1	omgebring	Matt 2:13,16|Matt 21:38-39
 2 Kon	11	1	koninklike geslag	2 Kon 25:25|Jer 41:1
 2 Kon	11	2	Joséba	2 Kron 22:11
-2 Kon	11	2		2 Kon 8:16
+2 Kon	11	2	Joséba	2 Kon 8:16
 2 Kon	11	2	Joram	2 Kon 12:1-2
 2 Kon	11	2	Joas	2 Kon 8:19|Spr 21:30|Jes 7:6-7|Jes 37:35|Jes 65:8-9|Jer 33:17,21,26
 2 Kon	11	2	in die beddekamer	1 Kon 6:5-6,8,10|Jer 35:2|Eseg 40:45
@@ -16267,7 +16267,7 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 2 Kon	12	20	sy dienaars	2 Kon 14:5|2 Kron 24:24-25|2 Kron 25:27|2 Kron 33:24
 2 Kon	12	20	huis Millo	Rig 9:6|2 Sam 5:9|1 Kon 11:27
 2 Kon	12	21	Jósabad, die seun van Símeat	2 Kron 24:26
-2 Kon	12	21	en Jósabad	2 Kron 24:26
+2 Kon	12	21	Jósabad, die seun van Símeat	2 Kron 24:26
 2 Kon	12	21	Somer	2 Kron 24:27
 2 Kon	13	1	drie-en-twintigste jaar	2 Kon 8:26|2 Kon 10:36|2 Kon 11:4,21
 2 Kon	13	1	Jóahas	2 Kon 10:35
@@ -16353,8 +16353,8 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 2 Kon	14	19	na Lagis gevlug	Jos 10:31|Miga 1:13
 2 Kon	14	20	begrawe in Jerusalem	2 Kon 8:24|2 Kon 9:28|2 Kon 12:21|1 Kon 2:10|1 Kon 11:43|2 Kron 21:20|2 Kron 26:23|2 Kron 33:20
 2 Kon	14	21	Asárja	2 Kon 15:13|2 Kron 26:1
-2 Kon	14	21		Matt 1:8-9
-2 Kon	14	21		2 Kon 21:24|1 Kron 3:12
+2 Kon	14	21	Asárja	Matt 1:8-9
+2 Kon	14	21	Asárja	2 Kon 21:24|1 Kron 3:12
 2 Kon	14	22	Elat	2 Kon 16:6|Deut 2:8|1 Kon 9:26|2 Kron 26:2
 2 Kon	14	23	Jeróbeam	2 Kon 14:27|Hos 1:1|Amos 1:1|Amos 7:9-11
 2 Kon	14	24	oë van die HERE	2 Kon 21:6|Gen 38:7|Deut 9:18|1 Kon 21:25
@@ -16362,7 +16362,7 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 2 Kon	14	25	ingang na Hamat	Num 13:21|Num 34:7-8|Eseg 47:16-18|Amos 6:14
 2 Kon	14	25	see van die Vlakte	Gen 14:3|Deut 3:17
 2 Kon	14	25	Jona	Jona 1:1|Matt 12:39-40|Matt 16:4
-2 Kon	14	25	Gat-Hefer	Jos 19:13
+2 Kon	14	25	Jona	Jos 19:13
 2 Kon	14	26	gesien dat die ellende	2 Kon 13:4|Eks 3:7,9|Rig 10:16|Ps 106:43-45|Jes 63:9
 2 Kon	14	26	almal sonder uitsondering gedaan	Deut 32:36|1 Kon 14:10|1 Kon 21:21
 2 Kon	14	27	nog nie gespreek	2 Kon 13:23|Hos 1:6
@@ -16390,7 +16390,7 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 2 Kon	15	12	vierde geslag	2 Kon 13:1,10,13|2 Kon 14:29
 2 Kon	15	12	dit was so	2 Kon 9:25-26,36-37|2 Kon 10:10|Num 23:19|Sag 1:6|Mark 13:31|Joh 10:35|Joh 19:24,36-37|Hand 1:16
 2 Kon	15	13	Ussía	Matt 1:8-9
-2 Kon	15	13	maand lank	1 Kon 16:15|Job 20:15|Ps 55:24|Spr 28:2,17
+2 Kon	15	13	Ussía	1 Kon 16:15|Job 20:15|Ps 55:24|Spr 28:2,17
 2 Kon	15	14	Tirsa	1 Kon 14:17|1 Kon 15:21,33|1 Kon 16:8-9,15,17
 2 Kon	15	15	*	2 Kon 15:11|1 Kon 14:19,29|1 Kon 22:39
 2 Kon	15	16	Tifsag	1 Kon 4:24
@@ -16410,11 +16410,11 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 2 Kon	15	27	Peka	2 Kon 15:25,37|Jes 7:1,4,9
 2 Kon	15	28	verkeerd was	2 Kon 15:9,18|2 Kon 13:2,6|2 Kon 21:2
 2 Kon	15	29	Tiglat-Piléser	2 Kon 16:7|1 Kron 5:6,26|2 Kron 28:20-21
-2 Kon	15	29	hele land Náftali	Jes 8:23
+2 Kon	15	29	Tiglat-Piléser	Jes 8:23
 2 Kon	15	29	Ijon	1 Kon 15:20|2 Kron 16:4
 2 Kon	15	29	Abel-Bet-Máäga	2 Sam 20:14-15
 2 Kon	15	29	Janóag	Jos 16:6
-2 Kon	15	29	Kedes	Jos 19:37|Jos 20:7
+2 Kon	15	29	Janóag	Jos 19:37|Jos 20:7
 2 Kon	15	29	Hasor	Jos 11:1,10,13|Jos 12:19|Rig 4:2
 2 Kon	15	29	Gílead	Num 32:1,40|Deut 3:15|Amos 1:3,13
 2 Kon	15	29	Galiléa	Jos 20:7|1 Kon 9:11|Jes 8:23; Jes 9:1|Matt 4:15-16
@@ -16447,7 +16447,7 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 2 Kon	16	6	aan Aram gebring	2 Kon 14:22|Deut 2:8
 2 Kon	16	6	Elat	1 Kon 9:26|2 Kron 26:2
 2 Kon	16	7	Tiglat-Piléser	2 Kon 15:29|1 Kron 5:26|2 Kron 28:20
-2 Kon	16	7	u dienaar en u seun	1 Kon 20:4,32-33
+2 Kon	16	7	Tiglat-Piléser	1 Kon 20:4,32-33
 2 Kon	16	7	verlos my	Ps 146:3-5|Jer 17:5|Klaagl 4:17|Hos 14:4
 2 Kon	16	8	silwer en die goud	2 Kon 16:17-18|2 Kon 12:17-18|2 Kon 18:15-16|2 Kron 16:2|2 Kron 28:20-21
 2 Kon	16	8	koning van Assirië	Ps 7:16-17|Jes 7:17|Jes 8:7-8
@@ -16476,7 +16476,7 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 2 Kon	16	20	Hiskía	2 Kon 18:1|1 Kron 3:13|2 Kron 29:1|Jes 1:1|Hos 1:1|Miga 1:1|Matt 1:9
 2 Kon	17	2	nie soos die konings	2 Kon 3:2|2 Kon 10:31|2 Kon 13:2,11|2 Kon 15:9,18,24|2 Kron 30:5-11
 2 Kon	17	3	Salmanéser	2 Kon 18:9|Hos 10:14
-2 Kon	17	3	koning van Assirië	2 Kon 15:19,29|2 Kon 16:7|2 Kon 18:13|2 Kon 19:36-37|Jes 7:7-8|Jes 10:5-6,11-12
+2 Kon	17	3	Salmanéser	2 Kon 15:19,29|2 Kon 16:7|2 Kon 18:13|2 Kon 19:36-37|Jes 7:7-8|Jes 10:5-6,11-12
 2 Kon	17	3	Hoséa	2 Kon 16:8|2 Kon 18:14-16,31
 2 Kon	17	3	belasting betaal	2 Sam 8:2,6
 2 Kon	17	4	sameswering ontdek	2 Kon 24:1,20|Eseg 17:13-19
@@ -16545,7 +16545,7 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 2 Kon	17	24	koning van Assirië	Esra 4:2-10
 2 Kon	17	24	Babel	2 Kon 17:30|2 Kron 33:11
 2 Kon	17	24	Awa	2 Kon 17:31|2 Kon 18:31|Jes 37:13
-2 Kon	17	24		2 Kon 19:13|Jes 10:9|Jes 36:19
+2 Kon	17	24	Awa	2 Kon 19:13|Jes 10:9|Jes 36:19
 2 Kon	17	24	in sy stede	2 Kon 17:6|Matt 10:5
 2 Kon	17	25	gevrees	2 Kon 17:28,32,34,41|Jos 22:25|Jer 10:7|Dan 6:27|Jona 1:9
 2 Kon	17	25	stuur die HERE	2 Kon 2:24|1 Kon 13:24|1 Kon 20:36|Jer 5:6|Jer 15:3|Eseg 14:15,21
@@ -16763,7 +16763,7 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 2 Kon	20	11	HERE aangeroep	Eks 14:15|1 Kon 17:20-21|1 Kon 18:36-38|Hand 9:40
 2 Kon	20	11	laat teruggaan	Jos 10:12-14|2 Kron 32:24,31|Jes 38:8
 2 Kon	20	12	Beródag-Báladan	Jes 39:1-8
-2 Kon	20	12	seun van Báladan	2 Kron 32:31
+2 Kon	20	12	Beródag-Báladan	2 Kron 32:31
 2 Kon	20	12	Babel	Gen 10:10|Gen 11:9|Jes 13:1,19|Jes 14:4
 2 Kon	20	12	brief en ’n geskenk	2 Sam 8:10|2 Sam 10:2
 2 Kon	20	12	hy het gehoor	Jes 39:1
@@ -16784,7 +16784,7 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 2 Kon	20	21	ontslaap	2 Kon 21:18|1 Kon 2:10|1 Kon 11:43|1 Kon 14:31|2 Kron 26:23|2 Kron 32:33
 2 Kon	20	21	Manasse	2 Kon 21:1
 2 Kon	21	1	twaalf jaar oud	2 Kon 20:21|1 Kron 3:13|2 Kron 32:33|2 Kron 33:1-9|Matt 1:10
-2 Kon	21	1	Hefsíba	Spr 5:19|Jes 62:4
+2 Kon	21	1	MANASSE	Spr 5:19|Jes 62:4
 2 Kon	21	2	gedoen wat verkeerd was	2 Kon 21:7,16|2 Kon 16:2-4|2 Kon 22:17|2 Kron 33:2-4
 2 Kon	21	2	gruwels	Lev 18:25-29|Deut 12:31|2 Kron 36:14|Eseg 16:51
 2 Kon	21	3	hoogtes	2 Kon 18:4,22|2 Kron 32:12|2 Kron 34:3
@@ -16891,7 +16891,7 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 2 Kon	23	4	uit te bring	2 Kon 21:3,7|2 Kron 33:3,7|2 Kron 34:3-4
 2 Kon	23	4	Baäl	2 Kon 17:16|Rig 2:13|1 Kon 16:31|1 Kon 18:19,26,40|1 Kon 19:18|Jes 27:9|Jer 7:9
 2 Kon	23	4	Kidron	2 Sam 15:23|Joh 18:1
-2 Kon	23	4	Bet-el	1 Kon 12:29|Hos 4:15|Amos 4:4
+2 Kon	23	4	Kidron	1 Kon 12:29|Hos 4:15|Amos 4:4
 2 Kon	23	5	afgodspriesters	Hos 10:5|Sef 1:4-5
 2 Kon	23	5	leër van die hemel	2 Kon 21:3-4|Jer 8:1-2|Jer 44:17-19
 2 Kon	23	6	Asjéra	2 Kon 21:7|Rig 3:7|1 Kon 14:23|1 Kon 16:33|Jer 17:2
@@ -16904,7 +16904,7 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 2 Kon	23	9	priesters van die hoogtes	Eseg 44:10-14|Mal 2:8-9
 2 Kon	23	9	ongesuurde brode	1 Sam 2:36|Eseg 44:29-31
 2 Kon	23	10	Tofet	Jes 30:33|Jer 7:31-32|Jer 19:6,11-13
-2 Kon	23	10	dal van die kinders van Hinnom	Jos 15:8|2 Kron 28:3|2 Kron 33:6|Jer 19:2|Jer 32:35|Matt 5:22
+2 Kon	23	10	Tofet	Jos 15:8|2 Kron 28:3|2 Kron 33:6|Jer 19:2|Jer 32:35|Matt 5:22
 2 Kon	23	10	deur die vuur sou laat deurgaan	2 Kon 16:3|2 Kon 17:17|2 Kon 21:6|Lev 18:21|Deut 18:10|Jer 32:35|Eseg 16:21|Eseg 20:26,31|Eseg 23:37-39
 2 Kon	23	11	die son	2 Kon 23:5|2 Kron 14:5|2 Kron 34:4|Eseg 8:16
 2 Kon	23	12	op die dak	Deut 22:8|Jer 19:13|Sef 1:5
@@ -17005,7 +17005,7 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 2 Kon	24	20	gerebelleer	2 Kron 36:13|Jer 27:12-15|Jer 38:17-21|Eseg 17:15-20
 2 Kon	25	1	in die negende jaar	2 Kron 36:17-21|Jer 34:2-6|Jer 39:1-10|Jer 52:4-11|Eseg 24:1-14
 2 Kon	25	1	Nebukadnésar	2 Kon 24:1,10|1 Kron 6:15|Jer 27:8|Jer 32:28|Jer 43:10|Jer 51:34|Eseg 26:7
-2 Kon	25	1		Dan 4:1-18
+2 Kon	25	1	Nebukadnésar	Dan 4:1-18
 2 Kon	25	1	laer opgeslaan	Jes 29:3|Jer 32:24|Eseg 4:1-8|Eseg 21:22-24|Luk 19:43-44
 2 Kon	25	3	die negende	Jer 39:2|Jer 52:6|Sag 8:19
 2 Kon	25	3	hongersnood	Lev 26:26|Deut 28:52-53|Klaagl 4:4-10|Eseg 4:9-17|Eseg 5:10,12|Eseg 7:15|Eseg 14:21
@@ -17059,13 +17059,13 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 2 Kon	25	30	na die eis van elke dag	Neh 11:23|Neh 12:47|Dan 1:5|Matt 6:11|Luk 11:3|Hand 6:1
 2 Kon	25	30	al die dae van sy lewe	Gen 48:15-16
 1 Kron	1	1	Set	Gen 4:25-26|Gen 5:3,8|Luk 3:38
-1 Kron	1	1	Enos	Gen 5:9-11|Luk 3:38
+1 Kron	1	1	Set	Gen 5:9-11|Luk 3:38
 1 Kron	1	2	Kenan	Gen 5:12-14|Luk 3:37
-1 Kron	1	2	Mahalálel	Gen 5:15-17|Luk 3:37
-1 Kron	1	2	Jered	Gen 5:18-20|Luk 3:37
+1 Kron	1	2	Kenan	Gen 5:15-17|Luk 3:37
+1 Kron	1	2	Mahalálel	Gen 5:18-20|Luk 3:37
 1 Kron	1	3	Henog	Gen 5:21-24|Heb 11:5|Jud 1:14
-1 Kron	1	3	Metúsalag	Gen 5:25-27|Luk 3:37
-1 Kron	1	3	Lameg	Gen 5:28-31|Luk 3:36
+1 Kron	1	3	Henog	Gen 5:25-27|Luk 3:37
+1 Kron	1	3	Metúsalag	Gen 5:28-31|Luk 3:36
 1 Kron	1	4	Noag	Gen 5:32|Gen 6:8-9|Gen 7:1|Gen 9:29|Jes 54:9-10|Eseg 14:14|Matt 24:37-38|Luk 3:36|Luk 17:26
 1 Kron	1	4	Noag	Heb 11:7|2 Pet 2:5
 1 Kron	1	4	Sem	Gen 5:32|Gen 6:10|Gen 9:18
@@ -17079,7 +17079,7 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 1 Kron	1	11	*	Gen 10:13-14
 1 Kron	1	12	die Kaftoriete	Deut 2:23|Jer 47:4|Amos 9:7
 1 Kron	1	13	Kanaän	Gen 9:22,25-26|Gen 10:15-19
-1 Kron	1	13	Het	Gen 23:3,5,20|Gen 27:46|Gen 49:30-32|Eks 23:28|Jos 9:1|2 Sam 11:6
+1 Kron	1	13	Sidon	Gen 23:3,5,20|Gen 27:46|Gen 49:30-32|Eks 23:28|Jos 9:1|2 Sam 11:6
 1 Kron	1	14	die Jebusiete	Gen 15:21|Eks 33:2|Eks 34:11|Rig 1:21|Rig 19:11|2 Sam 24:16|Sag 9:7
 1 Kron	1	14	Amoriete	Gen 48:22|Num 21:21-32|Deut 20:17|Jos 3:10|Jos 24:15|2 Sam 21:2|2 Kon 21:11|Amos 2:9
 1 Kron	1	14	Girgasiete	Gen 15:21|Deut 7:1|Jos 3:10|Neh 9:8
@@ -17135,7 +17135,7 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 1 Kron	1	41	Dison	Gen 36:25
 1 Kron	1	41	Hamran	Gen 36:26
 1 Kron	1	42	Sáäwan	Gen 36:27
-1 Kron	1	42	Us	Gen 36:28|Klaagl 4:21
+1 Kron	1	42	Jáäkan	Gen 36:28|Klaagl 4:21
 1 Kron	1	43	die konings	Gen 36:31-39|Gen 49:10|Num 24:17-19
 1 Kron	1	44	Bosra	Jes 34:6|Jes 63:1|Jer 49:13|Amos 1:12|Miga 2:12
 1 Kron	1	48	Saul	Gen 36:37
@@ -17147,24 +17147,24 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 1 Kron	2	1	Ruben	Gen 29:32-35|Gen 30:5-24|Gen 35:18,22-26|Gen 46:8-27|Gen 49:4-28|Eks 1:2-4|Num 1:5-15|Num 13:4-15|Num 26:5-65|Opb 7:5-8
 1 Kron	2	3	Er	1 Kron 9:5|Gen 38:2-10|Gen 46:12|Num 26:19
 1 Kron	2	4	Tamar	Gen 38:13-30|Rut 4:12|Matt 1:3
-1 Kron	2	4		1 Kron 9:4|Num 26:21|Rut 4:18|Neh 11:4
+1 Kron	2	4	Tamar	1 Kron 9:4|Num 26:21|Rut 4:18|Neh 11:4
 1 Kron	2	4	Peres	Matt 1:3|Luk 3:33
-1 Kron	2	4	Serag	1 Kron 9:6|Num 26:13,20|Neh 11:24|Matt 1:3
+1 Kron	2	4	Peres	1 Kron 9:6|Num 26:13,20|Neh 11:24|Matt 1:3
 1 Kron	2	5	Hesron	Gen 46:12|Num 26:21|Rut 4:18|Matt 1:3|Luk 3:33
 1 Kron	2	6	Simri	Jos 7:1,17-18
-1 Kron	2	6	Etan en Heman en Kalkol en Dara	1 Kon 4:31|1 Kon 4:31
+1 Kron	2	6	Simri	1 Kon 4:31|1 Kon 4:31
 1 Kron	2	7	Karmi	1 Kron 4:1
 1 Kron	2	7	Agar	Jos 7:1-5
-1 Kron	2	7	vergryp het aan die bangoed	Deut 7:26|Deut 13:17|Jos 6:18|Jos 7:11-15,25|Jos 22:20
+1 Kron	2	7	Agar	Deut 7:26|Deut 13:17|Jos 6:18|Jos 7:11-15,25|Jos 22:20
 1 Kron	2	9	Ram	Rut 4:19|Matt 1:3|Luk 3:3
-1 Kron	2	9	Kelúbai	1 Kron 2:18-19,24,42
+1 Kron	2	9	Ram	1 Kron 2:18-19,24,42
 1 Kron	2	10	Ammínadab	Rut 4:19-20|Matt 1:4|Luk 3:33
-1 Kron	2	10	Nagson	Num 1:7|Num 2:3|Num 7:12,17|Num 10:14|Rut 4:20|Matt 1:4|Luk 3:32
+1 Kron	2	10	Ammínadab	Num 1:7|Num 2:3|Num 7:12,17|Num 10:14|Rut 4:20|Matt 1:4|Luk 3:32
 1 Kron	2	11	Salma	Rut 4:21|Matt 1:4-5|Luk 3:32
 1 Kron	2	12	Ísai	1 Kron 10:14|Rut 4:22|1 Sam 16:1|Jes 11:1,10|Matt 1:5|Luk 3:32|Hand 13:22|Rom 15:12
 1 Kron	2	13	sy eersgeborene	1 Sam 16:6-13|1 Sam 17:13,28
 1 Kron	2	13	Elíab	1 Kron 27:18
-1 Kron	2	13		1 Kron 20:7
+1 Kron	2	13	Elíab	1 Kron 20:7
 1 Kron	2	13	Símea	1 Sam 16:9
 1 Kron	2	15	Dawid	1 Sam 16:10-11|1 Sam 17:12-14
 1 Kron	2	16	seuns van Serúja	1 Sam 26:6|2 Sam 2:18-23|2 Sam 3:39|2 Sam 16:9-11|2 Sam 19:22
@@ -17188,9 +17188,9 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 1 Kron	2	46	Kaleb	1 Kron 2:18-19,48
 1 Kron	2	48	byvrou	1 Kron 2:46|Gen 25:5-6
 1 Kron	2	49	vader van Madmánna	1 Kron 2:42|Jos 15:31|Jes 10:31
-1 Kron	2	49	vader van Gíbea	Jos 15:57|2 Sam 21:6
+1 Kron	2	49	vader van Madmánna	Jos 15:57|2 Sam 21:6
 1 Kron	2	50	Éfrata	1 Kron 2:19-20
-1 Kron	2	50	Kirjat-Jeárim	1 Kron 2:53|1 Kron 13:5-6|Jos 15:9,60|1 Sam 7:1
+1 Kron	2	50	Éfrata	1 Kron 2:53|1 Kron 13:5-6|Jos 15:9,60|1 Sam 7:1
 1 Kron	2	51	Salma	1 Kron 4:4
 1 Kron	2	51	Betlehem	Gen 35:19|Rut 1:19|Rut 2:4|Rut 4:11|Matt 2:1,6|Joh 7:42
 1 Kron	2	52	Hároë	1 Kron 4:2
@@ -17215,34 +17215,34 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 1 Kron	3	4	geregeer het	2 Sam 2:11|2 Sam 5:4-5|1 Kon 2:11
 1 Kron	3	4	in Jerusalem	2 Sam 5:4,14-16
 1 Kron	3	5	Símea	1 Kron 14:4|2 Sam 5:14
-1 Kron	3	5	Natan	2 Sam 7:2-4|2 Sam 12:1-15|Luk 3:31
+1 Kron	3	5	Símea	2 Sam 7:2-4|2 Sam 12:1-15|Luk 3:31
 1 Kron	3	5	Sálomo	1 Kron 28:5-6|2 Sam 12:24-25
 1 Kron	3	5	Bat-Sua	2 Sam 11:3
-1 Kron	3	5		Matt 1:6
+1 Kron	3	5	Bat-Sua	Matt 1:6
 1 Kron	3	5	Ámmiël	2 Sam 11:3
 1 Kron	3	6	Elisáma	1 Kron 14:5|2 Sam 5:15
-1 Kron	3	6		1 Sam 14:5
+1 Kron	3	6	Elisáma	1 Sam 14:5
 1 Kron	3	7	Noga	2 Sam 5:15-16
 1 Kron	3	8	Éljada	1 Kron 14:7
-1 Kron	3	8		1 Kron 14:7|2 Sam 5:14-16
+1 Kron	3	8	Éljada	1 Kron 14:7|2 Sam 5:14-16
 1 Kron	3	9	byvroue	2 Sam 5:13
 1 Kron	3	9	Tamar	2 Sam 13:1-20
 1 Kron	3	10	Rehábeam	1 Kon 11:43|1 Kon 14:31|1 Kon 15:6|Matt 1:7
-1 Kron	3	10		1 Kon 15:1
-1 Kron	3	10		2 Kron 13:1
+1 Kron	3	10	Rehábeam	1 Kon 15:1
+1 Kron	3	10	Abía	2 Kron 13:1
 1 Kron	3	10	Abía	1 Kon 15:8|2 Kron 14:1
 1 Kron	3	10	Jósafat	1 Kon 15:24|2 Kron 17:1|Matt 1:8
 1 Kron	3	11	Joram	1 Kon 22:51|2 Kron 21:1
-1 Kron	3	11		2 Kon 8:24|2 Kron 21:17
+1 Kron	3	11	Joram	2 Kon 8:24|2 Kron 21:17
 1 Kron	3	11	Ahásia	1 Kron 22:1-6
-1 Kron	3	11	Joas	2 Kon 11:21|2 Kron 24:1
+1 Kron	3	11	Ahásia	2 Kon 11:21|2 Kron 24:1
 1 Kron	3	12	Amásia	2 Kon 14:1|2 Kron 25:1
 1 Kron	3	12	Asárja	2 Kon 14:21|2 Kon 15:30|2 Kron 26:1
-1 Kron	3	12		Matt 1:8-9
-1 Kron	3	12	Jotam	2 Kon 15:5,32|2 Kron 27:1|Matt 1:9
+1 Kron	3	12	Asárja	Matt 1:8-9
+1 Kron	3	12	Asárja	2 Kon 15:5,32|2 Kron 27:1|Matt 1:9
 1 Kron	3	13	Agas	2 Kon 16:1|2 Kron 28:1-8|Matt 1:9
-1 Kron	3	13	Hiskía	2 Kon 18:1|2 Kron 29:1|Matt 1:9
-1 Kron	3	13	Manasse	2 Kon 21:1|2 Kron 33:1|Matt 1:10
+1 Kron	3	13	Agas	2 Kon 18:1|2 Kron 29:1|Matt 1:9
+1 Kron	3	13	Hiskía	2 Kon 21:1|2 Kron 33:1|Matt 1:10
 1 Kron	3	14	Amon	2 Kon 21:19|2 Kron 33:20-21
 1 Kron	3	14	Josía	2 Kon 22:1|2 Kron 34:1|Matt 1:10-11
 1 Kron	3	14		2 Kon 23:30
@@ -17253,11 +17253,11 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 1 Kron	3	14		2 Kon 23:30|2 Kron 36:1
 1 Kron	3	14		Jer 22:11
 1 Kron	3	16	Jegónja	2 Kon 24:6,8|2 Kon 25:27|2 Kron 36:9
-1 Kron	3	16		Jer 22:24,28
-1 Kron	3	16		Matt 1:11
-1 Kron	3	16	Sedekía	1 Kron 3:15|2 Kon 24:17
+1 Kron	3	16	Jegónja	Jer 22:24,28
+1 Kron	3	16	Jegónja	Matt 1:11
+1 Kron	3	16	Jegónja	1 Kron 3:15|2 Kon 24:17
 1 Kron	3	17	Seáltiël	Esra 3:2,8|Esra 5:2
-1 Kron	3	17		Matt 1:12
+1 Kron	3	17	Seáltiël	Matt 1:12
 1 Kron	3	19	Serubbábel	Esra 2:2|Esra 3:2|Hag 1:12-14|Hag 2:2,4|Sag 4:6-9|Matt 1:12
 1 Kron	3	21	Pelátja	Neh 10:22
 1 Kron	3	22	Hattus	Esra 8:2
@@ -17265,7 +17265,7 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 1 Kron	4	1	Hesron	1 Kron 2:9
 1 Kron	4	1	Karmi	1 Kron 2:18
 1 Kron	4	2	Reája	1 Kron 2:52
-1 Kron	4	2	Soreatiete	1 Kron 2:53-54|Jos 15:33|Rig 13:25
+1 Kron	4	2	Reája	1 Kron 2:53-54|Jos 15:33|Rig 13:25
 1 Kron	4	3	Etam	Rig 15:11|2 Kron 11:6
 1 Kron	4	4	Gedor	1 Kron 4:18,39|Jos 15:36
 1 Kron	4	4	Hur	1 Kron 2:19,50
@@ -17285,27 +17285,27 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 1 Kron	4	14	Handwerkersdal	2 Kon 24:14|Neh 11:35
 1 Kron	4	15	Kaleb	Num 13:6,30|Num 14:6-10,24,30|Jos 14:6-14|Jos 15:13-20|Rig 1:12-14
 1 Kron	4	17	Estemóa	1 Kron 4:19|1 Kron 6:57|Jos 15:50
-1 Kron	4	17		1 Kron 21:24|1 Sam 30:28
+1 Kron	4	17	Estemóa	1 Kron 21:24|1 Sam 30:28
 1 Kron	4	18	Joodse vrou	1 Kron 4:4,39|1 Kron 2:42|Jos 15:58
 1 Kron	4	18	Sogo	Jos 15:34-35,48
 1 Kron	4	19	Kehíla	Jos 15:44|1 Sam 23:1-13
 1 Kron	4	21	Sela	1 Kron 2:3|1 Kron 9:5|Gen 38:5|Gen 46:12|Num 26:20|Neh 11:5
 1 Kron	4	23	Hulle was die pottebakkers	1 Kron 4:14|Ps 81:7
 1 Kron	4	24	Némuel	Gen 46:10|Eks 6:14
-1 Kron	4	24		Num 26:12-14
+1 Kron	4	24	Némuel	Num 26:12-14
 1 Kron	4	24	Jarib	Gen 46:10
 1 Kron	4	27	soos die seuns van Juda	Num 2:4,13|Num 26:14,22
 1 Kron	4	28	Berséba	Jos 15:28-29|Jos 19:2-3,9
 1 Kron	4	29	Bilha	Jos 19:3
 1 Kron	4	29	Esem	Jos 19:4
 1 Kron	4	30	Bétuel	Jos 19:4
-1 Kron	4	30	Siklag	1 Kron 12:1|Jos 15:31|Jos 19:5|1 Sam 27:6|1 Sam 30:1|Neh 11:28
+1 Kron	4	30	Bétuel	1 Kron 12:1|Jos 15:31|Jos 19:5|1 Sam 27:6|1 Sam 30:1|Neh 11:28
 1 Kron	4	31	Hasar-Susim	Jos 19:5-6
 1 Kron	4	32	Etam	Jos 19:7
 1 Kron	4	33	Baäl	Jos 19:8
 1 Kron	4	38	met hulle naam opgegee	1 Kron 5:24|Gen 6:4
 1 Kron	4	39	Gedor	1 Kron 4:4,18|Jos 12:13
-1 Kron	4	39		Jos 15:58
+1 Kron	4	39	Gedor	Jos 15:58
 1 Kron	4	40	land was na alkante toe wyd en stil en rustig	Rig 18:7-10
 1 Kron	4	40	Gam	Gen 9:22-29|Gen 10:6|Ps 78:51|Ps 105:23
 1 Kron	4	41	Hiskía	2 Kon 18:8-12|Jes 14:28-32
@@ -17352,7 +17352,7 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 1 Kron	5	26	aangewakker	2 Sam 24:1|2 Kron 33:11|Esra 1:5|Jes 10:5-6|Jes 13:2-5
 1 Kron	5	26	Pul	2 Kon 15:19
 1 Kron	5	26	Tiglat-Piléser	1 Kron 5:6|2 Kon 15:29|2 Kon 16:7
-1 Kron	5	26	Halag en Habor en Hara en die rivier van Gosan	2 Kon 17:6|2 Kon 18:11|2 Kon 19:12|Jes 37:12
+1 Kron	5	26	Tiglat-Piléser	2 Kon 17:6|2 Kon 18:11|2 Kon 19:12|Jes 37:12
 1 Kron	6	1	seuns van Levi	1 Kron 23:6|Gen 46:11|Eks 6:15|Num 3:17|Num 26:57
 1 Kron	6	1	Gerson	1 Kron 6:16,20
 1 Kron	6	2	die seuns van Kehat	1 Kron 23:12|Eks 6:17,20-23
@@ -17372,21 +17372,21 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 1 Kron	6	13	Hilkía	2 Kon 22:12-14|2 Kron 34:14-20|2 Kron 35:8
 1 Kron	6	14	Serája	2 Kon 25:18|Esra 7:1|Neh 11:11|Sag 6:11
 1 Kron	6	15	Jósadak	Esra 5:2
-1 Kron	6	15		Hag 1:1,12,14|Hag 2:2
-1 Kron	6	15		2 Kon 25:18,21|2 Kron 36:17-21|Jer 39:9|Jer 52:12-15,28
+1 Kron	6	15	Jósadak	Hag 1:1,12,14|Hag 2:2
+1 Kron	6	15	Jósadak	2 Kon 25:18,21|2 Kron 36:17-21|Jer 39:9|Jer 52:12-15,28
 1 Kron	6	15	deur die hand	Eks 4:13|2 Kon 14:27|Hand 14:27|Rom 15:18
 1 Kron	6	16	Gersom	1 Kron 6:1|Eks 6:15
 1 Kron	6	17	seuns van Gersom	1 Kron 23:7|Num 3:18,21
 1 Kron	6	17	Símeï	Eks 6:16
 1 Kron	6	18	Amram	1 Kron 6:2-3|1 Kron 23:12
 1 Kron	6	19	Magli	1 Kron 23:21|1 Kron 24:26|Eks 6:18
-1 Kron	6	19		Num 3:20|Num 26:57-58
+1 Kron	6	19	Magli	Num 3:20|Num 26:57-58
 1 Kron	6	22	Amminádab	1 Kron 6:2,18|Eks 6:20,23
 1 Kron	6	25	Élkana	1 Kron 6:35-36|Eks 6:23
 1 Kron	6	26	Sófai	1 Kron 6:35|1 Sam 1:1
-1 Kron	6	26		1 Sam 1:1
-1 Kron	6	27		1 Sam 1:1
-1 Kron	6	27		1 Sam 1:1,19-20
+1 Kron	6	26	Nahat	1 Sam 1:1
+1 Kron	6	27	Elíab	1 Sam 1:1
+1 Kron	6	27	Elíab	1 Sam 1:1,19-20
 1 Kron	6	28	Joël	1 Kron 6:33|1 Sam 8:2
 1 Kron	6	29	Magli	1 Kron 6:19|Num 3:33
 1 Kron	6	31	wat Dawid	1 Kron 15:16-22,27|1 Kron 25:1-31
@@ -17397,13 +17397,13 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 1 Kron	6	33	Heman	1 Kron 15:17,19|1 Kron 16:41-42|1 Kron 25:1-5|2 Kron 5:12|2 Kron 29:14|Ps 88:1-2
 1 Kron	6	33	Samuel	1 Kron 6:28|1 Sam 1:20,28
 1 Kron	6	37	Ébjasaf	Eks 6:20-23
-1 Kron	6	37		Num 16:1-35|Num 26:10-11|Ps 42:1-2|Ps 44:1-2|Ps 45:1-2|Ps 49:1-2|Ps 84:1-2|Ps 85:1-2
+1 Kron	6	37	Ébjasaf	Num 16:1-35|Num 26:10-11|Ps 42:1-2|Ps 44:1-2|Ps 45:1-2|Ps 49:1-2|Ps 84:1-2|Ps 85:1-2
 1 Kron	6	38	Jishar	Num 3:19
-1 Kron	6	38		1 Kron 16:1
+1 Kron	6	38	Jishar	1 Kron 16:1
 1 Kron	6	39	Asaf	1 Kron 15:17-19|1 Kron 16:7|1 Kron 25:2|1 Kron 26:1|2 Kron 5:12|2 Kron 20:14|2 Kron 29:13,30|2 Kron 35:15|Esra 2:41|Esra 3:10|Neh 7:44|Neh 11:17,22|Neh 12:35,46|Ps 50:1|Ps 73:1|Ps 74:1|Ps 75:1-2|Ps 76:1-2|Ps 77:1-2|Ps 78:1|Ps 79:1|Ps 80:1-2|Ps 81:1-2|Ps 82:1|Ps 83:1-2
 1 Kron	6	43	Gersom	1 Kron 6:1,16-17,20|1 Kron 23:6|Gen 46:11|Eks 2:22|Eks 6:15|Num 3:17
 1 Kron	6	44	Etan	1 Kron 25:1,3,6
-1 Kron	6	44		Ps 89:1-2
+1 Kron	6	44	Etan	Ps 89:1-2
 1 Kron	6	44	Kisi	1 Kron 15:17
 1 Kron	6	47	Merári	1 Kron 23:21,28|Eks 6:18|Num 3:20,33-36|Num 4:42|Num 7:8|Num 10:17|Jos 21:7,34-40
 1 Kron	6	48	broers	1 Kron 23:2|1 Kron 25:1-26|Num 3:1-4|Num 8:5-26|Num 16:9-10|Num 18:1-32
@@ -17421,12 +17421,12 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 1 Kron	6	57	Libna	Jos 10:29|Jos 15:42|Jos 21:13-14
 1 Kron	6	57	Jattir	1 Kron 4:17|Jos 15:48
 1 Kron	6	58	Hiles	Jos 15:51|Jos 21:15
-1 Kron	6	58		Jos 10:3,38|Jos 12:13|Jos 15:49
+1 Kron	6	58	Hiles	Jos 10:3,38|Jos 12:13|Jos 15:49
 1 Kron	6	59	Asan	1 Kron 4:32|Jos 15:42|Jos 21:16
-1 Kron	6	59		Jos 15:10|Jos 21:16|1 Sam 6:12-19|Jer 43:13
+1 Kron	6	59	Asan	Jos 15:10|Jos 21:16|1 Sam 6:12-19|Jer 43:13
 1 Kron	6	60	Geba	1 Kron 8:6|Jos 18:24|Jos 21:17|1 Sam 13:3
 1 Kron	6	60	Alémet	Jos 21:18
-1 Kron	6	60		1 Kon 2:26|Jes 10:30|Jer 1:1|Jer 11:23|Jer 37:12
+1 Kron	6	60	Alémet	1 Kon 2:26|Jes 10:30|Jer 1:1|Jer 11:23|Jer 37:12
 1 Kron	6	61	En aan	1 Kron 6:1-2,18,33
 1 Kron	6	61	ander	1 Kron 6:66|Jos 21:4-5,20-26
 1 Kron	6	62	Gersom	1 Kron 6:71-76|Eks 2:22|Jos 21:27-33
@@ -17436,12 +17436,12 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 1 Kron	6	67	Sigem	Gen 33:18|Gen 35:4|Jos 20:7|Jos 21:21
 1 Kron	6	67	Geser	Jos 12:12|Jos 16:3,10|Jos 21:21|1 Kon 9:16
 1 Kron	6	68	Jókmeam	Jos 21:22
-1 Kron	6	68		Jos 10:11|Jos 16:5|1 Sam 13:18
+1 Kron	6	68	Jókmeam	Jos 10:11|Jos 16:5|1 Sam 13:18
 1 Kron	6	69	Ájalon	Jos 10:12
-1 Kron	6	69		Jos 21:24
+1 Kron	6	69	Ájalon	Jos 21:24
 1 Kron	6	69	Gat-Rimmon	Jos 21:24-25
 1 Kron	6	70	Aner	Jos 21:25
-1 Kron	6	70		Jos 17:11
+1 Kron	6	70	Bíleam	Jos 17:11
 1 Kron	6	71	Gólan	Deut 4:43|Jos 20:8|Jos 21:27
 1 Kron	6	71	Ástarot	Deut 1:4|Jos 9:10|Jos 21:27
 1 Kron	6	72	Kedes	Jos 19:37|Jos 21:32|Rig 4:9
@@ -17449,7 +17449,7 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 1 Kron	6	74	Masal	Jos 19:26|Jos 21:30
 1 Kron	6	75	Hukok	Jos 21:31
 1 Kron	6	76	Kedes	Jos 12:22|Jos 19:37|Jos 20:7|Jos 21:32|Rig 4:6
-1 Kron	6	76		Jos 21:32
+1 Kron	6	76	Kedes	Jos 21:32
 1 Kron	6	77	Rimmóno	Jos 21:34-35
 1 Kron	6	78	Beser	Deut 4:41-43|Jos 20:8|Jos 21:36
 1 Kron	6	78	Jahas	Jos 21:36-37
@@ -17470,7 +17470,7 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 1 Kron	7	12	Huppim	Num 26:39
 1 Kron	7	12	Ir	Num 26:38
 1 Kron	7	13	Jágsiël	Gen 46:24|Num 26:48
-1 Kron	7	13		Gen 46:24|Num 26:49
+1 Kron	7	13	Jágsiël	Gen 46:24|Num 26:49
 1 Kron	7	13	Sallum	Gen 30:3-8|Gen 35:22|Gen 46:25
 1 Kron	7	14	Magir	1 Kron 2:21-23|Gen 50:23|Num 26:29-34|Num 27:1|Num 32:30-42|Deut 3:13-15|Jos 13:31|Jos 17:1-3|Rig 5:14
 1 Kron	7	15	Selófhad	Num 26:33|Num 27:1-11|Num 36:1-12
@@ -17481,24 +17481,24 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 1 Kron	7	22	sy broers	Job 2:11
 1 Kron	7	24	Bet-Horon-Onder en -Bo	Jos 16:3,5|1 Kon 9:17|2 Kron 8:5
 1 Kron	7	27	Nun	Num 13:8,16
-1 Kron	7	27		Eks 17:9-14|Eks 24:13|Eks 32:17|Num 11:28|Num 14:6|Num 27:18|Deut 31:23
+1 Kron	7	27	Josua	Eks 17:9-14|Eks 24:13|Eks 32:17|Num 11:28|Num 14:6|Num 27:18|Deut 31:23
 1 Kron	7	27	Josua	Hand 7:45|Heb 4:8
 1 Kron	7	28	Bet-el	Gen 28:19|Jos 16:2|Rig 1:22
 1 Kron	7	28	Náäran	1 Kron 6:66-67
 1 Kron	7	29	Manasse	Jos 17:7-11
 1 Kron	7	29	Bet-Séan	1 Sam 31:10
-1 Kron	7	29	Táänag	Rig 5:19|1 Kon 4:12
+1 Kron	7	29	Bet-Séan	Rig 5:19|1 Kon 4:12
 1 Kron	7	29	Megíddo	Rig 1:27|1 Kon 9:15|2 Kon 9:27|2 Kon 23:29|2 Kron 35:22|Sag 12:11|Opb 16:16
 1 Kron	7	29	gewoon	Jos 16:1-10|Rig 1:22-29
 1 Kron	7	30	Jimma	Gen 46:17|Num 26:44-46
-1 Kron	7	30		Gen 46:17
+1 Kron	7	30	Jimma	Gen 46:17
 1 Kron	7	40	hulle aantal	1 Kron 21:1-5|2 Sam 24:1-9
 1 Kron	8	1	Bela	1 Kron 7:6-12|Gen 46:21
 1 Kron	8	1	Agrag	Num 26:38
 1 Kron	8	3	Addar	Gen 46:21|Num 26:40
 1 Kron	8	5	Gera	Rig 3:15
 1 Kron	8	5	Sefúfan	1 Kron 7:12
-1 Kron	8	5		Num 26:39
+1 Kron	8	5	Sefúfan	Num 26:39
 1 Kron	8	6	Ehud	1 Kron 7:10|Rig 3:20-30|Rig 4:1
 1 Kron	8	6		Gen 46:21
 1 Kron	8	6	Geba	1 Kron 6:60
@@ -17515,11 +17515,11 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 1 Kron	8	32	Símea	1 Kron 9:38
 1 Kron	8	33	Ner	1 Kron 9:39|1 Sam 9:1|1 Sam 14:50-51
 1 Kron	8	33	Kis van Saul	1 Sam 9:1|Hand 13:21
-1 Kron	8	33		1 Sam 14:49|1 Sam 31:2
+1 Kron	8	33	Kis van Saul	1 Sam 14:49|1 Sam 31:2
 1 Kron	8	33	Abinádab	1 Sam 14:49
-1 Kron	8	33	Esbáäl	2 Sam 2:8|2 Sam 4:12
+1 Kron	8	33	Abinádab	2 Sam 2:8|2 Sam 4:12
 1 Kron	8	34	Merib-baäl	2 Sam 4:4|2 Sam 9:6,10|2 Sam 19:24-30
-1 Kron	8	34	vader van Miga	2 Sam 9:12
+1 Kron	8	34	Merib-baäl	2 Sam 9:12
 1 Kron	8	35	Taäréa	1 Kron 9:41
 1 Kron	8	36	Jehóadda	1 Kron 9:42
 1 Kron	8	37	Rafa	1 Kron 9:43
@@ -17534,15 +17534,15 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 1 Kron	9	4	Bani	Neh 8:8|Neh 10:13
 1 Kron	9	4	Peres	1 Kron 2:5|1 Kron 4:1|Gen 46:12|Num 26:20|Neh 11:4,6
 1 Kron	9	5	Siloniete	Num 26:20
-1 Kron	9	5		Neh 11:5
+1 Kron	9	5	Siloniete	Neh 11:5
 1 Kron	9	6	Serag	1 Kron 2:4,6|Gen 38:30
-1 Kron	9	6		Num 26:20
+1 Kron	9	6	Serag	Num 26:20
 1 Kron	9	7	Sallu	Neh 8:5|Neh 10:20|Neh 11:7
 1 Kron	9	10	Jójarib	Neh 11:10-24|Neh 12:19
 1 Kron	9	11	Asárja	1 Kron 6:8-15|Neh 10:2|Neh 11:11
-1 Kron	9	11		1 Kron 24:5|Num 4:15-16,28,33|2 Kon 23:4|2 Kon 25:18|Neh 11:11|Hand 5:24,26
+1 Kron	9	11	Asárja	1 Kron 24:5|Num 4:15-16,28,33|2 Kon 23:4|2 Kon 25:18|Neh 11:11|Hand 5:24,26
 1 Kron	9	12	Mesíllemit	Neh 11:12-13
-1 Kron	9	12		1 Kron 24:14|Esra 2:37|Neh 7:40
+1 Kron	9	12	Mesíllemit	1 Kron 24:14|Esra 2:37|Neh 7:40
 1 Kron	9	13	dapper manne	1 Kron 26:6,30,32|Neh 11:14
 1 Kron	9	14	Semája	Neh 11:15
 1 Kron	9	14	Hasábja	Neh 10:11|Neh 12:24
@@ -17550,10 +17550,10 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 1 Kron	9	15	Máttanja	Neh 11:17,22
 1 Kron	9	15	Miga	1 Kron 12:25
 1 Kron	9	15	Sigri	1 Kron 25:2|Neh 10:12
-1 Kron	9	15		1 Kron 11:17
-1 Kron	9	15		1 Kron 12:35
+1 Kron	9	15	Sigri	1 Kron 11:17
+1 Kron	9	15	Sigri	1 Kron 12:35
 1 Kron	9	16	Obádja	Neh 11:17
-1 Kron	9	16		1 Kron 12:25
+1 Kron	9	16	Obádja	1 Kron 12:25
 1 Kron	9	16	Jedútun	1 Kron 25:1,3,6|2 Kron 35:15
 1 Kron	9	16	Netofatiete	1 Kron 2:54|Neh 7:26|Neh 12:28-30
 1 Kron	9	17	poortwagters	1 Kron 23:5|1 Kron 26:1-32|Neh 11:19
@@ -17597,7 +17597,7 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 1 Kron	9	38	Símeam	1 Kron 8:32
 1 Kron	9	39	Ner	1 Kron 8:33|1 Sam 14:50-51
 1 Kron	9	39	Saul	1 Kron 10:2|1 Sam 13:22|1 Sam 14:1,49
-1 Kron	9	39		1 Sam 31:2
+1 Kron	9	39	Abinádab	1 Sam 31:2
 1 Kron	9	39	Ésbaäl	1 Kron 8:33
 1 Kron	9	40	Merib-baäl	1 Kron 8:34-36
 1 Kron	9	41		1 Kron 8:35
@@ -17607,7 +17607,7 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 1 Kron	10	1	gebergte Gilbóa	1 Kron 10:8|1 Sam 28:4|1 Sam 31:1|2 Sam 1:6,21|2 Sam 21:12
 1 Kron	10	2	Jónatan	1 Kron 8:33|1 Kron 9:39|1 Sam 14:6,39-40|2 Kon 23:29|Jes 57:1-2
 1 Kron	10	2	Abinádab	1 Sam 14:49
-1 Kron	10	2	Malkisúa	Eks 20:5|2 Kon 25:7
+1 Kron	10	2	Abinádab	Eks 20:5|2 Kon 25:7
 1 Kron	10	3	geveg swaar word teen Saul	1 Sam 31:3-6|2 Sam 1:4-10|Amos 2:14
 1 Kron	10	3	boogskutters	Gen 49:23-24
 1 Kron	10	4	Trek jou swaard uit	Rig 9:54
@@ -17621,7 +17621,7 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 1 Kron	10	9	sy hoof	1 Kron 10:4|1 Sam 31:9-10|2 Sam 1:20|Matt 14:11
 1 Kron	10	9	blye boodskap vir hulle afgode	Rig 16:23-24|Dan 5:2-4,23
 1 Kron	10	10	huis van hulle god	1 Sam 31:10
-1 Kron	10	10	huis van Dagon	1 Sam 5:2-7
+1 Kron	10	10	huis van hulle god	1 Sam 5:2-7
 1 Kron	10	11	hele Jabes in Gílead hoor	1 Sam 11:1-11|1 Sam 31:11-13|2 Sam 2:4-7
 1 Kron	10	12	terpentynboom	Gen 35:8|2 Sam 21:12-14
 1 Kron	10	12	sewe dae lank gevas	Gen 50:10|2 Sam 3:35
@@ -17737,7 +17737,7 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 1 Kron	12	17	straf	Sag 3:2|Jud 1:9
 1 Kron	12	18	die Gees	Rig 6:34|Rig 13:25|Jes 59:17
 1 Kron	12	18	Amásai	1 Kron 2:17|2 Sam 17:25|2 Sam 19:13|2 Sam 20:4-8
-1 Kron	12	18	Vír u	2 Kon 10:5
+1 Kron	12	18	Amásai	2 Kon 10:5
 1 Kron	12	18	mét u	Rut 1:16|2 Sam 15:21|2 Kon 9:32|Matt 12:30
 1 Kron	12	18	Vrede, vrede	Gal 6:16|Ef 6:23-24
 1 Kron	12	18	u God	1 Sam 25:28-29|2 Sam 5:2|Sag 8:23|Joh 6:67-68
@@ -17782,11 +17782,11 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 1 Kron	13	4	saak was reg	1 Sam 18:20|2 Sam 3:36|2 Kron 30:4|Est 8:5
 1 Kron	13	5	hele Israel versamel	1 Sam 7:1|2 Sam 6:1
 1 Kron	13	5	Sihor in Egipte	Num 34:5-8|Jos 13:3-6
-1 Kron	13	5		1 Kon 4:21|Jer 2:18
-1 Kron	13	5	ingang na Hamat	Num 34:8|Jos 13:5|1 Kon 8:65|2 Kon 25:21
-1 Kron	13	5	Kirjat-Jeárim	1 Kron 13:6|1 Sam 6:21|1 Sam 7:1
+1 Kron	13	5	Sihor in Egipte	1 Kon 4:21|Jer 2:18
+1 Kron	13	5	Sihor in Egipte	Num 34:8|Jos 13:5|1 Kon 8:65|2 Kon 25:21
+1 Kron	13	5	Hamat	1 Kron 13:6|1 Sam 6:21|1 Sam 7:1
 1 Kron	13	6	Báäla	Jos 15:9,60|2 Sam 6:2
-1 Kron	13	6	op die gérubs troon	Eks 25:22|Num 7:89|1 Sam 4:4|2 Kon 19:15|Ps 80:1-2|Ps 99:1|Jes 37:16
+1 Kron	13	6	Báäla	Eks 25:22|Num 7:89|1 Sam 4:4|2 Kon 19:15|Ps 80:1-2|Ps 99:1|Jes 37:16
 1 Kron	13	6	Naam uitgeroep is	Eks 20:24|Eks 23:21|Num 6:27|1 Kon 8:16
 1 Kron	13	7	nuwe wa	1 Kron 15:2,13|Num 4:15|1 Sam 6:7|2 Sam 6:3
 1 Kron	13	7	huis van Abinádab	1 Sam 7:1-2
@@ -17803,7 +17803,7 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 1 Kron	13	13	Gittiet	2 Sam 4:3
 1 Kron	13	14	HERE het die huis van Obed-Edom geseën	1 Kron 26:5|Gen 30:27|Gen 39:5|Spr 3:9-10|Spr 10:22|Mal 3:10-11
 1 Kron	14	1	Hiram	2 Sam 5:11-16|1 Kon 5:1,8-12|2 Kron 2:11-12
-1 Kron	14	1	sederhout en messelaars en skrynwerkers	1 Kron 22:2|1 Kon 5:6,9-10,18|2 Kron 2:3,8-10|Esra 3:7
+1 Kron	14	1	Hiram	1 Kron 22:2|1 Kon 5:6,9-10,18|2 Kron 2:3,8-10|Esra 3:7
 1 Kron	14	1	vir hom ’n huis te bou	1 Kron 17:1|2 Sam 7:2|1 Kon 7:1-12|Jer 22:13-15
 1 Kron	14	2	HERE hom as koning oor Israel bevestig	1 Kron 17:17|2 Sam 7:16|Ps 89:21-38
 1 Kron	14	2	sy koningskap	Num 24:7|2 Sam 7:8
@@ -17835,7 +17835,7 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 1 Kron	14	15	God het voor jou uitgetrek	Jes 13:4|Jes 45:1-2|Miga 2:12-13
 1 Kron	14	16	gedoen soos God hom beveel het	Gen 6:22|Eks 39:42-43|Joh 2:5|Joh 13:17|Joh 15:14
 1 Kron	14	16	Gíbeon	2 Sam 5:25
-1 Kron	14	16	Geser	1 Kron 6:67|Jos 16:10
+1 Kron	14	16	Gíbeon	1 Kron 6:67|Jos 16:10
 1 Kron	14	17	naam van Dawid het uitgegaan	Jos 6:27|2 Kron 26:8|Ps 18:45
 1 Kron	14	17	skrik vir hom	Eks 15:14-16|Deut 2:25|Deut 11:25|Jos 2:9-11|Jos 9:24
 1 Kron	15	1	huise	2 Sam 5:9|2 Sam 13:7-8|2 Sam 14:24
@@ -17869,9 +17869,9 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 1 Kron	15	17	Etan	1 Kron 15:19|1 Kron 6:44
 1 Kron	15	18	tweede rang	1 Kron 25:2-6,9-31
 1 Kron	15	18	Sagaría	1 Kron 16:5-6
-1 Kron	15	18	Obed-Edom	1 Kron 13:14|1 Kron 16:5,38|1 Kron 26:4,8,15
+1 Kron	15	18	Jasäiël	1 Kron 13:14|1 Kron 16:5,38|1 Kron 26:4,8,15
 1 Kron	15	19	om met kopersimbale musiek te maak	1 Kron 15:16|1 Kron 13:8|1 Kron 16:5,42|1 Kron 25:1,6|Ps 150:5
-1 Kron	15	20	sopraanstemme	Ps 46:1-2
+1 Kron	15	20	Ásiël	Ps 46:1-2
 1 Kron	15	21	Mattítja	1 Kron 15:18|1 Kron 16:5
 1 Kron	15	21	siters	1 Kron 25:6-7|1 Sam 10:5|Ps 33:2|Ps 81:1-3|Ps 92:4|Ps 150:3
 1 Kron	15	21	in die bas leiding te gee	Ps 6:1-2|Ps 12:1-2
@@ -18063,7 +18063,7 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 1 Kron	18	2	verslaan	Num 24:17|Rig 3:29-30|2 Sam 8:2|Ps 60:10|Jes 11:14
 1 Kron	18	2	belastingpligtige	1 Sam 10:27|1 Kon 10:2,25|2 Kon 3:4-5|Ps 68:30-31|Ps 72:8-10|Jes 16:1
 1 Kron	18	3	Hadaréser	2 Sam 8:3
-1 Kron	18	3	Soba	1 Sam 14:47|2 Sam 10:6|Ps 60:1-3
+1 Kron	18	3	Hadaréser	1 Sam 14:47|2 Sam 10:6|Ps 60:1-3
 1 Kron	18	3	Eufraatrivier	Gen 15:18|Eks 23:31
 1 Kron	18	4	seweduisend	2 Sam 8:4
 1 Kron	18	4	hakskeensenings afgesny	Deut 17:16|Jos 11:6,9|Ps 20:8|Ps 33:16-17
@@ -18075,7 +18075,7 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 1 Kron	18	6	HERE het Dawid die oorwinning gegee	1 Kron 17:8|Ps 121:8|Spr 21:31
 1 Kron	18	7	goue skilde	1 Kon 10:16-17|1 Kon 14:26-28|2 Kron 9:15-16|2 Kron 12:9-10
 1 Kron	18	8	Tibhat	2 Sam 8:8
-1 Kron	18	8	kopersee en die pilare en die kopergereedskappe	1 Kron 22:14|1 Kon 7:15-47|2 Kron 4:2-6,12-18|Jer 52:17-23
+1 Kron	18	8	Kun	1 Kron 22:14|1 Kon 7:15-47|2 Kron 4:2-6,12-18|Jer 52:17-23
 1 Kron	18	9	Toü	2 Sam 8:9
 1 Kron	18	10	Hadóram	2 Sam 8:10
 1 Kron	18	10	allerhande goue en silwer- en kopervoorwerpe	2 Kron 9:1,23-24|Jes 39:1
@@ -18094,10 +18094,10 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 1 Kron	18	15	Joab	1 Kron 11:6|2 Sam 8:16
 1 Kron	18	15	Jósafat	1 Kon 4:3
 1 Kron	18	16	Ahiméleg	2 Sam 8:17
-1 Kron	18	16	seun van Ábjatar	2 Sam 20:25|1 Kon 2:35
+1 Kron	18	16	Ahiméleg	2 Sam 20:25|1 Kon 2:35
 1 Kron	18	16	Sausa	2 Sam 8:17
-1 Kron	18	16	skrywer	2 Sam 20:25
-1 Kron	18	16		1 Kon 4:3
+1 Kron	18	16	Sausa	2 Sam 20:25
+1 Kron	18	16	Sausa	1 Kon 4:3
 1 Kron	18	17	Benája	2 Sam 8:18|2 Sam 15:18|2 Sam 20:7,23|2 Sam 23:19-23|1 Kon 1:38,44|1 Kon 2:34-35
 1 Kron	18	17	Kreti	Sef 2:5
 1 Kron	18	17	in diens van die koning	1 Kron 23:28
@@ -18121,7 +18121,7 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 1 Kron	19	6	Soba	2 Kron 18:3,5,9|1 Sam 14:47|2 Sam 8:3|1 Kon 11:23-24
 1 Kron	19	7	waens gehuur	1 Kron 18:4|Eks 14:9|Rig 4:3|1 Sam 13:5|2 Kron 14:9|Ps 20:8-10
 1 Kron	19	7	koning van Máäga	2 Sam 10:6
-1 Kron	19	7	Medéba	Num 21:30|Jos 13:9|Jes 15:2
+1 Kron	19	7	koning van Máäga	Num 21:30|Jos 13:9|Jes 15:2
 1 Kron	19	8	helde	1 Kron 11:6,10-47|2 Sam 23:8-39
 1 Kron	19	9	in slagorde opgestel	1 Sam 17:2|2 Sam 18:4|2 Kron 13:3|2 Kron 14:10|Jes 28:6|Jer 50:42|Joel 2:5
 1 Kron	19	9	konings	2 Sam 10:8|1 Kon 20:1,24
@@ -18153,11 +18153,11 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 1 Kron	20	4	Síbbegai	1 Kron 11:29
 1 Kron	20	4	Síppai	2 Sam 21:18
 1 Kron	20	5	Jaïr	2 Sam 21:19
-1 Kron	20	5		1 Sam 17:4|1 Sam 21:9|1 Sam 22:10|2 Sam 21:19
+1 Kron	20	5	Jaïr	1 Sam 17:4|1 Sam 21:9|1 Sam 22:10|2 Sam 21:19
 1 Kron	20	6	baie lang man	2 Sam 21:20
 1 Kron	20	7	uitgedaag	1 Sam 17:10,26,36|Jes 37:23
 1 Kron	20	7	Símea	1 Kron 2:13
-1 Kron	20	7		1 Sam 16:9
+1 Kron	20	7	Símea	1 Sam 16:9
 1 Kron	20	8	geval	Jos 14:12|Pred 9:11|Jer 9:23|Rom 8:31
 1 Kron	21	1	Satan	2 Sam 24:1|1 Kon 22:20-22|Job 1:6-12|Job 2:1,4-6|Sag 3:1|Matt 4:3|Luk 22:31|Joh 13:2|Hand 5:3|Jak 1:13|Opb 12:10
 1 Kron	21	1	aangehits	Luk 11:53|Heb 10:24
@@ -18285,7 +18285,7 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 1 Kron	23	6	verdeel	2 Kron 8:14|2 Kron 29:25|2 Kron 31:2|2 Kron 35:10|Esra 6:18
 1 Kron	23	6	afdelings	1 Kron 24:1|1 Kron 26:1
 1 Kron	23	6	Gerson	1 Kron 6:1,16
-1 Kron	23	6		Eks 6:15-23|Num 26:57-58
+1 Kron	23	6	Gerson	Eks 6:15-23|Num 26:57-58
 1 Kron	23	7	Gersoniete	1 Kron 6:17-20|1 Kron 15:7|1 Kron 26:21
 1 Kron	23	7	Láedan	Eks 6:16
 1 Kron	23	8	Jehíël	1 Kron 15:18,20-21
@@ -18300,10 +18300,10 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 1 Kron	23	14	sy seuns	1 Kron 26:23-25
 1 Kron	23	15	Gersom	Eks 2:22|Eks 4:20|Eks 18:3-4
 1 Kron	23	16	Sébuel	1 Kron 24:20|1 Kron 25:20
-1 Kron	23	16		1 Kron 26:24
+1 Kron	23	16	Sébuel	1 Kron 26:24
 1 Kron	23	17	hoof	1 Kron 26:25
 1 Kron	23	18	Selómit	1 Kron 24:22
-1 Kron	23	18		1 Kron 26:26
+1 Kron	23	18	Selómit	1 Kron 26:26
 1 Kron	23	19	Hebron	1 Kron 23:12|1 Kron 15:9|1 Kron 24:23
 1 Kron	23	21	Merári	1 Kron 23:6|1 Kron 6:20,30|1 Kron 24:26-30
 1 Kron	23	21	Magli	Eks 6:18
@@ -18346,7 +18346,7 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 1 Kron	24	6	skrywer	1 Kon 4:3|2 Kron 34:13|Esra 7:6|Neh 8:2|Matt 8:19|Matt 13:52|Matt 23:1-2
 1 Kron	24	6	familie	1 Kron 23:24
 1 Kron	24	7	Jójarib	1 Kron 9:10|Neh 12:19
-1 Kron	24	7	Jedája	Esra 2:36|Neh 7:39|Neh 11:10
+1 Kron	24	7	Jójarib	Esra 2:36|Neh 7:39|Neh 11:10
 1 Kron	24	8	Harim	Esra 2:39|Esra 10:21|Neh 7:35|Neh 12:15
 1 Kron	24	9	Mijámin	Neh 12:17
 1 Kron	24	10	Abía	Neh 12:4,17|Luk 1:5
@@ -18360,11 +18360,11 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 1 Kron	24	21	Rehábja	1 Kron 23:17
 1 Kron	24	21	Jissía	1 Kron 26:25
 1 Kron	24	22	Jishariete	1 Kron 23:18|Eks 6:20|Num 3:19,27
-1 Kron	24	22	Selómot	1 Kron 23:18|1 Kron 26:26
+1 Kron	24	22	Jishariete	1 Kron 23:18|1 Kron 26:26
 1 Kron	24	23	Jería	1 Kron 23:19|1 Kron 26:31
 1 Kron	24	24	Miga	1 Kron 23:20
 1 Kron	24	25	Jissía	1 Kron 23:20
-1 Kron	24	25	Sagaría	1 Kron 15:18,20
+1 Kron	24	25	Jissía	1 Kron 15:18,20
 1 Kron	24	27	seuns van Merári	1 Kron 6:19|1 Kron 23:21|Eks 6:18|Num 3:20
 1 Kron	24	28	geen seuns gehad nie	1 Kron 23:22
 1 Kron	24	30	Musi	1 Kron 6:47|1 Kron 23:23
@@ -18413,9 +18413,9 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 1 Kron	26	20	skatte van die huis van God	1 Kron 26:22|1 Kron 9:26-30|1 Kron 22:3-4,14-16|1 Kron 28:12-19|1 Kron 29:2-8|1 Kon 14:26|1 Kon 15:18|Mal 3:10
 1 Kron	26	20	heilige gawes	1 Kron 26:26-28|1 Kron 18:11|1 Kon 7:51|2 Kron 31:11-12
 1 Kron	26	21	Láedan	1 Kron 6:17
-1 Kron	26	21		1 Kron 23:7
+1 Kron	26	21	Láedan	1 Kron 23:7
 1 Kron	26	22	Jehiëli	1 Kron 23:8|1 Kron 29:8
-1 Kron	26	22		1 Kron 26:20|Neh 10:38
+1 Kron	26	22	Jehiëli	1 Kron 26:20|Neh 10:38
 1 Kron	26	23	Amramiete	1 Kron 23:12|Num 3:19,27
 1 Kron	26	24	Sébuel	1 Kron 23:15-16|1 Kron 24:20
 1 Kron	26	25	Eliëser	1 Kron 23:15|Eks 18:4
@@ -18432,7 +18432,7 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 1 Kron	26	29	opsigters	1 Kron 23:4|2 Kron 19:8-11
 1 Kron	26	30	Hebroniete	1 Kron 23:12,19
 1 Kron	26	31	Jería	1 Kron 23:19
-1 Kron	26	31	veertigste jaar van die koningskap van Dawid	1 Kron 29:27|1 Kon 2:11
+1 Kron	26	31	Jería	1 Kron 29:27|1 Kon 2:11
 1 Kron	26	31	Jaéser	Jos 21:39|Jes 16:9
 1 Kron	26	32	familiehoofde	1 Kron 15:12|1 Kron 23:24|1 Kron 24:31
 1 Kron	26	32	Rubeniete	1 Kron 12:37
@@ -18462,7 +18462,7 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 1 Kron	27	14	Benája	1 Kron 11:31|2 Sam 23:30
 1 Kron	27	15	Héldai	1 Kron 11:30
 1 Kron	27	15	Héldai	2 Sam 23:29
-1 Kron	27	15	Ótniël	1 Kron 4:13|Rig 3:9
+1 Kron	27	15	Héldai	1 Kron 4:13|Rig 3:9
 1 Kron	27	17	Hasábja	1 Kron 26:30
 1 Kron	27	17	Aäroniete	1 Kron 12:27-28|1 Kron 24:4,31
 1 Kron	27	18	Elíhu	1 Sam 16:6|1 Sam 17:13,29
@@ -18668,7 +18668,7 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 2 Kron	2	1	’n huis vir sy koningskap	1 Kon 7:1|1 Kon 9:1
 2 Kron	2	2	sewentigduisend lasdraers	2 Kron 2:18|1 Kon 5:15-16
 2 Kron	2	3	Huram	1 Kon 5:1
-2 Kron	2	3	u aan my vader Dawid gedoen het	2 Sam 5:11|1 Kron 14:1
+2 Kron	2	3	Huram	2 Sam 5:11|1 Kron 14:1
 2 Kron	2	4	gaan ’n huis bou	2 Kron 2:1|1 Kon 8:18
 2 Kron	2	4	aan Hom te heilig	1 Kon 8:63
 2 Kron	2	4	reukwerk van speserye aan die brand te steek	Eks 30:7
@@ -18702,7 +18702,7 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 2 Kron	3	1	Salomo het die huis van die HERE begin bou	1 Kon 6:1-14
 2 Kron	3	1	berg Moría	Gen 22:2,14
 2 Kron	3	1	Ornan	2 Sam 24:18-25
-2 Kron	3	1		1 Kron 21:18|1 Kron 22:1
+2 Kron	3	1	Ornan	1 Kron 21:18|1 Kron 22:1
 2 Kron	3	2	tweede maand	1 Kon 6:1
 2 Kron	3	3	grondplan van Salomo	1 Kron 28:11-19
 2 Kron	3	3	lengte	1 Kon 6:2-3
@@ -18742,7 +18742,7 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 2 Kron	4	16	die potte	2 Kron 4:11|Eks 27:3|Eks 38:3|Sag 14:20-21
 2 Kron	4	16	die vurke	1 Sam 2:13-14|1 Kron 28:17
 2 Kron	4	16	Huram	1 Kon 7:13-14,45
-2 Kron	4	16		2 Kron 2:13
+2 Kron	4	16	Huram	2 Kron 2:13
 2 Kron	4	17	Seréda	1 Kon 7:46
 2 Kron	4	18	gewig	1 Kon 7:47|1 Kron 22:3,14|Jer 52:20
 2 Kron	4	19	al die voorwerpe	2 Kron 36:10,18|1 Kon 7:48-50|2 Kon 24:13|2 Kon 25:13-15|Esra 1:7-11|Jer 28:3|Jer 52:18-19|Dan 5:2-3,23
@@ -19046,7 +19046,7 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 2 Kron	9	30	veertig jaar geregeer	1 Kon 11:42-43
 2 Kron	9	31	met sy vaders ontslaap	2 Sam 7:12|1 Kon 1:21|1 Kon 2:10
 2 Kron	10	1	Rehábeam	1 Kon 12:1|1 Kron 3:10|Matt 1:7
-2 Kron	10	1	na Sigem gegaan	Gen 12:6
+2 Kron	10	1	Rehábeam	Gen 12:6
 2 Kron	10	1	na Sigem gekom	Gen 37:12-13|Jos 20:7|Jos 24:1|Rig 9:1
 2 Kron	10	1	hele Israel	1 Kon 4:1|1 Kron 12:38
 2 Kron	10	2	Jeróbeam	1 Kon 11:26,28,40|1 Kon 12:2
@@ -19098,14 +19098,14 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 2 Kron	11	6	Tekóa	2 Kron 20:20|2 Sam 14:2|Neh 3:5,27|Jer 6:1|Amos 1:1
 2 Kron	11	7	Bet-Sur	Jos 15:58
 2 Kron	11	7	Sogo	Jos 15:35
-2 Kron	11	7	Adúllam	Jos 12:15|Jos 15:35|1 Sam 22:1|2 Sam 23:13|Miga 1:15
+2 Kron	11	7	Sogo	Jos 12:15|Jos 15:35|1 Sam 22:1|2 Sam 23:13|Miga 1:15
 2 Kron	11	8	Gat	1 Kron 18:1
 2 Kron	11	8	Marésa	Jos 15:44
 2 Kron	11	8	Sif	Jos 15:24|1 Sam 23:14,19|Ps 54:1-3
 2 Kron	11	9	Lagis	2 Kron 32:9|Jos 10:5,11|Jos 15:35,39
 2 Kron	11	10	Sorea	Jos 15:33
-2 Kron	11	10	Ájalon	Jos 19:41-42
-2 Kron	11	10	Hebron	Gen 23:2|Num 13:22|Jos 14:14|Jos 20:7|2 Sam 2:11
+2 Kron	11	10	Sorea	Jos 19:41-42
+2 Kron	11	10	Ájalon	Gen 23:2|Num 13:22|Jos 14:14|Jos 20:7|2 Sam 2:11
 2 Kron	11	11	vestings versterk	Jes 22:10-11
 2 Kron	11	11	bevelhebbers	2 Kron 11:23|2 Kron 17:19
 2 Kron	11	12	skilde en spiese	2 Kron 26:14-15|2 Kron 32:5|2 Sam 13:19,22
@@ -19123,7 +19123,7 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 2 Kron	11	20	Máäga	2 Kron 11:21|2 Kron 13:2
 2 Kron	11	20	Absalom	1 Kon 15:2
 2 Kron	11	20	Abía	2 Kron 12:16|1 Kon 15:1
-2 Kron	11	20		Matt 1:7
+2 Kron	11	20	Abía	Matt 1:7
 2 Kron	11	21	agttien vroue	2 Kron 11:23|Deut 17:17|Rig 8:30|2 Sam 3:2-5|2 Sam 5:13|1 Kon 11:3|1 Kron 3:1-9|Hoogl 6:8-9
 2 Kron	11	22	as hoof	Deut 21:15-17|1 Kron 5:1-2|1 Kron 29:1
 2 Kron	11	23	verstandig gehandel	2 Kron 10:8-15|Luk 16:8
@@ -19137,7 +19137,7 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 2 Kron	12	3	ontelbaar	2 Kron 14:9|Rig 6:5|Opb 9:16
 2 Kron	12	3	Líbiërs	2 Kron 16:8|Eseg 30:5|Nah 3:9
 2 Kron	12	3	Kusiete	2 Kron 14:12|2 Kron 16:8|Jes 43:3|Dan 11:43|Nah 3:9
-2 Kron	12	3		Gen 10:6-8
+2 Kron	12	3	Kusiete	Gen 10:6-8
 2 Kron	12	4	versterkte stede	2 Kron 11:5-12|Jes 36:1|Jer 5:10
 2 Kron	12	4	tot by Jerusalem gekom	2 Kon 18:17|Jes 8:8|Jes 10:11
 2 Kron	12	5	Semája	2 Kron 11:2|1 Kon 12:22
@@ -19170,7 +19170,7 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 2 Kron	12	15	gedurigdeur oorloë	1 Kon 14:30
 2 Kron	12	16	ontslaap	1 Kon 14:29-31
 2 Kron	12	16	Abía	2 Kron 13:1|1 Kon 14:31
-2 Kron	12	16		1 Kron 3:10|Matt 1:7
+2 Kron	12	16	Abía	1 Kron 3:10|Matt 1:7
 2 Kron	13	1	agttiende jaar	2 Kron 12:16|1 Kon 15:1-8
 2 Kron	13	2	Migája	2 Kron 11:20
 2 Kron	13	2	die dogter van Úriël	1 Kon 15:2
@@ -19221,7 +19221,7 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 2 Kron	13	18	gesteun het	2 Kron 16:8-9|2 Kron 20:20|2 Kon 18:5|1 Kron 5:20|Ps 22:5-6|Ps 146:5|Dan 3:28|Nah 1:7|Ef 1:12
 2 Kron	13	19	stede van hom afgeneem	Jos 10:19,39|Jos 11:12|1 Sam 31:7
 2 Kron	13	19	Efron	2 Kron 15:8|Jos 15:9
-2 Kron	13	19		Joh 11:54
+2 Kron	13	19	Efron	Joh 11:54
 2 Kron	13	20	geen krag meer behou	Ps 18:38-39
 2 Kron	13	20	die HERE	1 Sam 25:38|1 Sam 26:10|Eseg 24:16|Hand 12:23
 2 Kron	13	20	gesterf het	1 Kon 14:20|1 Kon 15:9
@@ -19322,7 +19322,7 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 2 Kron	16	4	voorraadstede	2 Kron 8:6|2 Kron 17:12|1 Kon 9:19
 2 Kron	16	6	weggedra	1 Kon 15:22
 2 Kron	16	6	Geba	Jos 18:24-26
-2 Kron	16	6		2 Kron 21:17|1 Kron 6:60|Jes 10:29|Sag 14:10
+2 Kron	16	6	Geba	2 Kron 21:17|1 Kron 6:60|Jes 10:29|Sag 14:10
 2 Kron	16	6	Mispa	Jos 15:38|Jos 18:26|1 Sam 7:6,16|1 Sam 10:17
 2 Kron	16	7	Hanáni	2 Kron 19:2|2 Kron 20:34|1 Kon 16:1
 2 Kron	16	7	op die koning van Aram gesteun	Ps 146:3-6|Jes 31:1|Jes 32:2|Jer 17:5-6|Ef 1:12-13
@@ -19349,7 +19349,7 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 2 Kron	16	14	kuns van ’n salfmenger	Eks 30:25-37|Pred 10:1
 2 Kron	16	14	wierookbrand	2 Kron 21:19|Jer 34:5
 2 Kron	17	1	Jósafat	1 Kon 15:24|1 Kon 22:41|1 Kron 11:10|Matt 1:8
-2 Kron	17	1	hom versterk	2 Kron 12:1|2 Kron 26:8|2 Kron 32:5|1 Sam 23:16|Eseg 7:27|Ef 6:10
+2 Kron	17	1	Jósafat	2 Kron 12:1|2 Kron 26:8|2 Kron 32:5|1 Sam 23:16|Eseg 7:27|Ef 6:10
 2 Kron	17	2	’n leërmag	2 Kron 11:11-12
 2 Kron	17	2	in die stede	2 Kron 15:8
 2 Kron	17	3	die HERE	2 Kron 15:2,9|Gen 39:2-3,21|Eks 3:12|Eks 4:12|Jos 1:5,9|Rig 2:18|Rig 6:12|2 Sam 5:10|1 Kron 22:18|Ps 46:8,12|Jes 8:10|Jes 41:10|Matt 1:23|Matt 18:20|Matt 28:20|2 Tim 4:22
@@ -19605,12 +19605,12 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 2 Kron	21	17	weggevoer	Job 5:3-4
 2 Kron	21	17	sy seuns	2 Kron 22:1|2 Kron 24:7
 2 Kron	21	17	Jóahas	2 Kron 22:1
-2 Kron	21	17		2 Kron 22:6
+2 Kron	21	17	Jóahas	2 Kron 22:6
 2 Kron	21	18	siekte waar geen genesing voor was nie	2 Kron 21:15|2 Kon 9:29|Hand 12:23
 2 Kron	21	19	geen wierookbrand gemaak	2 Kron 16:14|Jer 34:5
 2 Kron	21	20	sonder dat hulle hom terug verlang het	2 Kron 23:21|Spr 10:7|Jer 22:18,28
 2 Kron	22	1	die inwoners	2 Kron 23:3|2 Kron 26:1|2 Kron 33:25|2 Kron 36:1
-2 Kron	22	1	sy jongste seun	2 Kron 21:17
+2 Kron	22	1	Ahásia	2 Kron 21:17
 2 Kron	22	1	Ahásia	2 Kon 8:24-29|1 Kron 3:11
 2 Kron	22	1	gedood	2 Kron 21:16-17
 2 Kron	22	2	Twee-en-twintig jaar	2 Kon 8:26
@@ -19623,7 +19623,7 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 2 Kron	22	5	Ramot in Gílead	2 Kron 18:3,31|2 Kron 19:2|1 Kon 22:3|Dan 5:22
 2 Kron	22	6	het teruggekom	2 Kon 9:15
 2 Kron	22	6	Ahásia	2 Kron 22:1,7
-2 Kron	22	6		2 Kron 21:17
+2 Kron	22	6	Ahásia	2 Kron 21:17
 2 Kron	22	6	te besoek	2 Kon 8:29|2 Kon 10:13-14
 2 Kron	22	7	ondergang	Mal 4:3
 2 Kron	22	7	was van God	2 Kron 10:15|Deut 32:35|Rig 14:4|1 Kon 12:15|1 Kon 22:20|Ps 9:17|Jes 46:10|Hos 14:10
@@ -19796,8 +19796,8 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 2 Kron	25	22	gevlug	1 Sam 4:10|1 Kon 22:36
 2 Kron	25	23	gevang	2 Kron 33:11|2 Kron 36:6,10|Spr 16:18|Spr 29:23|Dan 4:37|Obad 1:3|Luk 14:11
 2 Kron	25	23	Jóahas	2 Kron 21:17|2 Kron 22:1
-2 Kron	25	23		2 Kron 22:6
-2 Kron	25	23		Neh 8:17|Neh 12:39
+2 Kron	25	23	Jóahas	2 Kron 22:6
+2 Kron	25	23	Jóahas	Neh 8:17|Neh 12:39
 2 Kron	25	23	Hoekpoort	2 Kron 26:9|Jer 31:38
 2 Kron	25	24	al die goud	2 Kron 12:9|2 Kon 14:14
 2 Kron	25	25	Joas	2 Kon 14:17-22
@@ -19808,9 +19808,9 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 2 Kron	25	28	stad van Dawid	2 Kon 14:20
 2 Kron	26	1	hele volk	2 Kron 22:1|2 Kron 33:25
 2 Kron	26	1	Ussía	2 Kon 14:21|2 Kon 15:1-7|1 Kron 3:12
-2 Kron	26	1		Matt 1:8-9
+2 Kron	26	1	Ussía	Matt 1:8-9
 2 Kron	26	2	Elot	2 Kron 8:17|2 Kon 14:22|2 Kon 16:6
-2 Kron	26	2	koning met sy vaders ontslaap het	2 Kron 25:23,28
+2 Kron	26	2	Elot	2 Kron 25:23,28
 2 Kron	26	3	Ussía	Jes 1:1|Jes 6:1|Hos 1:1|Amos 1:1|Sag 14:5
 2 Kron	26	3	Jególja	2 Kon 15:2-3
 2 Kron	26	4	net soos sy vader Amásia gedoen het	2 Kron 25:2
@@ -19904,15 +19904,15 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 2 Kron	28	18	Filistyne	Eseg 16:27,57
 2 Kron	28	18	Bet-Sémes	Jos 15:10|1 Sam 6:9
 2 Kron	28	18	Ájalon	2 Kron 11:10
-2 Kron	28	18	Géderot	Jos 15:41
+2 Kron	28	18	Ájalon	Jos 15:41
 2 Kron	28	18	Sogo	Jos 15:48
-2 Kron	28	18	Timna	Rig 14:1
+2 Kron	28	18	Sogo	Rig 14:1
 2 Kron	28	19	HERE het Juda verneder	Deut 28:43|1 Sam 2:7|Job 40:7|Ps 106:41-43|Spr 29:23
 2 Kron	28	19	ter wille van Agas	Hos 5:11|Miga 6:16
 2 Kron	28	19	koning van Israel	2 Kron 21:2
 2 Kron	28	19	losbandigheid in Juda bevorder	Gen 3:7,11|Eks 32:25|Opb 3:17-18|Opb 16:15
 2 Kron	28	20	Tilgat-Pilnéser	2 Kon 15:29|2 Kon 16:7-10
-2 Kron	28	20	koning van Assirië	1 Kron 5:26|Hos 5:13
+2 Kron	28	20	Tilgat-Pilnéser	1 Kron 5:26|Hos 5:13
 2 Kron	28	20	in benoudheid gebring	2 Kon 17:5|Jes 7:20|Jes 30:3,16|Jer 2:37
 2 Kron	28	21	geplunder	2 Kron 12:9|2 Kon 18:15-16|Spr 20:25
 2 Kron	28	22	in die tyd toe hulle hom in benoudheid gebring het	2 Kron 33:12|Ps 50:15|Jes 1:5|Eseg 21:13|Hos 5:15|Opb 16:9-11
@@ -19928,7 +19928,7 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 2 Kron	28	26	sy verdere geskiedenis en al sy onderneminge	2 Kron 20:34|2 Kron 27:7-9|2 Kon 16:19-20
 2 Kron	28	27	nie in die grafte van die konings van Israel gebring nie	2 Kron 21:20|2 Kron 26:23|2 Kron 33:20|1 Sam 2:30|Spr 10:7
 2 Kron	29	1	JEHISKÍA	2 Kon 18:1-3|1 Kron 3:13|Jes 1:1|Hos 1:1|Miga 1:1|Matt 1:9-10
-2 Kron	29	1	Sagaría	2 Kron 26:5|Jes 8:2
+2 Kron	29	1	JEHISKÍA	2 Kron 26:5|Jes 8:2
 2 Kron	29	3	in die eerste jaar van sy regering	2 Kron 34:3|Ps 101:3|Pred 9:10|Matt 6:33|Gal 1:16
 2 Kron	29	3	oopgemaak	2 Kron 29:7|2 Kron 28:24|2 Kon 16:14-18
 2 Kron	29	4	Oosplein	2 Kron 32:6|Neh 3:29|Jer 19:2
@@ -20221,7 +20221,7 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 2 Kron	32	33	eer bewys	2 Kron 16:14|Gen 50:10-11|Num 20:29|Deut 34:8|1 Sam 2:30|1 Sam 25:1|Spr 10:7
 2 Kron	32	33	Manasse	2 Kron 33:1-20
 2 Kron	33	1	MANASSE	2 Kron 32:33|2 Kon 21:1-18|1 Kron 3:13|Matt 1:10
-2 Kron	33	1	twaalf jaar oud	2 Kron 34:1-2|Pred 10:16|Jes 3:4,12
+2 Kron	33	1	MANASSE	2 Kron 34:1-2|Pred 10:16|Jes 3:4,12
 2 Kron	33	2	volgens die gruwels van die nasies	2 Kron 28:3|2 Kron 36:14|Lev 18:24-30|Lev 20:22-23|Deut 12:31|Deut 18:9,14|2 Kon 17:11,15|2 Kon 21:2,9|Esra 9:14|Ps 106:35-40|Eseg 11:12
 2 Kron	33	3	weer gebou	Pred 2:19|Pred 9:18
 2 Kron	33	3	Jehiskía afgebreek het	2 Kron 30:14|2 Kron 31:1|2 Kron 32:12|2 Kon 18:4|2 Kon 21:3
@@ -20330,7 +20330,7 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 2 Kron	34	19	klere geskeur	2 Kon 19:1|2 Kon 22:11,19|Jer 36:22-24|Joel 2:13
 2 Kron	34	20	Ahíkam	2 Kon 25:22|Jer 26:24|Jer 40:6,9,14
 2 Kron	34	20	Abdon	2 Kon 22:12
-2 Kron	34	20		Jer 26:22
+2 Kron	34	20	Abdon	Jer 26:22
 2 Kron	34	20	Asája	2 Kon 22:12
 2 Kron	34	21	raadpleeg	Eks 18:15|1 Sam 9:9|1 Kon 22:5-7|Jer 21:2|Eseg 14:1-11|Eseg 20:1-7
 2 Kron	34	21	oorgebly het	2 Kron 28:6|2 Kron 33:11|2 Kon 17:6-7|2 Kon 22:13|Jes 37:2-4|Jer 42:2
@@ -20433,13 +20433,13 @@ Rut	4	22	Dawid	1 Kron 2:15|Matt 1:6|Luk 3:31
 2 Kron	36	7	voorwerpe van die huis van die HERE	2 Kon 24:13|Esra 1:7-11|Jer 27:16-18|Jer 28:3|Dan 5:2-4
 2 Kron	36	8	beskrywe	2 Kon 24:5-6
 2 Kron	36	8	Jójagin	1 Kron 3:16-17
-2 Kron	36	8		Jer 22:24,28
-2 Kron	36	8		Matt 1:11-12
+2 Kron	36	8	Jójagin	Jer 22:24,28
+2 Kron	36	8	Jójagin	Matt 1:11-12
 2 Kron	36	9	Agttien jaar	2 Kon 24:8-9
 2 Kron	36	10	koning Nebukadnésar	2 Kon 24:10-17|2 Kon 25:27-30|Jer 29:2|Eseg 1:2
 2 Kron	36	10	kosbare voorwerpe	2 Kron 36:7|Jer 27:18-22|Dan 1:1-2|Dan 5:2,23
 2 Kron	36	10	Sedekía	2 Kon 24:17
-2 Kron	36	10		1 Kron 3:15-16|Jer 37:1
+2 Kron	36	10	Sedekía	1 Kron 3:15-16|Jer 37:1
 2 Kron	36	11	EEN-EN-TWINTIG jaar	2 Kon 24:18-20|Jer 52:1-3
 2 Kron	36	12	verootmoedig	2 Kron 32:26|2 Kron 33:12,19,23|Eks 10:3|Dan 5:22-23|Jak 4:10|1 Pet 5:6
 2 Kron	36	12	voor Jeremía	Jer 21:1-10|Jer 27:12-22|Jer 28:1-17|Jer 34:2-22|Jer 37:2-21|Jer 38:14-28
@@ -20504,12 +20504,12 @@ Esra	1	11	ballinge	Matt 1:11-12
 Esra	2	1	inwoners	Esra 5:8|Esra 6:2|Neh 7:6-73; Neh 8:1|Est 1:1,3,8,11|Est 8:9|Hand 23:34
 Esra	2	1	wat Nebukadnésar	2 Kon 24:14-16|2 Kon 25:11|2 Kron 36:1-23|Jer 39:1-18|Jer 52:1-34|Klaagl 1:3,5|Klaagl 4:22|Sef 2:7
 Esra	2	2	Serubbábel	Esra 1:11
-Esra	2	2		Neh 7:7|Hag 1:1,12,14|Hag 2:2,4,21|Sag 4:6-10|Matt 1:12-13
+Esra	2	2	Serubbábel	Neh 7:7|Hag 1:1,12,14|Hag 2:2,4,21|Sag 4:6-10|Matt 1:12-13
 Esra	2	2	Jésua	Esra 3:8-9|Esra 4:3|Esra 5:2|Hag 1:12,14|Hag 2:4|Sag 3:1,3,8-9
 Esra	2	2	Serája	Neh 7:7
 Esra	2	2	Rehum	Esra 4:8
 Esra	2	3	Parhos	Esra 8:3
-Esra	2	3		Esra 10:25|Neh 7:8
+Esra	2	3	Parhos	Esra 10:25|Neh 7:8
 Esra	2	4	Sefátja	Esra 8:8|Neh 7:9
 Esra	2	5	Arag	Neh 6:18|Neh 7:10
 Esra	2	6	Pahat-Moab	Esra 8:4|Esra 10:30|Neh 7:11
@@ -20537,9 +20537,9 @@ Esra	2	24	Asmáwet	Neh 7:28
 Esra	2	25	Kirjat-Arim	Jos 9:17|Neh 7:29
 Esra	2	26	Rama	Jos 18:24-25|Neh 7:30
 Esra	2	27	Migmas	1 Sam 13:5,23|Jes 10:28
-Esra	2	27		Neh 7:31
+Esra	2	27	Migmas	Neh 7:31
 Esra	2	28	Ai	Gen 12:8
-Esra	2	28		Jos 7:2|Jos 8:9,17|Neh 7:33
+Esra	2	28	Ai	Jos 7:2|Jos 8:9,17|Neh 7:33
 Esra	2	29	Nebo	Num 32:3|Deut 32:49|Neh 7:33|Jes 15:2|Jer 48:1,22
 Esra	2	31	Elam	Esra 2:7|Neh 7:34
 Esra	2	32	Harim	Esra 10:31|Neh 7:35
@@ -20552,7 +20552,7 @@ Esra	2	37	Immer	Esra 10:20|1 Kron 24:14|Neh 7:40
 Esra	2	38	Pasgur	Esra 10:22|1 Kron 9:12|Neh 7:41
 Esra	2	39	Harim	Esra 10:21|1 Kron 24:8|Neh 7:42
 Esra	2	40	Hodáwja	Esra 3:9
-Esra	2	40		Neh 7:43
+Esra	2	40	Hodáwja	Neh 7:43
 Esra	2	41	Asaf	1 Kron 6:39|1 Kron 15:17|1 Kron 25:1-2|Neh 7:44|Neh 11:17
 Esra	2	42	die poortwagters	1 Kron 26:1-19|Neh 7:45
 Esra	2	43	tempelbediendes	Esra 2:58|1 Kron 9:2|Neh 7:46-56|Neh 10:28
@@ -20589,8 +20589,8 @@ Esra	2	70	*	Esra 6:16-17|1 Kron 11:2|Neh 7:73; Neh 8:1|Neh 11:3-36
 Esra	3	1	sewende maand	Eks 23:14-17|Lev 16:29|Lev 23:24,27-44|Num 29:1-40|Neh 8:3,15
 Esra	3	1	soos een man	Rig 20:1|Neh 8:2|Sef 3:9|Hand 2:46|Hand 4:32|1 Kor 1:10
 Esra	3	2	Jésua	Hag 1:1,12,14|Hag 2:2-4|Sag 3:1,8|Sag 6:11
-Esra	3	2	Serubbábel	Esra 2:2|1 Kron 3:17,19|Hag 2:21,23|Sag 4:6-10|Matt 1:12-13|Luk 3:27
-Esra	3	2	altaar van die God van Israel gebou	Eks 20:24-25|Num 28:3-31|Deut 12:5-7|2 Kron 6:6|Ps 78:68
+Esra	3	2	Jésua	Esra 2:2|1 Kron 3:17,19|Hag 2:21,23|Sag 4:6-10|Matt 1:12-13|Luk 3:27
+Esra	3	2	Serubbábel, die seun van Seáltiël	Eks 20:24-25|Num 28:3-31|Deut 12:5-7|2 Kron 6:6|Ps 78:68
 Esra	3	3	altaar op sy grondveste	2 Kron 4:1
 Esra	3	3	skrik vir die volke	Esra 4:11-16|Esra 8:21-22|Ps 27:1-2|Ps 56:3-5
 Esra	3	3	smôrens en saans	Eks 29:38-42|Num 28:2-8
@@ -20641,7 +20641,7 @@ Esra	4	7	Aramees	2 Kon 18:26|Jes 36:11|Dan 2:4
 Esra	4	8	skrywer	Esra 4:9|2 Sam 8:17|2 Sam 20:25|2 Kon 18:18
 Esra	4	9	Dinaïete	2 Kon 17:24,30-31
 Esra	4	9	Afarsatgiete	Esra 5:6|Esra 6:6
-Esra	4	9	Afarsiete	Est 1:2|Est 2:3|Dan 8:2
+Esra	4	9	Afarsatgiete	Est 1:2|Est 2:3|Dan 8:2
 Esra	4	9	Elamiete	Gen 10:22|Jes 21:2|Jer 25:25|Jer 49:34|Eseg 32:24|Hand 2:9
 Esra	4	10	die ander volke	Esra 4:1|2 Kon 17:24-41
 Esra	4	10	Asnappar	Rom 13:7
@@ -20681,7 +20681,7 @@ Esra	5	5	nie verhinder het nie	Ps 129:2-5
 Esra	5	5	brief teruggebring	Esra 6:6-12
 Esra	5	6	Afskrif	Esra 4:11,23
 Esra	5	6	Afarsegaïete	Esra 4:9
-Esra	5	6	wes van die Eufraat	Esra 6:6
+Esra	5	6	Afarsegaïete	Esra 6:6
 Esra	5	7	alle heil	Esra 4:17|Dan 3:9|Dan 4:1|Dan 6:22|Joh 14:27|2 Thess 3:16
 Esra	5	8	provinsie Juda	Esra 2:1|Neh 7:6|Neh 11:3|Est 1:1,22
 Esra	5	8	grote God	Esra 1:2-3|Esra 6:10|Esra 7:23|Deut 10:17|Deut 32:31|Ps 145:3|Dan 2:47|Dan 3:26|Dan 4:2,34-37|Dan 6:27
@@ -20885,7 +20885,7 @@ Esra	8	32	*	Esra 7:8-9|Neh 2:11
 Esra	8	33	afgeweeg	Esra 8:26,30|1 Kron 28:14-18|2 Kor 8:20-21
 Esra	8	33	Méremot	Neh 10:5
 Esra	8	33	Uría	Neh 3:4
-Esra	8	33		Neh 8:8
+Esra	8	33	Uría	Neh 8:8
 Esra	8	33	Bínnuï	Neh 10:9
 Esra	8	35	brandoffers gebring	Lev 1:1-7|2 Kron 29:31-32|Ps 66:10-15|Ps 116:12-19|Luk 1:74-75
 Esra	8	35	twaalf bulle	Esra 6:17|Num 7:27
@@ -21006,7 +21006,7 @@ Esra	10	26	Elam	Esra 10:2|Esra 2:7,31|Esra 8:7|Neh 7:12,34
 Esra	10	27	Sattu	Esra 2:8|Neh 7:13
 Esra	10	28	Bébai	Esra 2:11|Esra 8:11|Neh 7:16
 Esra	10	29	Bani	Esra 2:10|Neh 7:15
-Esra	10	29		Neh 10:4
+Esra	10	29	Bani	Neh 10:4
 Esra	10	30	Pahat-Moab	Esra 2:6|Esra 8:4|Neh 7:11
 Esra	10	31	Harim	Esra 2:32|Neh 7:35
 Esra	10	31	Malkía	Neh 3:11
@@ -21090,7 +21090,7 @@ Neh	2	17	smaad	Neh 1:3|1 Sam 11:2|Ps 44:14|Ps 79:4,12|Ps 89:51-52|Jer 24:9|Klaag
 Neh	2	18	hande sterk gemaak	2 Sam 2:7|1 Kron 11:10|1 Kron 19:13|2 Kron 32:5|Esra 6:22|Hag 1:13-14|Ef 6:10|Fil 2:13
 Neh	2	19	Sanbállat	Neh 2:10|Neh 6:1-2
 Neh	2	19	Gesem	Neh 6:9
-Neh	2	19	bespot	Job 30:1|Ps 44:14-15|Ps 79:4|Ps 80:7|Jer 20:8|Mark 5:40|Heb 11:36
+Neh	2	19	Gesem	Job 30:1|Ps 44:14-15|Ps 79:4|Ps 80:7|Jer 20:8|Mark 5:40|Heb 11:36
 Neh	2	19	rebelleer	Neh 6:6|Esra 4:15-16|Luk 23:2|Joh 19:12|Hand 24:5
 Neh	2	20	God van die hemel	Neh 2:4|2 Kron 26:5|Ps 20:6|Ps 35:27|Ps 102:14-15|Ps 122:6|Pred 7:18
 Neh	2	20	geen deel of reg of gedagtenis	Esra 4:3|Hand 8:21
@@ -21106,7 +21106,7 @@ Neh	3	3	balke	Neh 3:6|Neh 2:8
 Neh	3	3	deure	Neh 6:1|Neh 7:1
 Neh	3	4	Méremot	Neh 3:21|Neh 10:15
 Neh	3	4	Uría	Esra 8:33
-Neh	3	4		Neh 10:7
+Neh	3	4	Uría	Neh 10:7
 Neh	3	5	Tekoïete	Neh 3:27|2 Sam 14:2|Amos 1:1
 Neh	3	5	vername manne	Rig 5:23|Jer 5:4-5|1 Kor 1:26|1 Tim 6:17-18
 Neh	3	5	nie gebuig	Jer 27:2,8,12|Jer 30:8-9|Matt 11:29|Hand 15:10
@@ -21133,10 +21133,10 @@ Neh	3	14	Bet-Hakkerem	Jer 6:1
 Neh	3	15	Fonteinpoort	Neh 2:14|Neh 12:37|2 Kron 32:30
 Neh	3	15	owerste	Neh 3:9,12,14
 Neh	3	15	Mispa	Neh 3:7|Rig 20:1,3
-Neh	3	15		Jer 40:6
+Neh	3	15	Mispa	Jer 40:6
 Neh	3	15	waterleiding	Jes 8:6
-Neh	3	15		Luk 13:4|Joh 9:7
-Neh	3	15		2 Sam 5:6-7
+Neh	3	15	waterleiding	Luk 13:4|Joh 9:7
+Neh	3	15	waterleiding	2 Sam 5:6-7
 Neh	3	16	owerste	Neh 3:9,12,14
 Neh	3	16	Bet-Sur	Jos 15:58|1 Kron 2:45|2 Kron 11:7
 Neh	3	16	Dawidsgrafte	2 Kron 16:14|Hand 2:29
@@ -21275,7 +21275,7 @@ Neh	6	4	geantwoord	Spr 14:15
 Neh	6	5	ope brief	2 Kon 18:26-28|2 Kor 2:11|2 Kor 11:13-15|Ef 6:11|2 Thess 2:10
 Neh	6	6	gerug gaan rond	Jer 9:3-6|Jer 20:10|Matt 5:11|Rom 3:8|2 Kor 6:8|1 Pet 2:12-13|1 Pet 3:16
 Neh	6	6	Gasmu	Neh 6:1-2
-Neh	6	6	rebelleer	Neh 2:19|Esra 4:12,15
+Neh	6	6	Gasmu	Neh 2:19|Esra 4:12,15
 Neh	6	6	koning word	Luk 23:2|Joh 19:13
 Neh	6	7	aangestel	Neh 6:12-13
 Neh	6	7	Koning	2 Sam 15:10-12|1 Kon 1:7,18,25,34
@@ -21329,13 +21329,13 @@ Neh	7	5	geslagslys	Neh 7:64|1 Kron 9:1-9|Esra 2:62
 Neh	7	6	die inwoners	Esra 2:1-70|Esra 5:8|Esra 6:2
 Neh	7	6	wat Nebukadnésar	2 Kon 24:14-16|2 Kon 25:11|2 Kron 36:1-23|Jer 39:1-18|Jer 52:1-34
 Neh	7	7	Serubbábel	Neh 12:1,7,10|Eseg 1:11
-Neh	7	7		Neh 2:2|Hag 1:1|Matt 1:12-13
-Neh	7	7		Esra 3:8-9|Esra 5:2|Sag 3:1-3
+Neh	7	7	Serubbábel	Neh 2:2|Hag 1:1|Matt 1:12-13
+Neh	7	7	Serubbábel	Esra 3:8-9|Esra 5:2|Sag 3:1-3
 Neh	7	7	Jésua	Esra 2:2
-Neh	7	7		Esra 2:2
+Neh	7	7	Asárja, Raämja	Esra 2:2
 Neh	7	7	Mispéret	Neh 12:3|Esra 2:2
 Neh	7	8	Parhos	Neh 10:14|Esra 2:3|Esra 8:3
-Neh	7	8		Neh 10:25
+Neh	7	8	Parhos	Neh 10:25
 Neh	7	9	Sefátja	Esra 2:4|Esra 8:8
 Neh	7	10	Arag	Neh 6:18|Esra 2:5
 Neh	7	11	Pahat-Moab	Neh 10:14|Esra 2:6
@@ -21372,7 +21372,7 @@ Neh	7	40	Immer	1 Kron 24:14|Esra 2:37
 Neh	7	41	Pasgur	1 Kron 9:12|1 Kron 24:9|Esra 2:38|Esra 10:22
 Neh	7	42	Harim	1 Kron 24:8|Esra 2:39|Esra 10:31
 Neh	7	43	Hodéwa	Esra 2:40
-Neh	7	43		Neh 3:9
+Neh	7	43	Hodéwa	Neh 3:9
 Neh	7	44	Die sangers	1 Kron 25:2|Esra 2:41
 Neh	7	45	Die poortwagters	1 Kron 26:1-32|Esra 2:42
 Neh	7	46	tempelbediendes	Lev 27:2-8|Jos 9:23-27|1 Kron 9:2
@@ -21613,7 +21613,7 @@ Neh	10	4	Mallug	Neh 12:2
 Neh	10	5	Harim	Neh 3:11
 Neh	10	5	Méremot	Neh 3:4,21|Neh 12:3
 Neh	10	6	Gínneton	Neh 12:4
-Neh	10	6	Barug	Neh 3:20
+Neh	10	6	Gínneton	Neh 3:20
 Neh	10	7	Mesúllam	Neh 3:6|Neh 8:5|Neh 11:11|Neh 12:13,25-33
 Neh	10	7	Abía	Neh 12:4
 Neh	10	7	Míjamin	Neh 12:5
@@ -21681,18 +21681,18 @@ Neh	11	3	tempelbediendes	Esra 2:43,55
 Neh	11	3	die kinders	Neh 7:57-60|Esra 2:55-58
 Neh	11	4	gewoon	1 Kron 9:3-9
 Neh	11	4	Peres	Gen 38:29|Rut 4:18
-Neh	11	4		Matt 1:3|Luk 3:33
+Neh	11	4	Peres	Matt 1:3|Luk 3:33
 Neh	11	5	Kolhóse	Neh 3:15
 Neh	11	5	Selaniet	Gen 38:5
-Neh	11	5		Num 26:20
-Neh	11	5		1 Kron 4:21|1 Kron 9:5
+Neh	11	5	Selaniet	Num 26:20
+Neh	11	5	Selaniet	1 Kron 4:21|1 Kron 9:5
 Neh	11	7	die kinders	1 Kron 9:7-9
 Neh	11	9	Juda	1 Kron 9:7
 Neh	11	10	Jedája	Neh 7:39|Neh 12:19|1 Kron 9:10
-Neh	11	10		Esra 2:36|Esra 8:16
+Neh	11	10	Jójarib	Esra 2:36|Esra 8:16
 Neh	11	10	Jójarib	Neh 12:6
 Neh	11	11	Serája	1 Kron 6:7-14|1 Kron 9:11
-Neh	11	11		Esra 7:1-5
+Neh	11	11	Serája	Esra 7:1-5
 Neh	11	11	die vors	Num 3:32|1 Kron 9:1|2 Kron 19:11|2 Kron 31:13|Hand 5:24
 Neh	11	12	Adája	1 Kron 9:12-13
 Neh	11	15	Semája	1 Kron 9:14,19
@@ -21700,7 +21700,7 @@ Neh	11	16	Sábbetai	Neh 8:8
 Neh	11	16	was oor	1 Kron 26:20
 Neh	11	16	buitewerk	Hand 6:2-3
 Neh	11	17	Sabdi	Neh 10:12|1 Kron 9:15
-Neh	11	17		Neh 12:8,31|1 Kron 16:4,41|1 Kron 25:1-6
+Neh	11	17	Sabdi	Neh 12:8,31|1 Kron 16:4,41|1 Kron 25:1-6
 Neh	11	17	lofsang	Fil 4:6|1 Thess 5:17-18
 Neh	11	17	Bakbúkja	Neh 12:9,25
 Neh	11	18	die heilige	Neh 11:1|1 Kon 11:13|Dan 9:24|Matt 24:15|Matt 27:53|Opb 11:2|Opb 21:2
@@ -21717,37 +21717,37 @@ Neh	11	22	vir die werk	Neh 11:11,16|1 Kron 9:16-32
 Neh	11	23	koning	1 Kron 9:33|Esra 6:8-9|Esra 7:20-24
 Neh	11	24	Mesesábeël	Neh 10:21
 Neh	11	24	Serag	Gen 38:30
-Neh	11	24		Num 26:20|Matt 1:3
-Neh	11	24		1 Kron 18:17|1 Kron 23:28
+Neh	11	24	Serag	Num 26:20|Matt 1:3
+Neh	11	24	Serag	1 Kron 18:17|1 Kron 23:28
 Neh	11	25	Kirjat-Arba	Jos 14:15
 Neh	11	25	Dibon	Jos 15:22
-Neh	11	25		Jos 15:21
+Neh	11	25	Dibon	Jos 15:21
 Neh	11	26	Moláda	Jos 15:26|Jos 19:2
 Neh	11	26	Bet-Pelet	Jos 15:27
 Neh	11	27	Hasar-Sual	Jos 15:28|Jos 19:3
 Neh	11	27	Berséba	Gen 21:31|Gen 26:33|Rig 20:1
 Neh	11	28	Siklag	Jos 15:31|1 Sam 27:6
 Neh	11	29	En-Rimmon	Jos 15:32
-Neh	11	29		Jos 15:33
+Neh	11	29	En-Rimmon	Jos 15:33
 Neh	11	29	Sorea	Jos 19:41|Rig 13:25
-Neh	11	29		Jos 12:11|Jos 15:35
+Neh	11	29	Sorea	Jos 12:11|Jos 15:35
 Neh	11	30	Sanóag	Neh 3:13|Jos 15:34
 Neh	11	30	Adúllam	Jos 12:15|Miga 1:15
 Neh	11	30	Lagis	Jos 10:3|Jos 15:39|Jes 37:8
 Neh	11	30	Aséka	Jos 15:35
 Neh	11	30	dal	Jos 15:8|Jos 18:16|2 Kon 23:10|Jer 7:31-32|Jer 19:2,6|Jer 32:35
 Neh	11	31	van Geba af	Neh 7:30
-Neh	11	31		Jos 18:24
+Neh	11	31	van Geba af	Jos 18:24
 Neh	11	31	Migmas	Neh 7:31
-Neh	11	31		1 Sam 13:11,23|Jes 10:28
+Neh	11	31	Migmas	1 Sam 13:11,23|Jes 10:28
 Neh	11	31	Aja	Neh 7:32
-Neh	11	31		Gen 12:8
-Neh	11	31		Jos 8:9
-Neh	11	31		Gen 28:19|Jos 18:13
+Neh	11	31	Aja	Gen 12:8
+Neh	11	31	Aja	Jos 8:9
+Neh	11	31	Aja	Gen 28:19|Jos 18:13
 Neh	11	32	Ánatot	Neh 7:27|Jos 21:18|Jes 10:30|Jer 1:1
 Neh	11	32	Nob	1 Sam 21:1|1 Sam 22:19|Jes 10:32
 Neh	11	33	Rama	Jos 18:25|1 Sam 7:17|Matt 2:18
-Neh	11	33		2 Sam 4:3
+Neh	11	33	Rama	2 Sam 4:3
 Neh	11	34	Sebóim	1 Sam 13:18
 Neh	11	35	Lod	Neh 7:37|1 Kron 8:12
 Neh	11	35	Handwerkersdal	1 Kron 4:14
@@ -21756,7 +21756,7 @@ Neh	11	36	afdelings	Gen 49:7
 Neh	12	1	die priesters	Neh 7:7|Esra 2:1-2
 Neh	12	1	Serubbábel	1 Kron 3:17-19|Esra 3:8|Esra 4:2|Esra 5:2|Hag 1:1,12,14|Hag 2:2,21-23|Sag 4:6-10|Matt 1:12-13
 Neh	12	1	Jésua	Neh 12:10|Sag 3:1-9|Sag 6:11
-Neh	12	1		Neh 12:12-21|Neh 10:2-8|Esra 2:2
+Neh	12	1	Jésua	Neh 12:12-21|Neh 10:2-8|Esra 2:2
 Neh	12	4	Gínnetoi	Luk 1:5
 Neh	12	6	Jójarib	Neh 11:10|1 Kron 9:10
 Neh	12	7	Sallu	1 Kron 24:18
@@ -21959,8 +21959,8 @@ Est	2	5	vesting Susan	Est 2:3|Est 1:2|Est 5:1
 Est	2	5	’n Joodse man	Est 3:2-6|Est 10:3
 Est	2	5	seun van Símeï	1 Sam 9:1|2 Sam 16:5
 Est	2	6	Jegónja	2 Kon 24:6,14-15|2 Kron 36:9-10,20
-Est	2	6		Jer 22:24,28
-Est	2	6		Jer 24:1
+Est	2	6	Jegónja	Jer 22:24,28
+Est	2	6	Jegónja	Jer 24:1
 Est	2	7	opvoeder	Ef 6:4
 Est	2	7	Hadássa	Dan 1:6-7
 Est	2	7	sy oom	Est 2:15|Jer 32:7-12
@@ -22134,7 +22134,7 @@ Est	7	7	gesien dat die onheil	1 Sam 20:7,9|1 Sam 25:17|Ps 112:10|Spr 19:12|Dan 3
 Est	7	8	rusbank	Est 1:6|Jes 49:23
 Est	7	8	gesig van Haman bedek	Est 6:12|Job 9:24|Jes 22:17
 Est	7	9	Harbóna	Est 1:10
-Est	7	9	hofdienaars	Est 6:14|2 Kon 9:32
+Est	7	9	Harbóna	Est 6:14|2 Kon 9:32
 Est	7	9	galg	Est 5:14|Job 27:20-23|Ps 7:16-17|Ps 35:8|Ps 141:10|Spr 11:5-6
 Est	7	9	ten voordele van die koning gespreek	Est 2:21-23|Est 6:2
 Est	7	9	Hang hom daaraan op	Est 9:25|1 Sam 17:51|Ps 7:16-17|Ps 9:16-17|Ps 35:8|Ps 37:35-36|Ps 73:19|Spr 11:5-6|Dan 6:8,25
@@ -22233,7 +22233,7 @@ Est	10	3	tweede in rang	Gen 41:44|1 Sam 23:17|2 Kron 28:7|Dan 5:16,29
 Est	10	3	liefling	Est 3:2|Rom 14:18
 Est	10	3	heil van sy volk gesoek	Neh 2:10|Ps 122:6-9|Rom 9:2-3|Rom 10:1
 Job	1	1	Us	Gen 10:23|Gen 22:20-21
-Job	1	1		Gen 36:28|1 Kron 1:17,42|Jer 25:20|Klaagl 4:21
+Job	1	1	Us	Gen 36:28|1 Kron 1:17,42|Jer 25:20|Klaagl 4:21
 Job	1	1	Job	Eseg 14:14,20|Jak 5:11
 Job	1	1	vroom	Job 1:8|Job 2:3|Job 23:11-12|Job 31:1-40|Gen 6:9|Gen 17:1|2 Kon 20:3|2 Kron 31:20-21|Luk 1:6
 Job	1	1	godvresend	Gen 22:12|Spr 8:13|Spr 16:6|1 Pet 3:11
@@ -29068,7 +29068,7 @@ Ps	120	4	Skerp pyle	Ps 57:5|Ps 59:8|Spr 11:9,12,18|Spr 16:27|Spr 18:8,21|Jak 3:5
 Ps	120	4	pyle	Ps 7:14|Ps 52:7|Ps 140:10,12|Deut 32:23-24|Spr 12:22|Spr 19:5,9|Opb 21:8
 Ps	120	5	Wee my	Jer 9:2-3,6|Jer 15:10|Miga 7:1-2|2 Pet 2:7-8|Opb 2:13
 Ps	120	5	Meseg	Gen 10:2|Eseg 27:13
-Ps	120	5	Kedar	Gen 25:13|1 Sam 25:1|Hoogl 1:5|Jes 60:6-7|Jer 49:28-29
+Ps	120	5	Meseg	Gen 25:13|1 Sam 25:1|Hoogl 1:5|Jes 60:6-7|Jer 49:28-29
 Ps	120	6	siel	Ps 57:5|1 Sam 20:30-33|Eseg 2:6|Matt 10:16,36|Tit 3:3
 Ps	120	7	vredeliewend	Ps 34:15|Ps 35:20|Ps 55:21|2 Sam 20:19|Matt 5:9|Rom 12:18|Ef 2:14-17|Heb 12:14
 Ps	120	7	as ek spreek	1 Sam 24:10-12|1 Sam 26:2-4
@@ -33410,7 +33410,7 @@ Jes	28	19	net verskrikking wees	Jes 33:7|Jes 36:22|Jes 37:3|1 Sam 3:11|2 Kon 21:
 Jes	28	20	bed sal te kort wees	Jes 57:12-13|Jes 59:5-6|Jes 64:6|Jes 66:3-6|Jer 7:8-10|Rom 9:30-32|1 Kor 1:18-31
 Jes	28	21	berg Pérasim	2 Sam 5:20|1 Kron 14:11
 Jes	28	21	dal by Gíbeon	Jos 10:10,12|2 Sam 5:25
-Jes	28	21		1 Kron 14:16
+Jes	28	21	Gíbeon	1 Kron 14:16
 Jes	28	21	vreemd is sy werk	Jes 28:19|Deut 29:21-24|Jer 30:14|Klaagl 2:15|Klaagl 3:33|Eseg 33:21|Luk 19:41-44
 Jes	28	22	nou nie soos spotters	Jes 28:15|2 Kron 30:10|2 Kron 36:16|Jer 15:17|Jer 20:7|Matt 27:39,44|Hand 13:40-41|Hand 17:32
 Jes	28	22	bande nie vaster word nie	2 Kron 33:11|Ps 107:16|Jer 39:7|Klaagl 1:14|Opb 22:18-19
@@ -33491,7 +33491,7 @@ Jes	30	3	smaadheid	Jes 45:16-17|Jer 17:5-6|Rom 5:5|Rom 10:11
 Jes	30	4	vorste	Jes 57:9|2 Kon 17:4|Hos 7:11-12,16
 Jes	30	4	Soan	Jes 19:11|Num 13:22|Eseg 30:14
 Jes	30	4	Hanes	Jer 43:7
-Jes	30	4		Eseg 30:18
+Jes	30	4	Hanes	Eseg 30:18
 Jes	30	5	*	Jes 30:16|Jes 20:5-6|Jes 31:1-3|Jer 2:36
 Jes	30	6	Godspraak	Jes 46:1-2|Jes 57:9|Hos 8:9-10|Hos 12:2
 Jes	30	6	diere	1 Kon 10:2|Matt 12:42
@@ -33842,7 +33842,7 @@ Jes	37	12	Eden	Gen 2:8|Eseg 27:23|Eseg 28:13|Amos 1:5
 Jes	37	12	Telássar	2 Kon 19:12
 Jes	37	13	Hamat	Jes 10:9|Jes 36:19|Jer 49:23
 Jes	37	13	Iwa	2 Kon 17:24,30-31
-Jes	37	13		2 Kon 18:34|2 Kon 19:13
+Jes	37	13	Iwa	2 Kon 18:34|2 Kon 19:13
 Jes	37	14	ontvang	2 Kon 19:14
 Jes	37	14	opgegaan na die huis van die HERE	Jes 37:1|1 Kon 8:28-30,38|1 Kon 9:3|2 Kron 6:20-42|Ps 27:5|Ps 62:1-4|Ps 74:10|Ps 76:1-4|Ps 123:1-4|Ps 143:6|Joel 2:17-20
 Jes	37	15	*	1 Sam 7:8-9|2 Sam 7:18-29|2 Kon 19:15-19|2 Kron 14:11|2 Kron 20:6-12|Dan 9:3-4|Fil 4:6-7|Jak 5:13
@@ -36675,8 +36675,8 @@ Jer	22	23	vasgenestel	Jer 21:13|Jer 48:28|Jer 49:16|Num 24:21|Amos 9:2|Obad 1:4|
 Jer	22	23	hoe sal jy sug	Jer 3:21|Jer 4:31|Jer 6:24|Jer 30:5-6|Jer 50:4-5|Hos 5:15|Hos 6:1|Hos 7:14
 Jer	22	23	weë oor jou kom	Jer 4:30-31
 Jer	22	24	Gonja	Jer 22:28|Jer 37:1|2 Kon 24:6-8
-Jer	22	24	seun van Jójakim	1 Kron 3:16
-Jer	22	24	koning van Juda	Matt 1:11-12
+Jer	22	24	Gonja	1 Kron 3:16
+Jer	22	24	Gonja	Matt 1:11-12
 Jer	22	24	seëlring	Jer 22:6|Hoogl 8:6|Hag 2:23
 Jer	22	25	Ek sal jou gee in die hand	Jer 22:28|Jer 21:7|Jer 34:20-21|Jer 38:16|2 Kon 24:15-16
 Jer	22	25	hulle vir wie jy bang is	Spr 10:24
@@ -36843,7 +36843,7 @@ Jer	25	23	hare wegskeer	Jer 9:26|Jer 49:32
 Jer	25	24	Arabië	1 Kon 10:15|2 Kron 9:14|Jes 21:13|Eseg 27:21
 Jer	25	24	gemengde bevolking	Jer 25:20|Jer 49:28-33|Jer 50:37|Gen 25:2-4,12-16|Gen 37:25-28|Eseg 30:5
 Jer	25	25	Simri	Gen 25:2
-Jer	25	25	Elam	Jer 49:34-39|Gen 10:22|Gen 14:1|Jes 11:11|Jes 22:6|Eseg 32:24|Dan 8:2
+Jer	25	25	Simri	Jer 49:34-39|Gen 10:22|Gen 14:1|Jes 11:11|Jes 22:6|Eseg 32:24|Dan 8:2
 Jer	25	25	Médië	Jer 51:11,28|Jes 13:17|Dan 5:28
 Jer	25	26	konings van die Noorde	Jer 25:9|Jer 50:9|Eseg 32:30
 Jer	25	26	Sesag	Jer 51:41
@@ -37509,8 +37509,8 @@ Jer	36	32	geskrywe	Jer 36:4,18|Eks 4:15-16|Rom 16:22
 Jer	36	32	toegevoeg	Lev 26:18,21,24,28|Dan 3:19|Opb 22:18
 Jer	37	1	Sedekía	2 Kon 24:17|1 Kron 3:15|2 Kron 36:10
 Jer	37	1	Gonja	Jer 22:24,28|Jer 24:1
-Jer	37	1	seun van Jójakim	Jer 52:31|2 Kon 24:12|1 Kron 3:16|2 Kron 36:9
-Jer	37	1		Eseg 17:12-21
+Jer	37	1	Gonja	Jer 52:31|2 Kon 24:12|1 Kron 3:16|2 Kron 36:9
+Jer	37	1	Gonja	Eseg 17:12-21
 Jer	37	2	nie geluister	2 Kon 24:19-20|2 Kron 36:12-16|Spr 29:12|Eseg 21:25|1 Thess 4:8
 Jer	37	2	profeet	Eks 4:13|Lev 8:36|2 Sam 10:2|2 Sam 12:25|1 Kon 14:18|1 Kon 16:7|Spr 26:6|Hos 12:11
 Jer	37	3	Sefánja	Jer 21:1-2|Jer 29:21,25|Jer 52:24
@@ -37754,7 +37754,7 @@ Jer	42	22	in die plek	Hos 9:6
 Jer	43	1	geëindig het	Jer 26:8|Jer 42:22|Jer 51:63
 Jer	43	1	al die woorde	Jer 1:7,17|Jer 26:2|Jer 42:3-5|Eks 24:3|1 Sam 8:10|Matt 28:20|Hand 5:20|Hand 20:27
 Jer	43	2	Asárja	Jer 40:8|Jer 43:1
-Jer	43	2	Jóhanan	Jer 40:13-16|Jer 41:16
+Jer	43	2	Asárja	Jer 40:13-16|Jer 41:16
 Jer	43	2	vermetele manne	Jer 13:15|Eks 5:2|Eks 9:17|Ps 10:4-5|Ps 12:4|Ps 119:21|Ps 123:4|Spr 6:17|Spr 8:13|Spr 16:5,18-19|Spr 30:9|Hab 2:4-5|Jes 9:8-9|Jak 4:6|1 Pet 5:5
 Jer	43	2	U spreek onwaarheid	Jer 5:12-13|2 Kron 36:13|Jes 7:9
 Jer	43	3	Barug	Jer 43:6|Jer 36:4,10,26|Jer 45:1-3
@@ -37767,8 +37767,8 @@ Jer	43	6	al die mense	Jer 39:10|Jer 40:7
 Jer	43	6	Jeremia	Pred 9:1-2|Klaagl 3:1|Joh 21:18
 Jer	43	7	het na Egipteland getrek	2 Kron 25:16
 Jer	43	7	Tagpánhes	Jer 2:16
-Jer	43	7		Jer 44:1|Jer 46:14|Jes 30:4
-Jer	43	7		Eseg 30:18
+Jer	43	7	Tagpánhes	Jer 44:1|Jer 46:14|Jes 30:4
+Jer	43	7	Tagpánhes	Eseg 30:18
 Jer	43	8	*	Ps 139:7|2 Tim 2:9
 Jer	43	9	groot klippe	Jer 13:1-11|Jer 18:2-12|Jer 19:1-15|Jer 51:63-64|1 Kon 11:29-31|Jes 20:1-4|Eseg 4:1-17|Eseg 5:1-17|Eseg 12:3-16|Hos 12:11|Hand 21:11|Opb 18:21
 Jer	43	9	in die vierkant	Eks 1:14|2 Sam 12:31|Nah 3:14
@@ -37784,7 +37784,7 @@ Jer	43	13	klippilare	Jes 19:18
 Jer	44	1	aan	Jer 42:15-18|Jer 43:5-7
 Jer	44	1	Migdol	Jer 46:14|Eks 14:2|Eseg 29:10
 Jer	44	1	Tagpánhes	Jer 43:7|Eseg 30:18
-Jer	44	1	Nof	Jer 2:16|Jer 46:14,19|Jes 19:13|Eseg 30:16
+Jer	44	1	Tagpánhes	Jer 2:16|Jer 46:14,19|Jes 19:13|Eseg 30:16
 Jer	44	1	Patros	Gen 10:14
 Jer	44	1	Patros	Jes 11:11|Eseg 29:14|Eseg 30:14
 Jer	44	2	Julle het self gesien	Jer 39:1-8|Eks 19:4|Deut 29:2|Jos 23:3|Sag 1:6
@@ -37959,8 +37959,8 @@ Jer	47	4	wat kan help	Job 9:13|Jes 20:6|Jes 31:8|Eseg 30:8
 Jer	47	4	oorblyfsel	Eseg 25:16|Amos 1:8|Amos 9:7
 Jer	47	4	eiland	Jos 22:30|Jes 20:6
 Jer	47	4	Kaftor	Gen 10:13-14
-Jer	47	4		Deut 2:23|1 Kron 1:12
-Jer	47	4		Amos 9:7
+Jer	47	4	Kaftor	Deut 2:23|1 Kron 1:12
+Jer	47	4	Kaftor	Amos 9:7
 Jer	47	5	Kaal plek	Jer 48:37|Jes 15:2|Eseg 7:18|Miga 1:16
 Jer	47	5	Gasa	Jer 47:1|Amos 1:6-8|Sef 2:4-7|Sag 9:5-7
 Jer	47	5	oorblyfsel	Jer 47:4|Jer 25:20|Eseg 25:16
@@ -38020,18 +38020,18 @@ Jer	48	20	beskaamd	Jer 48:1-5|Jes 15:1-5,8|Jes 16:7-11
 Jer	48	20	Arnon	Num 21:13-14,26-28|Deut 2:36|Jos 13:9|Rig 11:18|Jes 16:2
 Jer	48	21	gelykte	Jer 48:8|Eseg 25:9|Sef 2:9
 Jer	48	21	Jahas	Jos 13:18
-Jer	48	21		Jos 21:36-37|Jes 15:4
+Jer	48	21	Jahas	Jos 21:36-37|Jes 15:4
 Jer	48	22	Dibon	Jer 48:1,18|Num 32:34
 Jer	48	22	Bet-Diblatáim	Num 33:46
-Jer	48	22		Eseg 6:14
+Jer	48	22	Bet-Diblatáim	Eseg 6:14
 Jer	48	23	Kirjatáim	Jer 48:1|Gen 14:5
-Jer	48	23		Jos 13:19
-Jer	48	23		Num 32:38
+Jer	48	23	Kirjatáim	Jos 13:19
+Jer	48	23	Kirjatáim	Num 32:38
 Jer	48	23	Bet-Meon	Jos 13:17
 Jer	48	24	Kérijot	Jer 48:41|Amos 2:2
 Jer	48	24	Bosra	Deut 4:43
-Jer	48	24		Jos 21:36
-Jer	48	24		Sef 2:8-10
+Jer	48	24	Bosra	Jos 21:36
+Jer	48	24	Bosra	Sef 2:8-10
 Jer	48	25	horing	Ps 75:11|Klaagl 2:3|Dan 7:8|Dan 8:7-9,21|Sag 1:19-21
 Jer	48	25	arm	Num 32:37|Job 22:9|Ps 10:15|Ps 37:17|Eseg 30:21-25
 Jer	48	26	dronk	Jer 13:13-14|Jer 25:15-17,27-29|Jer 51:7,39,57|Ps 60:5|Ps 75:9|Jes 29:9|Jes 51:17|Jes 63:6|Klaagl 3:15|Klaagl 4:21|Eseg 23:31-34|Nah 3:11|Opb 16:19
@@ -38048,7 +38048,7 @@ Jer	48	30	ken	Jes 16:6|Jes 37:28-29
 Jer	48	30	grootpratery	Jer 50:36|Job 9:12-13|Ps 33:10|Spr 21:30
 Jer	48	31	huil	Jes 15:5|Jes 16:7-11
 Jer	48	31	Kir-Heres	Jer 48:36|2 Kon 3:25
-Jer	48	31		Jes 16:7
+Jer	48	31	Kir-Heres	Jes 16:7
 Jer	48	32	wingerdstok	Num 32:38
 Jer	48	32	Sibma	Jos 13:19|Jes 16:8-9
 Jer	48	32	geween van Jaéser	Num 21:32
@@ -38060,8 +38060,8 @@ Jer	48	34	geskreeu	Jer 48:2|Jes 15:4-6
 Jer	48	34	Eleále	Num 32:37
 Jer	48	34	Jahas	Jer 48:3,5|Deut 34:3|Jes 15:5
 Jer	48	34	Nimrim	Num 32:3
-Jer	48	34		Num 32:36
-Jer	48	34		Jes 15:6
+Jer	48	34	Nimrim	Num 32:36
+Jer	48	34	Nimrim	Jes 15:6
 Jer	48	35	offer	Jer 48:7|Num 22:40-41|Num 28:14,28-30|Jes 15:2|Jes 16:12
 Jer	48	36	my hart	Jer 4:19|Jes 15:5|Jes 16:11|Jes 63:15
 Jer	48	36	oorwins	Jer 17:11|Spr 11:4|Spr 13:22|Spr 18:11|Pred 5:12-13|Jes 15:7|Luk 12:20-21|Jak 5:2-3
@@ -38098,7 +38098,7 @@ Jer	49	3	Huil	Jer 48:20|Jer 51:8|Jes 13:6|Jes 14:31|Jes 15:2|Jes 16:7|Jes 23:1,6
 Jer	49	3	Omgord	Jer 4:8|Jer 6:26|Jer 48:37|Jes 32:11-12
 Jer	49	3	swerf rond	Job 30:3-7|Jes 15:2
 Jer	49	3	Milkom	Jer 49:1|1 Kon 11:5,33|2 Kon 23:13
-Jer	49	3		Sef 1:5
+Jer	49	3	Milkom	Sef 1:5
 Jer	49	3	in ballingskap gaan	Jer 46:25|Jer 48:7|Amos 1:15
 Jer	49	4	roem	Jer 9:23|Jes 28:1-4|Jes 47:7-8|Opb 18:7
 Jer	49	4	afkerige	Jer 3:14|Jer 7:24|Hos 4:16
@@ -38388,7 +38388,7 @@ Jer	51	27	Hef ’n banier op	Jer 51:12|Jer 6:1|Jer 50:2,41|Jes 13:2-5|Jes 18:3|A
 Jer	51	27	heilig	Jer 25:14
 Jer	51	27	Árarat	Gen 8:4
 Jer	51	27	Askenas	Gen 10:3
-Jer	51	27		1 Kron 1:6
+Jer	51	27	Askenas	1 Kron 1:6
 Jer	51	27	laat perde optrek	Jer 51:14|Jer 46:23|Jer 50:41-42|Rig 6:5|Joel 2:2-3|Nah 3:15-17|Opb 9:7-11
 Jer	51	28	konings	Jer 51:11|Jer 25:25|Gen 10:2|1 Kron 1:5
 Jer	51	28	Médië	Est 1:3|Est 10:2|Jes 13:17|Jes 21:2|Dan 5:28-30|Dan 6:9|Dan 8:3-4,20|Dan 9:1
@@ -39120,7 +39120,7 @@ Eseg	6	13	verslaan is, onder hulle drekgode lê	Eseg 6:4-7|Jes 37:20,36-38
 Eseg	6	13	op elke hoë heuwel	Eseg 20:28|1 Kon 14:23|2 Kon 16:4|Jes 1:29|Jes 57:5-7|Jes 65:3-4|Jes 66:17|Jer 2:20|Jer 3:6|Hos 4:13
 Eseg	6	14	my hand teen hulle uitstrek	Eseg 16:27|Eseg 20:33-34|Jes 5:25|Jes 9:11,16,20|Jes 10:4|Jes 26:11
 Eseg	6	14	Ribla	Num 33:46
-Eseg	6	14		Jer 48:22
+Eseg	6	14	Ribla	Jer 48:22
 Eseg	7	1	tot my	Eseg 12:22|Eseg 21:2|Eseg 40:2|2 Kron 34:7
 Eseg	7	1		Eseg 7:3,5-6|Eseg 11:13|Gen 6:13|Deut 32:20|Jer 5:31|Jer 51:13|Klaagl 1:9|Klaagl 4:18|Amos 8:2,10|Matt 24:6,13-14|1 Pet 4:7
 Eseg	7	3	Ek sal	Eseg 7:8-9|Eseg 5:13|Eseg 6:3-7,12-13
@@ -39923,7 +39923,7 @@ Eseg	21	17	hand teen my hand slaan	Eseg 21:14|Eseg 22:13|Num 24:10
 Eseg	21	17	grimmigheid tot rus bring	Eseg 5:13|Eseg 16:42|Deut 28:63|Jes 1:24|Sag 6:8
 Eseg	21	19	*	Eseg 4:1-3|Eseg 5:1-17|Jer 1:10
 Eseg	21	20	Rabba, van die kinders van Ammon	Eseg 25:5|Deut 3:11|2 Sam 12:26|Jer 49:2|Amos 1:14
-Eseg	21	20	versterkte stad Jerusalem	2 Sam 5:9|2 Kron 26:9|2 Kron 32:5|2 Kron 33:14|Ps 48:13-14|Ps 125:1-2|Jes 22:10|Klaagl 4:12
+Eseg	21	20	Rabba, van die kinders van Ammon	2 Sam 5:9|2 Kron 26:9|2 Kron 32:5|2 Kron 33:14|Ps 48:13-14|Ps 125:1-2|Jes 22:10|Klaagl 4:12
 Eseg	21	21	koning van Babel gaan staan waar die paaie uitmekaarloop	Spr 16:33|Spr 21:1
 Eseg	21	21	waarsêery	Num 23:28|Deut 18:10|1 Sam 15:23|Spr 16:10|Hand 16:16
 Eseg	21	21	huisgode	Gen 31:19,30|Rig 17:5|Rig 18:14,18,20,24|2 Kon 23:24|Hos 3:4|Hos 4:12|Sag 10:2
@@ -40187,7 +40187,7 @@ Eseg	25	3	ha, ha! geroep	Eseg 25:6,8|Eseg 26:2-21|Eseg 35:10-15|Eseg 36:2|Ps 70:
 Eseg	25	4	kinders van die Ooste	Gen 29:1|Num 23:7|Jes 41:2
 Eseg	25	4	vrugte eet	Lev 26:16|Deut 28:33,51|Rig 6:3-6|Jes 1:7|Jes 32:8-9|Jes 65:22
 Eseg	25	5	Rabba	Eseg 21:20
-Eseg	25	5		2 Sam 12:26
+Eseg	25	5	Rabba	2 Sam 12:26
 Eseg	25	5	weiveld maak	Jes 17:2|Jes 32:14|Sef 2:14-15
 Eseg	25	5	julle sal weet	Eseg 25:8|Eseg 24:24|Eseg 26:6|Eseg 30:8|Eseg 35:9|Eseg 38:23|Ps 83:19|Jes 37:20
 Eseg	25	6	hand geklap	Job 27:23|Job 34:37|Jer 48:27|Klaagl 2:15|Nah 3:19|Sef 2:15
@@ -40217,7 +40217,7 @@ Eseg	25	15	wraaksugtig gehandel	2 Kron 28:18|Ps 83:8|Jes 9:11
 Eseg	25	15	om te verwoes	Rig 14:1-16|1 Sam 4:1-6|1 Sam 13:1-14|1 Sam 17:1-58|1 Sam 21:1-15|2 Sam 8:1-18|1 Kron 7:21
 Eseg	25	16	Ek strek my hand	Eseg 25:7,13
 Eseg	25	16	Kretiërs	1 Sam 30:14|2 Sam 15:18|Sef 2:4-15
-Eseg	25	16	oorblyfsel van die seekus	Jer 47:4
+Eseg	25	16	Kretiërs	Jer 47:4
 Eseg	25	17	gedugte wraak	Eseg 25:11|Eseg 5:15
 Eseg	25	17	hulle sal weet	Eseg 25:5,11,14|Eseg 6:7|Ps 9:17
 Eseg	26	1	in die elfde jaar, op die eerste van die maand	Eseg 1:2|Eseg 8:1|Eseg 20:1|Jer 39:2
@@ -40277,7 +40277,7 @@ Eseg	27	3	handel drywe	Eseg 27:12-36|Jes 23:3,8,11|Opb 18:3,11-15
 Eseg	27	3	Ek is	Eseg 27:4,10-11|Eseg 28:12-17|Ps 50:2|Jes 23:9
 Eseg	27	4	hart van die seë	Eseg 26:5
 Eseg	27	5	Senir	Deut 3:9|Hoogl 4:8
-Eseg	27	5	Líbanon	1 Kon 5:1,6|Ps 29:5|Ps 92:13|Ps 104:16|Jes 14:8
+Eseg	27	5	Senir	1 Kon 5:1,6|Ps 29:5|Ps 92:13|Ps 104:16|Jes 14:8
 Eseg	27	6	eikebome	Jes 2:13|Sag 11:2
 Eseg	27	6	kuslande	Gen 10:4
 Eseg	27	6	Kittiërs	Num 24:24|Jer 2:10
@@ -40301,7 +40301,7 @@ Eseg	27	14	Togarma	Eseg 38:6|Gen 10:3|1 Kron 1:6
 Eseg	27	15	Dedan	Eseg 27:20|Gen 10:7|Gen 25:3|1 Kron 1:9,32|Jer 25:23|Jer 49:8
 Eseg	27	15	olifantstande	1 Kon 10:22|Opb 18:12
 Eseg	27	16	Aram	Gen 10:22
-Eseg	27	16		Gen 28:5|Rig 10:6|2 Sam 8:5|2 Sam 10:6|2 Sam 15:8|Jes 7:2
+Eseg	27	16	Aram	Gen 28:5|Rig 10:6|2 Sam 8:5|2 Sam 10:6|2 Sam 15:8|Jes 7:2
 Eseg	27	17	koring	Deut 8:8|Deut 32:14|1 Kon 5:9|2 Kron 2:10|Esra 3:7|Hand 12:20
 Eseg	27	17	Minnit	Rig 11:33
 Eseg	27	17	balsem	Gen 43:11|Jer 8:22
@@ -40314,10 +40314,10 @@ Eseg	27	21	Kedar	Gen 25:13|1 Kron 1:29|Hoogl 1:5|Jes 21:16|Jes 60:7
 Eseg	27	21	lammers	2 Kron 17:11|Jes 60:7
 Eseg	27	22	Skeba	Gen 10:7|1 Kon 10:1-13|1 Kron 1:9|2 Kron 9:1-12|Ps 72:10,15|Jes 60:6
 Eseg	27	23	Haran	Gen 11:31-32|Gen 12:4|2 Kon 19:12|Jes 37:12|Hand 7:4
-Eseg	27	23		Gen 10:10,22
+Eseg	27	23	Haran	Gen 10:10,22
 Eseg	27	23	Kanne	Jes 10:9
-Eseg	27	23		Amos 6:2
-Eseg	27	23	Eden	Gen 2:8|Amos 1:5
+Eseg	27	23	Kanne	Amos 6:2
+Eseg	27	23	Kanne	Gen 2:8|Amos 1:5
 Eseg	27	23	Skeba	Gen 25:3|Job 1:15
 Eseg	27	23	Assur	Gen 32:22|Num 24:22|Ps 83:9|Jes 7:18,20
 Eseg	27	24	pragtige klerasie	2 Kon 2:8
@@ -40440,7 +40440,7 @@ Eseg	29	12	tussen verwoeste lande in	Eseg 30:7|Jer 25:15-19|Jer 27:6-11
 Eseg	29	12	Egiptenaars verstrooi onder die nasies	Eseg 30:23|Jer 46:19
 Eseg	29	13	einde van veertig jaar	Jes 19:22|Jer 46:26
 Eseg	29	14	Patros	Eseg 30:14|Gen 10:14|1 Kron 1:12
-Eseg	29	14	land van hulle oorsprong	Jes 11:11|Jer 44:1
+Eseg	29	14	Patros	Jes 11:11|Jer 44:1
 Eseg	29	15	geringer wees	Eseg 17:6,14|Eseg 30:13|Sag 10:11
 Eseg	29	15	heers oor die nasies	Eseg 31:2|Eseg 32:2|Dan 11:42-43|Nah 3:8-9
 Eseg	29	16	voorwerp van vertroue	Eseg 29:6-7|Eseg 17:15-17|Jes 20:5|Jes 30:1-6|Jes 31:1-3|Jes 36:4-6|Jer 2:18-19,36-37|Jer 37:5-7|Klaagl 4:17|Hos 5:13|Hos 7:11|Hos 12:2|Hos 14:4
@@ -40493,8 +40493,8 @@ Eseg	30	15	grimmigheid uitgiet	Ps 11:6|Nah 1:6|Opb 16:1
 Eseg	30	16	vuur werp	Eseg 30:8-9|Eseg 28:18
 Eseg	30	17	On	Gen 41:45
 Eseg	30	18	Tagpánhes	Jer 2:16
-Eseg	30	18		Jer 43:7-9|Jer 46:14
-Eseg	30	18	dag duister	Eks 10:15|Jes 5:30|Jes 9:18|Jes 13:10|Joel 3:15|Matt 24:29
+Eseg	30	18	Tagpánhes	Jer 43:7-9|Jer 46:14
+Eseg	30	18	Tagpánhes	Eks 10:15|Jes 5:30|Jes 9:18|Jes 13:10|Joel 3:15|Matt 24:29
 Eseg	30	18	jukke van Egipte verbreek	Eseg 29:15|Jes 9:3|Jes 10:27|Jes 14:25
 Eseg	30	18	sy trotse mag	Eseg 31:18|Eseg 32:18-32|Jes 14:11|Jer 46:20-26
 Eseg	30	18	’n wolk	Eseg 30:3|Jes 19:1
@@ -41392,10 +41392,10 @@ Eseg	47	15	Hetlon	Eseg 48:1
 Eseg	47	15	Sedad	Num 34:8
 Eseg	47	16	Hamat	Num 13:21|Num 34:8|1 Kon 8:65|Amos 6:14|Sag 9:2
 Eseg	47	16	Berota	2 Sam 8:8
-Eseg	47	16	Sibraim	Gen 14:15|1 Kron 18:5|Hand 9:2
+Eseg	47	16	Berota	Gen 14:15|1 Kron 18:5|Hand 9:2
 Eseg	47	17	Hasar-Enon	Eseg 48:1|Num 34:9
 Eseg	47	18	Gílead	Gen 31:23,47
-Eseg	47	18	die land van Israel	Num 32:1|Rig 10:8
+Eseg	47	18	Gílead	Num 32:1|Rig 10:8
 Eseg	47	18	Jordaan	Gen 13:10|Job 40:18
 Eseg	47	19	Tamar	Eseg 48:28
 Eseg	47	19	twiswaters	Num 20:13|Deut 32:51|Deut 33:8|Ps 81:8
@@ -43671,7 +43671,7 @@ Miga	1	9	gekom tot by Juda	2 Kon 18:9-13|Jes 8:7-8
 Miga	1	9	poort van my volk	Miga 1:12|2 Kron 32:1-23|Jes 10:28-32|Jes 37:22-36
 Miga	1	10	nie in Gat vertel nie	2 Sam 1:20|Amos 5:13|Amos 6:10
 Miga	1	10	Bet-Ofra	Jos 18:23
-Miga	1	10	in die stof gewentel	Job 2:8|Jer 6:26|Klaagl 3:29
+Miga	1	10	Bet-Ofra	Job 2:8|Jer 6:26|Klaagl 3:29
 Miga	1	11	Trek weg	Jes 16:2|Jer 48:6,9
 Miga	1	11	smadelike naaktheid	Miga 1:8|Jes 20:4|Jes 47:2-3|Jer 13:22|Eseg 16:37|Nah 3:5
 Miga	1	12	Marot	Rut 1:20
@@ -44311,7 +44311,7 @@ Sef	2	3	verborge	Gen 7:15-16|Eks 12:27|Ps 31:21|Ps 32:6-7|Ps 57:1-2|Ps 91:1|Spr 
 Sef	2	4	Gasa	Jer 25:20|Jer 47:1-7|Eseg 25:15-17|Amos 1:6-8|Sag 9:5-7
 Sef	2	4	helder middag	Ps 91:6|Jer 6:4|Jer 15:8
 Sef	2	5	Kretiërs	Jer 47:7|Eseg 25:16
-Sef	2	5	woord van die HERE	Amos 3:1|Amos 5:1|Sag 1:6|Mark 12:12
+Sef	2	5	Kretiërs	Amos 3:1|Amos 5:1|Sag 1:6|Mark 12:12
 Sef	2	5	Kanaän	Jos 13:3|Rig 3:3
 Sef	2	6	kusstreek	Sef 2:14-15|Jes 17:2|Eseg 25:5
 Sef	2	7	dit	Jes 14:29-32|Obad 1:19|Sag 9:6-7|Hand 8:26,40
@@ -45231,15 +45231,15 @@ Matt	1	2	vader van Juda	Gen 29:32-35|Gen 30:5-20|Gen 35:16-19|Gen 46:8-27|Gen 49
 Matt	1	3	Juda	Gen 38:27,29-30|Gen 46:12|Num 26:20-21|1 Kron 2:3-4
 Matt	1	3	Serag	1 Kron 9:6
 Matt	1	3	Tamar	Gen 38:6,11,24-26
-Matt	1	3	Peres	Gen 46:12|Num 26:21|Rut 4:18|1 Kron 2:5|1 Kron 4:1
+Matt	1	3	Tamar	Gen 46:12|Num 26:21|Rut 4:18|1 Kron 2:5|1 Kron 4:1
 Matt	1	3	Hesron	Luk 3:33
 Matt	1	3	Ram	Rut 4:19|1 Kron 2:9
 Matt	1	4	Ammínadab	Rut 4:19-20|1 Kron 2:10-12
 Matt	1	4	Ammínadab	Num 1:7|Num 2:3|Num 7:12,17|Num 10:14
 Matt	1	4	Nagson	Luk 3:32
 Matt	1	5	Salmon	Rut 4:21|1 Kron 2:11-12
-Matt	1	5	by Ragab	Jos 2:1-22|Jos 6:22-25|Heb 11:31|Jak 2:25
-Matt	1	5	Rut	Rut 1:4,16-17,22|Rut 2:1-4
+Matt	1	5	Boas	Jos 2:1-22|Jos 6:22-25|Heb 11:31|Jak 2:25
+Matt	1	5	Ragab	Rut 1:4,16-17,22|Rut 2:1-4
 Matt	1	5	Obed die vader	Luk 3:32
 Matt	1	6	Isai	Rut 4:22|1 Sam 16:1,11-13|1 Sam 17:12,58|1 Sam 20:30-31|1 Sam 22:8|2 Sam 23:1|1 Kron 2:15|Ps 72:20|Jes 11:1|Hand 13:22-23
 Matt	1	6	Salomo	2 Sam 12:24-25|1 Kron 3:5|1 Kron 14:4|1 Kron 28:5
@@ -45258,14 +45258,14 @@ Matt	1	9	Jotam	2 Kon 15:7,32-38|1 Kron 3:11-13|2 Kron 26:21|2 Kron 27:1-9
 Matt	1	9	Jotam	2 Kon 15:38|2 Kon 16:1-20|2 Kron 27:9|2 Kron 28:1-27|Jes 7:1-13
 Matt	1	9	Agas	2 Kon 16:20|2 Kon 18:1-20|2 Kron 28:27|2 Kron 29:1-32|Jes 36:1-22
 Matt	1	10	Manasse	2 Kon 20:21|2 Kon 21:1-18|2 Kon 24:3-4|1 Kron 3:13-15|2 Kron 32:33|2 Kron 33:1-19
-Matt	1	10	Amon	2 Kon 21:19-26|2 Kron 33:20-24
+Matt	1	10	Manasse	2 Kon 21:19-26|2 Kron 33:20-24
 Matt	1	10	Josía	1 Kon 13:2|2 Kon 21:26|2 Kon 22:1-20|2 Kon 23:1-30|2 Kron 33:25|2 Kron 34:1-33|2 Kron 35:1-27|Jer 1:2-3
 Matt	1	11	Jegónia	2 Kon 23:31-37|2 Kon 24:1-20|1 Kron 3:15-17|2 Kron 36:1-8|Jer 2:10-28
 Matt	1	11	Babiloniese ballingskap	2 Kon 24:14-16|2 Kon 25:11|2 Kron 36:10,20|Jer 27:20|Jer 39:9|Jer 52:11-15,28-30|Dan 1:2
 Matt	1	12	Jegónia	2 Kon 25:27
 Matt	1	12	Jegónia	1 Kron 3:17,19-24
 Matt	1	12	Jegónia	Jer 22:24,28
-Matt	1	12	Serubbábel	Esra 3:2|Esra 5:2|Neh 12:1|Hag 1:1,12,14|Hag 2:2,23
+Matt	1	12	Jegónia	Esra 3:2|Esra 5:2|Neh 12:1|Hag 1:1,12,14|Hag 2:2,23
 Matt	1	12	Seáltiël was die vader	Luk 3:27
 Matt	1	16	Josef	Matt 1:18-25|Matt 2:13|Luk 1:27|Luk 2:4-5,48|Luk 3:23|Luk 4:22
 Matt	1	16	uit wie gebore is	Mark 6:3|Luk 1:31-35|Luk 2:7,10-11
@@ -45330,7 +45330,7 @@ Matt	2	16	mislei was	Gen 39:14,17|Num 22:29|Num 24:10|Rig 16:10|Job 12:4
 Matt	2	16	woedend	Spr 27:3-4|Dan 3:13,19-20
 Matt	2	16	ombring	Gen 49:7|2 Kon 8:12|Spr 28:15,17|Jes 26:21|Jes 59:7|Hos 10:14|Opb 17:6
 Matt	2	18	Rama	Jer 31:15
-Matt	2	18	rouklag	Jer 4:31|Jer 9:17-21|Eseg 2:10|Opb 8:13
+Matt	2	18	Rama	Jer 4:31|Jer 9:17-21|Eseg 2:10|Opb 8:13
 Matt	2	18	Ragel	Gen 35:16-20
 Matt	2	18	wil nie vertroos word nie	Gen 37:30,33-35|Gen 42:36|Job 14:10
 Matt	2	19	dood van Herodes	Ps 76:11|Jes 51:12|Dan 8:25|Dan 11:45
@@ -45423,7 +45423,7 @@ Matt	4	12	Johannes in die gevangenis gesit was	Mark 1:14|Mark 6:17|Luk 3:20|Luk 
 Matt	4	13	Násaret verlaat	Luk 4:30-31
 Matt	4	13	Kapérnaüm	Matt 11:23|Matt 17:24|Mark 1:21|Joh 4:46|Joh 6:17,24,59
 Matt	4	13	Sébulon	Jos 19:10-16
-Matt	4	13	Náftali	Jos 19:32-39
+Matt	4	13	Sébulon	Jos 19:32-39
 Matt	4	14	vervul sou word	Matt 1:22|Matt 2:15,23|Matt 8:17|Matt 12:17-21|Matt 26:54,56|Luk 22:37|Luk 24:44|Joh 15:25|Joh 19:28,36-37
 Matt	4	14	gesê het	Jes 8:23; Jes 9:1
 Matt	4	15	Galiléa	Jos 20:7|Jos 21:32|1 Kon 9:11|2 Kon 15:29
@@ -45436,7 +45436,7 @@ Matt	4	18	loop	Matt 1:16-18|Luk 5:2
 Matt	4	18	see van Galiléa	Matt 15:29|Num 34:11|Deut 3:17
 Matt	4	18	see van Galiléa	Luk 5:1
 Matt	4	18	see van Galiléa	Joh 6:1|Joh 21:1
-Matt	4	18	Simon wat genoem word Petrus, en Andréas	Matt 10:2|Luk 6:14|Joh 1:41-43|Joh 6:8
+Matt	4	18	see van Galiléa	Matt 10:2|Luk 6:14|Joh 1:41-43|Joh 6:8
 Matt	4	18	vissers	Eks 3:1,10|Rig 6:11-12|1 Kon 19:19-21|Ps 78:70-72|Amos 7:14-15|1 Kor 1:27-29
 Matt	4	19	Kom agter My aan	Matt 8:22|Matt 9:9|Matt 16:24|Matt 19:21|Mark 2:14|Luk 5:27|Luk 9:59|Joh 1:44|Joh 12:26|Joh 21:22
 Matt	4	19	vissers van mense maak	Eseg 47:9-10|Mark 1:17-18|Luk 5:10-11|1 Kor 9:20-22|2 Kor 12:16
@@ -45853,7 +45853,7 @@ Matt	10	2	Johannes	Luk 22:8|Joh 13:23|Joh 20:2|Joh 21:20,24|Hand 3:1|1 Joh 1:3-4
 Matt	10	3	Filippus	Mark 3:18|Luk 6:14|Joh 1:44-47|Joh 6:5-7|Joh 12:21-22|Joh 14:9
 Matt	10	3	Thomas	Luk 6:15|Joh 11:16|Joh 20:24-29|Joh 21:2
 Matt	10	3	Matthéüs, die tollenaar	Matt 9:9|Mark 2:14|Luk 5:27
-Matt	10	3	tollenaar	Luk 6:15|Hand 1:13
+Matt	10	3	Matthéüs, die tollenaar	Luk 6:15|Hand 1:13
 Matt	10	3	Jakobus, die seun van Alféüs	Matt 27:56|Mark 3:18|Luk 6:15-16|Hand 1:13|Hand 12:17|Hand 15:13|Hand 21:18|Gal 1:19|Gal 2:9|Jak 1:1
 Matt	10	3	Lebbéüs wat genoem word Thaddéüs	Mark 3:18|Luk 6:16
 Matt	10	3	Thaddéüs	Joh 14:22
@@ -46337,7 +46337,7 @@ Matt	15	28	laat dit vir jou wees	Matt 8:13|Matt 9:29-30|Ps 145:19|Mark 5:34|Mark
 Matt	15	29	kom by die see	Mark 7:31
 Matt	15	29	Galiléa	Matt 4:18|Jos 12:3
 Matt	15	29	see van Galiléa	Jes 8:23|Mark 1:16|Luk 5:1
-Matt	15	29		Joh 6:1,23|Joh 21:1
+Matt	15	29	see van Galiléa	Joh 6:1,23|Joh 21:1
 Matt	15	29	op die berg geklim	Matt 5:1|Matt 13:2
 Matt	15	30	groot menigtes	Matt 4:23-24|Matt 11:4-5|Matt 14:35-36|Ps 103:3|Jes 35:5-6|Mark 1:32-34|Mark 6:54-56|Luk 6:17-19|Luk 7:21-22|Hand 2:22|Hand 5:15-16|Hand 19:11-12
 Matt	15	31	stommes praat	Matt 9:33|Mark 7:37
@@ -46652,7 +46652,7 @@ Matt	20	19	bespot	Matt 26:67-68|Matt 27:27-31|Ps 22:8-9|Ps 35:16|Jes 53:3|Mark 1
 Matt	20	19	opstaan	Matt 12:40|Matt 16:21|Jes 26:19|Hos 6:2|Luk 24:46|1 Kor 15:4
 Matt	20	20	kom	Mark 10:35
 Matt	20	20	moeder van die seuns van Sebedéüs	Matt 4:21|Matt 27:56|Mark 15:40
-Matt	20	20		Matt 2:11|Matt 8:2|Matt 14:33|Matt 15:25|Matt 28:17
+Matt	20	20	moeder van die seuns van Sebedéüs	Matt 2:11|Matt 8:2|Matt 14:33|Matt 15:25|Matt 28:17
 Matt	20	21	Wat wil jy hê	Matt 20:32|1 Kon 3:5|Est 5:3|Mark 6:22|Mark 10:36,51|Luk 18:41|Joh 15:7
 Matt	20	21	mag sit	Matt 18:1|Matt 19:28|Jer 45:5|Mark 10:37|Luk 22:24|Rom 12:10|Filem 1:2-3
 Matt	20	21	regter- en een aan u linkerhand	1 Kon 2:19|Ps 45:10|Ps 110:1|Mark 16:19|Rom 8:34|Kol 3:1
@@ -47533,7 +47533,7 @@ Mark	3	7	Jesus het met sy dissipels teruggegaan	Matt 10:23|Matt 12:15|Luk 6:12|J
 Mark	3	7	’n groot menigte	Matt 4:25|Luk 6:17
 Mark	3	7	Galiléa	Mark 1:39|Jos 20:7|Jos 21:32|Luk 23:5|Joh 7:41,52
 Mark	3	8	Iduméa	Jes 34:5|Eseg 35:15|Eseg 36:5|Mal 1:2-4
-Mark	3	8	oorkant die Jordaan	Num 32:33-38|Jos 13:8-14
+Mark	3	8	Iduméa	Num 32:33-38|Jos 13:8-14
 Mark	3	8	Tirus	Mark 7:24,31|Jos 19:28-29|Ps 45:13|Ps 87:4|Jes 23:1-18|Eseg 26:1-21
 Mark	3	9	vanweë die skare	Mark 5:30|Joh 6:15
 Mark	3	10	gesond gemaak	Matt 12:15|Matt 14:14
@@ -47918,7 +47918,7 @@ Mark	8	27	Cesaréa-Filíppi	Matt 16:13-20
 Mark	8	27	op die pad	Luk 9:18-20
 Mark	8	28	Johannes die Doper	Mark 6:14-16|Matt 14:2|Matt 16:14|Luk 9:7-9
 Mark	8	28	Elía	Mark 9:11-13|Mal 4:5
-Mark	8	28	Een van die profete	Joh 1:21
+Mark	8	28	Elía	Joh 1:21
 Mark	8	29	Maar julle	Mark 4:11|Matt 16:15|Luk 9:20|1 Pet 2:7
 Mark	8	29	U is die Christus	Matt 16:16|Joh 1:42-50|Joh 4:42|Joh 6:69|Joh 11:27|Hand 8:37|Hand 9:20|1 Joh 4:15|1 Joh 5:1
 Mark	8	30	*	Mark 8:26|Mark 7:36|Mark 9:9|Matt 16:20|Luk 9:21
@@ -47956,7 +47956,7 @@ Mark	9	3	baie wit	Ps 51:9|Ps 68:15|Jes 1:18|Opb 7:9,14|Opb 19:18
 Mark	9	3	geen bleiker	Mal 3:2-3
 Mark	9	4	verskyn	Matt 11:13|Matt 17:3-4|Luk 9:19,30-31|Luk 24:27,44|Joh 5:39,45-47|Hand 3:21-24|1 Pet 1:10-12|Opb 19:10
 Mark	9	4	Elía	2 Kon 2:11-12
-Mark	9	4	Moses	Deut 34:5-6
+Mark	9	4	Elía	Deut 34:5-6
 Mark	9	5	goed dat ons hier is	Eks 33:17-23|Ps 62:3-4|Ps 84:11|Joh 14:8-9,21-23|Fil 1:23|1 Joh 3:2|Opb 22:3-4
 Mark	9	6	*	Mark 16:5-8|Dan 10:15-19|Opb 1:17
 Mark	9	7	wolk	Eks 40:34|1 Kon 8:10-12|Ps 97:2|Dan 7:13|Matt 17:5-7|Matt 26:64|Luk 9:34-36|Hand 1:9|Opb 1:7
@@ -48781,7 +48781,7 @@ Luk	2	35	swaard sal deur jou eie siel gaan	Ps 42:11|Joh 19:25
 Luk	2	35	gedagtes uit baie harte openbaar	Luk 16:14-15|Deut 8:2|Rig 5:15-16|Matt 12:24-35|Joh 8:42-47|Joh 15:22-24|Hand 8:21-23|1 Kor 11:19|1 Joh 2:19
 Luk	2	36	profetes	Eks 15:20|Rig 4:4|2 Kon 22:14|Hand 2:18|Hand 21:9|1 Kor 12:1
 Luk	2	36	stam van Aser	Gen 30:13
-Luk	2	36		Opb 7:6
+Luk	2	36	stam van Aser	Opb 7:6
 Luk	2	36	baie ver gevorderde leeftyd	Job 5:26|Ps 92:15
 Luk	2	37	nie weggebly van die tempel nie	Eks 38:8|1 Sam 2:2|Ps 23:6|Ps 27:4|Ps 84:5,11|Ps 92:14|Ps 135:1-2|Opb 3:12
 Luk	2	37	met vaste en gebede God gedien	Ps 22:3|Hand 26:7|1 Tim 5:5|Opb 7:15
@@ -48857,15 +48857,15 @@ Luk	3	31	Natan	2 Sam 5:14|1 Kron 3:5|1 Kron 14:4|Sag 12:12
 Luk	3	32	seun van Isai	Rut 4:18-22|1 Sam 17:58|1 Sam 20:31|1 Kon 12:16|1 Kron 2:10-15|Ps 72:20|Jes 11:1-2|Matt 1:3-6|Hand 13:22-23
 Luk	3	32	seun van Obed	Num 1:7|Num 2:3|Num 7:12|1 Kron 2:11-12
 Luk	3	33	Ammínadab	Rut 4:19-20|1 Kron 2:9-10
-Luk	3	33		Matt 1:3-4
+Luk	3	33	Ammínadab	Matt 1:3-4
 Luk	3	33	Hesron	Gen 46:12|Num 26:20-21
 Luk	3	33	Peres	Gen 38:29|Rut 4:12|1 Kron 2:4-5|1 Kron 9:4
 Luk	3	33	Juda	Gen 29:35|Gen 49:8
-Luk	3	33		Matt 1:2
+Luk	3	33	Juda	Matt 1:2
 Luk	3	34	seun van Isak	Gen 21:3|Gen 25:26|1 Kron 1:34|Matt 1:2|Hand 7:8
 Luk	3	34	Tera	Gen 11:24-32|Jos 24:2|1 Kron 1:24-28
 Luk	3	35	Serug	Gen 11:18-21
-Luk	3	35		Gen 10:25
+Luk	3	35	Rehu	Gen 10:25
 Luk	3	35	Peleg	Gen 11:16-17
 Luk	3	35	Heber	Gen 10:24|Gen 11:12-15
 Luk	3	36	Sem	Gen 5:32|Gen 7:13|Gen 9:18,26-27|Gen 10:21-22|Gen 11:10-26|1 Kron 1:17
@@ -48971,7 +48971,7 @@ Luk	4	44	in die sinagoges van Galiléa gepreek	Luk 4:15|Matt 4:23|Mark 1:39
 Luk	5	1	skare by Hom aandring	Luk 8:45|Luk 12:1|Matt 4:18-22|Matt 11:12|Mark 1:16-20|Mark 3:9|Mark 5:24
 Luk	5	1	meer	Num 34:11
 Luk	5	1	Gennésaret	Jos 12:3
-Luk	5	1		Matt 14:34|Mark 6:53
+Luk	5	1	Gennésaret	Matt 14:34|Mark 6:53
 Luk	5	2	nette uit te spoel	Matt 4:21|Mark 1:19
 Luk	5	3	aan Simon behoort	Matt 4:18|Joh 1:42-43
 Luk	5	3	gaan sit	Matt 13:1-2|Mark 4:1-2|Joh 8:2
@@ -49078,15 +49078,15 @@ Luk	6	14	Andréas	Matt 4:18|Joh 6:8
 Luk	6	14	Jakobus	Luk 5:10|Matt 4:21|Mark 1:19,29|Mark 5:37|Mark 9:2|Mark 14:33|Joh 21:20-24|Hand 12:2
 Luk	6	14	Filippus	Matt 10:3|Joh 1:46|Joh 6:5|Joh 14:8|Hand 1:13
 Luk	6	15	Matthéüs	Luk 5:27
-Luk	6	15		Matt 9:9
+Luk	6	15	Matthéüs	Matt 9:9
 Luk	6	15	Thomas	Joh 11:16|Joh 20:24
 Luk	6	15	Jakobus, die seun van Alféüs	Hand 15:13|Gal 1:19|Gal 2:9|Jak 1:1
 Luk	6	15	Alféüs	Matt 10:3|Mark 2:14|Mark 3:18|Hand 1:13
 Luk	6	15	Simon wat Yweraar	Matt 10:4|Mark 3:18
 Luk	6	15	Yweraar	Hand 1:13
 Luk	6	16	Judas, die seun van Jakobus	Matt 10:3
-Luk	6	16		Mark 3:18
-Luk	6	16		Joh 14:22|Jud 1:1
+Luk	6	16	Judas, die seun van Jakobus	Mark 3:18
+Luk	6	16	Judas, die seun van Jakobus	Joh 14:22|Jud 1:1
 Luk	6	16	Judas Iskáriot	Matt 26:14-16|Matt 27:3-5|Joh 6:70-71|Hand 1:16-20,25
 Luk	6	17	groot menigte	Matt 4:23-25|Matt 12:15|Mark 3:7-12
 Luk	6	17	kusstreek	Matt 11:21|Matt 15:21|Mark 3:8|Mark 7:24-31
@@ -49314,7 +49314,7 @@ Luk	8	24	bestraf	Ps 65:8|Ps 104:6-9|Ps 107:25-29|Jes 50:2|Jer 5:22|Nah 1:4
 Luk	8	25	Waar is julle geloof	Luk 12:28|Matt 6:30|Matt 8:26|Matt 14:31|Matt 17:20|Mark 4:40-41|Joh 11:40
 Luk	8	25	verwonderd	Gen 1:9-10|Jos 10:12-14|Job 38:8-10|Spr 8:29|Spr 30:4
 Luk	8	26	*	Matt 8:28-34
-Luk	8	26		Mark 5:1-20
+Luk	8	26	Gadaréners	Mark 5:1-20
 Luk	8	27	tegemoet	Mark 5:2-5
 Luk	8	27	geen klere	1 Sam 19:24
 Luk	8	27	grafte	Num 19:16|Jes 65:4
@@ -50779,7 +50779,7 @@ Joh	1	42	Christus	Ps 2:2|Ps 45:8|Ps 89:21|Jes 11:2|Jes 61:1|Luk 4:18-21|Hand 4:2
 Joh	1	43	Jy is Simon	Joh 1:48-49|Joh 2:24-25|Joh 6:70-71|Joh 13:18
 Joh	1	43	seun van Jona	Joh 21:15-17
 Joh	1	43	Jona	Matt 16:17
-Joh	1	43	Cefas	1 Kor 1:12|1 Kor 3:22|1 Kor 9:5|1 Kor 15:5|Gal 2:9
+Joh	1	43	Jona	1 Kor 1:12|1 Kor 3:22|1 Kor 9:5|1 Kor 15:5|Gal 2:9
 Joh	1	43	Petrus	Joh 21:2|Matt 10:2|Matt 16:18|Mark 3:16|Luk 5:8|Luk 6:14
 Joh	1	44	Filippus gekry	Jes 65:1|Matt 4:18-21|Matt 9:9|Luk 19:10|Fil 3:12|1 Joh 4:19
 Joh	1	45	Filippus	Joh 12:21|Joh 14:8-9|Matt 10:3|Mark 3:18|Luk 6:14|Hand 1:13
@@ -51929,7 +51929,7 @@ Joh	14	21	gebooie het	Joh 14:15,23-24|Joh 15:14|Gen 26:3-5|Deut 10:12-13|Deut 11
 Joh	14	21	Vader liefhê	Joh 14:23|Joh 15:9-10|Joh 16:27|Joh 17:23|Ps 35:27|Jes 62:2-5|Sef 3:17|2 Thess 2:16|1 Joh 3:1
 Joh	14	21	openbaar	Joh 14:18,22-23|Joh 16:14|Hand 18:9-11|Hand 22:18|2 Kor 3:18|2 Kor 4:6|2 Kor 12:8|2 Tim 4:17-18,22|1 Joh 1:1-3|Opb 2:17|Opb 3:20
 Joh	14	22	Judas	Matt 10:3
-Joh	14	22	nie die Iskáriot nie	Mark 3:18
+Joh	14	22	Judas	Mark 3:18
 Joh	14	22	Judas	Luk 6:16|Hand 1:13|Jud 1:1
 Joh	14	22	hoe is dit	Joh 3:4,9|Joh 4:11|Joh 6:52,60|Joh 16:17-18
 Joh	14	23	As iemand	Joh 14:15,21
@@ -52356,7 +52356,7 @@ Joh	21	1	see van Tibérias	Joh 6:1,23
 Joh	21	2	Thomas	Joh 20:28
 Joh	21	2	Natánael	Joh 1:46-52
 Joh	21	2	Kana	Joh 2:1,11|Joh 4:46|Jos 19:28
-Joh	21	2	seuns van Sebedéüs	Matt 4:21-22
+Joh	21	2	Kana	Matt 4:21-22
 Joh	21	3	gaan visvang	2 Kon 6:1-7|Matt 4:18-20|Luk 5:10-11|Hand 18:3|Hand 20:34|1 Kor 9:6|1 Thess 2:9|2 Thess 3:7-9
 Joh	21	3	niks gevang	Luk 5:5|1 Kor 3:7
 Joh	21	4	nie geweet dat dit Jesus was nie	Joh 20:14|Mark 16:12|Luk 24:15-16,31
@@ -52377,7 +52377,7 @@ Joh	21	13	*	Luk 24:42-43|Hand 10:41
 Joh	21	14	derde keer	Joh 20:19,26
 Joh	21	15	seun	Joh 21:16-17|Joh 1:43
 Joh	21	15	Jona	Matt 16:17
-Joh	21	15	waarlik lief	Joh 8:42|Joh 14:15-24|Joh 16:27|Matt 10:37|Matt 25:34-45|1 Kor 16:21-22|2 Kor 5:14-15|Gal 5:6|Ef 6:24|1 Pet 1:8|1 Joh 4:19|1 Joh 5:1
+Joh	21	15	Jona	Joh 8:42|Joh 14:15-24|Joh 16:27|Matt 10:37|Matt 25:34-45|1 Kor 16:21-22|2 Kor 5:14-15|Gal 5:6|Ef 6:24|1 Pet 1:8|1 Joh 4:19|1 Joh 5:1
 Joh	21	15	meer as hulle	Joh 21:7|Matt 26:33,35|Mark 14:29
 Joh	21	15	U weet	Joh 21:17|2 Sam 7:20|2 Kon 20:3|Heb 4:13|Opb 2:23
 Joh	21	15	wei	Ps 78:70-72|Jer 3:15|Jer 23:4|Eseg 34:2-10,23|Hand 20:28|1 Tim 4:15-16|Heb 13:20|1 Pet 2:25|1 Pet 5:1-4
@@ -52446,7 +52446,7 @@ Hand	1	13	Alféüs	Mark 2:14|Mark 3:18
 Hand	1	13	Simon, die Yweraar	Matt 10:4|Mark 3:18
 Hand	1	13	Yweraar	Luk 6:15
 Hand	1	13	Judas, die seun van Jakobus	Matt 10:3
-Hand	1	13		Mark 3:18
+Hand	1	13	Judas, die seun van Jakobus	Mark 3:18
 Hand	1	13	Judas, die seun van Jakobus	Jud 1:1
 Hand	1	14	eendragtig volhard in gebed	Hand 2:1,42,46|Hand 4:24-31|Hand 6:4|Matt 18:19-20|Matt 21:22|Luk 11:13|Luk 18:1|Luk 24:53|Ef 6:18
 Hand	1	14	aantal vroue	Matt 27:55|Mark 15:40|Mark 16:1|Luk 8:2-3|Luk 23:49,55|Luk 24:10|Joh 19:25
@@ -52980,7 +52980,7 @@ Hand	7	44	tent van die Getuienis	Eks 38:21|Num 1:50-53|Num 9:15|Num 10:11|Num 17
 Hand	7	44	volgens die afbeelding	Eks 25:40|Eks 26:30|1 Kron 28:11,19|Heb 8:2,5
 Hand	7	45	ingebring	Jos 3:11-14|Jos 18:1|Rig 18:31|1 Sam 4:4|1 Kon 8:4|1 Kron 16:39|1 Kron 21:29
 Hand	7	45	Josua	Jos 3:6-7
-Hand	7	45		Heb 4:8
+Hand	7	45	Josua	Heb 4:8
 Hand	7	45	uitgedryf het	Hand 13:19|Neh 9:24|Ps 44:3|Ps 78:55
 Hand	7	45	tot op die dae van Dawid	2 Sam 6:1-23|1 Kron 15:1-17
 Hand	7	46	genade gevind het	Hand 13:22|1 Sam 15:28|1 Sam 16:1,11-13|2 Sam 6:21|2 Sam 7:1,8,18-19|1 Kron 28:4-5|Ps 78:68-72|Ps 89:20-38|Ps 132:11
@@ -53495,7 +53495,7 @@ Hand	13	17	met ’n hoë arm	Hand 7:36|Eks 5:24; Eks 6:1-13|Eks 15:1-21|Eks 18:1
 Hand	13	18	verdra	Hand 7:36,39-43|Eks 16:2,35|Num 14:22,33-34|Deut 9:7,21-24|Neh 9:16-21|Ps 78:17-42|Ps 95:8-11|Ps 106:13-29|Eseg 20:10-17|Amos 5:25-26|1 Kor 10:1-10|Heb 3:7-10,16-19
 Hand	13	19	uitgeroei	Hand 7:45|Deut 7:1|Jos 24:11|Neh 9:24|Ps 78:55
 Hand	13	19	Kanaän	Gen 12:5|Gen 17:8|Ps 135:11
-Hand	13	19	deur die lot aan hulle uitgedeel	Num 26:53-56|Jos 14:1|Jos 18:10|Jos 23:4|Ps 78:55
+Hand	13	19	Kanaän	Num 26:53-56|Jos 14:1|Jos 18:10|Jos 23:4|Ps 78:55
 Hand	13	20	rigters gegee	Rig 2:16|Rig 3:10|Rut 1:1|1 Sam 12:11|2 Sam 7:11|2 Kon 23:22|1 Kron 17:6
 Hand	13	20	tot op Samuel	1 Sam 3:20
 Hand	13	21	koning begeer	1 Sam 8:5-22|1 Sam 12:12-19
@@ -55338,12 +55338,12 @@ Rom	9	23	voorberei het tot heerlikheid	1 Kron 29:18|Luk 1:17|Ef 2:3-5|Kol 1:12|1
 Rom	9	24	geroep het	Rom 8:28-30|1 Kor 1:9|Heb 3:1|1 Pet 5:10|Opb 19:9
 Rom	9	24	nie alleen uit die Jode nie, maar ook uit die heidene	Rom 3:29-30|Rom 4:11-12|Rom 10:12|Rom 11:11-13|Rom 15:8-16|Gen 49:10|Ps 22:28|Hand 13:47-48|Hand 15:14|Hand 21:17-20|Gal 3:28|Ef 2:11-13|Ef 3:6-8|Kol 3:11
 Rom	9	25	in Hoséa	Hos 1:1-2
-Rom	9	25	die wat nie my volk is nie, my volk noem	Hos 2:22|1 Pet 2:10
+Rom	9	25	in Hoséa	Hos 2:22|1 Pet 2:10
 Rom	9	25	beminde	Rom 1:7|Eseg 16:8|Joh 16:27
 Rom	9	26	in die plek waar	Hos 1:9-10
 Rom	9	26	genoem word kinders van die lewende God	Rom 8:16|Jes 43:6|Joh 11:52|2 Kor 6:18|Gal 3:26|1 Joh 3:1-3
 Rom	9	27	Jesaja	Jes 1:1
-Rom	9	27	getal van die kinders van Israel soos die sand van die see	Jes 10:20-23
+Rom	9	27	Jesaja	Jes 10:20-23
 Rom	9	27	oorblyfsel	Rom 11:4-6|Esra 9:8,14|Jes 1:9|Jes 10:20-21|Jes 11:11|Jes 24:13|Jer 5:10|Eseg 6:8|Miga 5:2-7
 Rom	9	28	verkort	Jes 28:22|Jes 30:12-14|Dan 9:26-27|Matt 24:21
 Rom	9	28	in geregtigheid	Ps 9:9|Ps 65:6|Jes 5:16|Hand 17:31|Opb 19:11
@@ -55776,7 +55776,7 @@ Rom	16	21	Timótheüs	Hand 16:1-3|Hand 17:14|Hand 18:5|Hand 19:22|Hand 20:4|2 Ko
 Rom	16	21	Lúcius	Hand 13:1
 Rom	16	21	Jason	Hand 17:5
 Rom	16	21	Sosípater	Hand 20:4
-Rom	16	21	stamgenote	Rom 16:7,11
+Rom	16	21	Sosípater	Rom 16:7,11
 Rom	16	22	brief geskryf het	Gal 6:11
 Rom	16	22	groet julle in die Here	Rom 16:8|Kol 3:17
 Rom	16	23	Gajus	1 Kor 1:14|3 Joh 1:1-6
@@ -57478,7 +57478,7 @@ Gal	1	17	na Jerusalem opgegaan	Gal 1:18|Hand 9:20-25
 Gal	1	17	teruggekom na Damaskus	2 Kor 11:32-33
 Gal	1	18	na Jerusalem opgegaan	Hand 9:26-29|Hand 22:17-18
 Gal	1	19	Jakobus	Matt 10:3|Mark 3:18|Luk 6:15|Hand 1:13
-Gal	1	19	broer	Jak 1:1|Jud 1:1
+Gal	1	19	Jakobus	Jak 1:1|Jud 1:1
 Gal	1	19	broer van die Here	Matt 13:55|Mark 6:3|1 Kor 9:5
 Gal	1	20	voor die aangesig van God	Rom 9:1|2 Kor 11:10-11,31
 Gal	1	21	gekom	Hand 9:30|Hand 11:25-26|Hand 13:1|Hand 15:23,41|Hand 18:18|Hand 21:3
@@ -59973,11 +59973,11 @@ Kol	4	18	genade	Rom 16:20,24|2 Kor 13:13|1 Tim 6:21|2 Tim 4:22|Heb 13:25
 2 Tim	4	18	red om in sy hemelse koninkryk	2 Tim 1:12|Ps 37:28|Ps 73:24|Ps 92:11|Matt 13:43|Matt 25:34|Luk 12:32|Luk 22:29|Joh 10:28-30|1 Thess 5:23|Jak 2:5|1 Pet 1:5|Jud 1:1,24
 2 Tim	4	18	Hom die heerlikheid	Rom 11:36|Rom 16:27|Gal 1:5|1 Tim 1:17|1 Tim 6:16|Heb 13:21|1 Pet 5:11|Jud 1:25
 2 Tim	4	19	Prisca	Hand 18:2,18,26|Rom 16:3-4|1 Kor 16:19
-2 Tim	4	19	huis van Onesíforus	2 Tim 1:16-18
+2 Tim	4	19	Prisca	2 Tim 1:16-18
 2 Tim	4	20	Erástus	Hand 19:22|Rom 16:23
 2 Tim	4	20	Trófimus	Hand 20:4|Hand 21:29
 2 Tim	4	20	Miléte	Hand 20:15,17
-2 Tim	4	20	siek	Fil 2:26-27
+2 Tim	4	20	Miléte	Fil 2:26-27
 2 Tim	4	21	voor die winter te kom	2 Tim 4:9,13|2 Tim 1:4
 2 Tim	4	21	al die broeders	Rom 16:21-23|1 Kor 16:20|2 Kor 13:12|Fil 4:22|2 Joh 1:13|3 Joh 1:14-15
 2 Tim	4	22	met jou gees wees	Matt 28:20|Rom 16:20|2 Kor 13:13|Gal 6:18|Filem 1:25
@@ -62341,8 +62341,8 @@ Jak	5	20	sondes sal bedek	Ps 32:1|Spr 10:12|1 Pet 4:8
 3 Joh	1	15	vriende	Rom 16:10-11
 3 Joh	1	15	Groet	Rom 16:1-16
 Jud	1	1	JUDAS	Matt 10:3
-Jud	1	1		Mark 3:18
-Jud	1	1		Luk 6:16|Joh 14:22|Hand 1:13
+Jud	1	1	JUDAS	Mark 3:18
+Jud	1	1	JUDAS	Luk 6:16|Joh 14:22|Hand 1:13
 Jud	1	1	dienskneg	Joh 12:26|Hand 27:23|Rom 1:1|Rom 6:22|Rom 16:18|Jak 1:1|2 Pet 1:1
 Jud	1	1	die wat	Joh 15:16|Joh 17:17,19|Hand 20:32|1 Kor 1:2|1 Kor 6:11|Ef 5:26|1 Thess 5:23|1 Pet 1:2
 Jud	1	1	bewaar	Joh 6:39|Joh 10:28-30|Joh 17:11-12,15|2 Tim 4:18|1 Pet 1:5

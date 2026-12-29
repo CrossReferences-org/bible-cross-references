@@ -1023,7 +1023,7 @@ Gen	22	20	Abraham was told	Prov 25:25
 Gen	22	20	Milcah	Gen 11:29|Gen 24:15,24
 Gen	22	20	Nahor	Gen 11:26|Gen 24:10,24|Gen 31:53
 Gen	22	21	Uz	Job 1:1
-Gen	22	21	Buz	Job 32:2
+Gen	22	21	Uz	Job 32:2
 Gen	22	21	Aram	Gen 24:10|Num 23:7|Ps 60:1|Ps 60:2-12
 Gen	22	23	Bethuel	Gen 24:15,24,47|Gen 25:20|Gen 28:2,5
 Gen	22	23	Rebekah	Gen 24:51,60,67|Rom 9:10
@@ -1631,7 +1631,7 @@ Gen	33	15	find favor	Gen 34:11|Gen 47:25|Ruth 2:13|1 Sam 25:8|2 Sam 16:4
 Gen	33	17	Succoth	Josh 13:27|Judg 8:5,8,16|1 Kgs 7:46|Ps 60:6
 Gen	33	18	safely	John 3:23|John 4:5|Acts 7:16
 Gen	33	18	city of Shechem	Josh 24:1|Judg 9:1|John 4:5|Acts 7:16
-Gen	33	18	Paddan-aram	Gen 25:20|Gen 28:6-7|Gen 35:9|Gen 46:15
+Gen	33	18	city of Shechem	Gen 25:20|Gen 28:6-7|Gen 35:9|Gen 46:15
 Gen	33	19	purchased	Gen 23:17-20|Gen 49:30-32|Josh 24:32|John 4:5|Acts 7:16
 Gen	33	19	Hamor	Gen 34:2-31|Acts 7:16
 Gen	33	20	altar	Gen 8:20|Gen 12:7-8|Gen 13:18|Gen 21:33
@@ -2294,7 +2294,7 @@ Gen	46	21	sons of Benjamin	Gen 49:27|Num 1:11,36-37|Deut 33:12|1 Chr 7:6-12|1 Ch
 Gen	46	21	Ehi	Num 26:38
 Gen	46	21	Ehi	Num 26:39
 Gen	46	21	Muppim	1 Chr 7:12
-Gen	46	21	Huppim	Num 26:39
+Gen	46	21	Muppim	Num 26:39
 Gen	46	23	Dan	Gen 30:6|Gen 35:25|Gen 49:16-17|Num 1:12,38-39|Num 10:25|Deut 33:22|1 Chr 2:2|1 Chr 7:12|1 Chr 12:35
 Gen	46	23	Hushim	Num 26:42-43
 Gen	46	24	Naphtali	Gen 30:7-8|Gen 35:25|Gen 49:21|Num 1:15,42-43|Num 26:48-50|Deut 33:23|2 Kgs 15:29|1 Chr 2:2|1 Chr 12:34
@@ -2581,7 +2581,7 @@ Exod	2	16	they came	Gen 24:11,14-20|Gen 29:6-10|1 Sam 9:11
 Exod	2	17	shepherds	Gen 21:25|Gen 26:15-22
 Exod	2	17	watered	Exod 2:12|Gen 29:10
 Exod	2	18	their father Reuel	Exod 3:1|Exod 4:18|Exod 18:1-12
-Exod	2	18		Num 19:20
+Exod	2	18	their father Reuel	Num 19:20
 Exod	2	19	An Egyptian	Gen 50:11
 Exod	2	19	He even	Gen 29:10
 Exod	2	20	Invite him	Gen 24:31-33|Gen 18:5|Gen 19:2-3|Gen 29:13|Gen 31:54|Gen 43:25|Job 31:32|Job 42:11|1 Tim 5:10|Heb 13:2
@@ -6905,7 +6905,7 @@ Num	26	10	earth opened	Num 16:2,31-35,38|Num 27:3|Exod 16:35|Ps 106:17-18
 Num	26	10	warning sign	Num 16:38|1 Sam 2:34|Jer 29:22|Ezek 14:8|1 Cor 10:6-10|2 Pet 2:6|Jude 1:7
 Num	26	11	*	Num 16:5|Exod 6:24|1 Chr 6:22-28|Ps 42:1|Ps 44:1|Ps 45:1|Ps 46:1|Ps 47:1|Ps 48:1|Ps 49:1|Ps 50:1
 Num	26	12	Nemuel	Gen 46:10|Exod 6:15
-Num	26	12		1 Kgs 7:21|1 Chr 4:24
+Num	26	12	Nemuel	1 Kgs 7:21|1 Chr 4:24
 Num	26	13	Zerah	Gen 46:10
 Num	26	14	*	Num 1:22-23|Num 2:12-13
 Num	26	15	Zephon	Num 2:14|Gen 46:16
@@ -6915,8 +6915,8 @@ Num	26	18	*	Num 1:24-25|Num 2:14-15
 Num	26	19	Er and Onan	Gen 38:1-10|Gen 46:12|1 Chr 2:3-8
 Num	26	20	Shelah	Gen 38:5,11,14,26-30|1 Chr 4:21
 Num	26	20	Perez	Gen 38:27-29|Gen 46:12|Ruth 4:18-22|1 Chr 2:3-8|Neh 11:4,6,24
-Num	26	20		Matt 1:3|Luke 3:33
-Num	26	20		Gen 38:30|Gen 46:12
+Num	26	20	Perez	Matt 1:3|Luke 3:33
+Num	26	20	Perez	Gen 38:30|Gen 46:12
 Num	26	20	Zerah	1 Chr 2:4|Neh 11:24
 Num	26	22	the clans of Judah	Num 1:26-27|Num 2:3-4|Gen 49:8|1 Chr 5:2|Ps 115:14|Heb 7:14
 Num	26	23	descendants	Num 2:5|Gen 30:17-18|Gen 46:13|1 Chr 7:1
@@ -6933,7 +6933,7 @@ Num	26	35	Becher	1 Chr 7:20-21
 Num	26	37	*	Num 1:32-33|Num 2:18-19
 Num	26	38	descendants of Benjamin	1 Chr 7:6-12
 Num	26	38	Ahiram	Gen 46:2
-Num	26	38		1 Chr 8:1
+Num	26	38	Ahiram	1 Chr 8:1
 Num	26	39	Shupham	Gen 46:21
 Num	26	40	Ard and Naaman	1 Chr 8:3
 Num	26	41	*	Num 1:36-37|Num 2:22-23|Gen 46:21
@@ -7116,11 +7116,11 @@ Num	31	53	*	Deut 20:14
 Num	31	54	a memorial	Num 16:40|Exod 30:16|Josh 4:7|Ps 18:49|Ps 103:1-2|Ps 115:1|Ps 145:7|Zech 6:14|Luke 22:19|Acts 10:4
 Num	32	1	the Reubenites and Gadites	Num 2:10-15|Num 26:5-7,15-18|Gen 29:32|Gen 30:10-11
 Num	32	1	Jazer	Num 32:3,35|Num 21:32
-Num	32	1		Josh 13:25|2 Sam 24:5|Isa 16:8-9
+Num	32	1	Jazer	Josh 13:25|2 Sam 24:5|Isa 16:8-9
 Num	32	1	region	Num 32:26|Gen 13:2,5,10-11|Gen 47:4|Jer 50:19|Mic 7:14|1 John 2:16
 Num	32	3	Ataroth	Num 32:1,34-38|Josh 13:17|Isa 15:2-4|Jer 48:22-23
 Num	32	3	Nimrah	Isa 15:6
-Num	32	3		Num 21:25-26,28|Judg 11:26|Neh 9:22|Isa 15:4|Isa 16:8-9|Jer 48:2,34,45
+Num	32	3	Nimrah	Num 21:25-26,28|Judg 11:26|Neh 9:22|Isa 15:4|Isa 16:8-9|Jer 48:2,34,45
 Num	32	3	Sebam	Josh 13:19|Isa 16:8|Jer 48:32
 Num	32	4	which the LORD conquered before the congregation of Israel	Num 21:24,34|Deut 2:24-35
 Num	32	5	found favor	Gen 19:19|Ruth 2:10|1 Sam 20:3|2 Sam 14:22|Esth 5:2|Jer 31:2
@@ -7201,7 +7201,7 @@ Num	33	31	Bene-jaakan	Gen 36:27|Deut 10:6|1 Chr 1:43
 Num	33	32	Hor-haggidgad	Deut 10:7
 Num	33	33	Jotbathah	Deut 10:7
 Num	33	35	Ezion-geber	Num 14:25|Deut 2:8|1 Kgs 9:26|1 Kgs 22:48
-Num	33	35		2 Chr 20:36
+Num	33	35	Ezion-geber	2 Chr 20:36
 Num	33	36	Wilderness of Zin	Num 13:21|Num 20:1|Num 27:14|Deut 32:51
 Num	33	37	Kadesh	Num 20:22-23|Num 21:4
 Num	33	38	*	Num 20:24-28|Deut 10:6|Deut 32:50
@@ -7211,7 +7211,7 @@ Num	33	43	camped at Oboth	Num 21:10
 Num	33	44	Iye-abarim	Num 21:11
 Num	33	46	Dibon-gad	Num 32:34|Isa 15:2|Jer 48:18
 Num	33	46	Almon-diblathaim	Jer 48:22
-Num	33	46		Ezek 6:14
+Num	33	46	Almon-diblathaim	Ezek 6:14
 Num	33	47	mountains	Num 21:20|Deut 32:49|Deut 34:1
 Num	33	48	plains of Moab	Num 22:1
 Num	33	49	Beth-jeshimoth	Josh 13:20|Ezek 25:9
@@ -7242,8 +7242,8 @@ Num	34	8	Lebo-hamath	Num 13:21|Josh 13:5-6|2 Sam 8:9|2 Kgs 14:25|Jer 39:5|Ezek 4
 Num	34	9	Hazar-enan	Ezek 47:17
 Num	34	11	Riblah	2 Kgs 23:33|2 Kgs 25:6|Jer 39:5-6|Jer 52:10,26-27
 Num	34	11	Sea of Chinnereth	Deut 3:17|Josh 11:2
-Num	34	11		Josh 19:35|Matt 14:34|Luke 5:1
-Num	34	11		John 6:1
+Num	34	11	Sea of Chinnereth	Josh 19:35|Matt 14:34|Luke 5:1
+Num	34	11	Sea of Chinnereth	John 6:1
 Num	34	12	Salt Sea	Num 34:3|Gen 13:10|Gen 14:3|Gen 19:24-26
 Num	34	13	this land	Num 34:1|Josh 14:1-2
 Num	34	14	*	Num 32:23,33|Deut 3:12-17|Josh 13:8-12|Josh 14:2-3
@@ -7384,7 +7384,7 @@ Deut	2	7	watched over	Job 23:10|Ps 1:6|Ps 31:7|John 10:27
 Deut	2	7	forty years	Deut 8:2-4|Deut 29:5|Neh 9:21|Luke 22:35
 Deut	2	8	passed by	Num 20:20-21|Judg 11:18
 Deut	2	8	Elath	1 Kgs 9:26
-Deut	2	8		2 Kgs 14:22|2 Kgs 16:6
+Deut	2	8	Elath	2 Kgs 14:22|2 Kgs 16:6
 Deut	2	9	harass the Moabites	Num 22:4|Judg 11:17|2 Chr 20:10
 Deut	2	9	Ar	Deut 2:5|Num 21:15,28
 Deut	2	9	descendants	Deut 2:19|Gen 19:36-37|Ps 83:8
@@ -7406,7 +7406,7 @@ Deut	2	21	LORD destroyed	Deut 2:22|Judg 11:24|Jer 27:7-8|Hab 1:10-11
 Deut	2	22	Esau	Gen 36:8
 Deut	2	22	Horites	Deut 2:12|Gen 14:6|Gen 36:20-30|1 Chr 1:38-42
 Deut	2	23	Avvim	Josh 13:3
-Deut	2	23		1 Kgs 4:24|Jer 25:20|Zeph 2:4|Zech 9:5
+Deut	2	23	Avvim	1 Kgs 4:24|Jer 25:20|Zeph 2:4|Zech 9:5
 Deut	2	23	Gaza	Gen 10:14|Jer 47:4|Amos 9:7|Acts 17:26
 Deut	2	24	Arnon Valley	Deut 2:36|Num 21:13-15|Judg 11:18-21
 Deut	2	24	delivered into your hand	Josh 6:16|2 Chr 36:23|Ezra 1:2|Jer 27:5|Ezek 29:20|Dan 2:38|Dan 4:17
@@ -7446,7 +7446,7 @@ Deut	3	10	cities of the plateau	Deut 4:49
 Deut	3	10	Edrei	Num 21:33|Josh 12:4-5|Josh 13:11-12,31
 Deut	3	11	Rephaim	Gen 14:5
 Deut	3	11	Rabbah	2 Sam 12:26|Jer 49:2|Ezek 21:20|Amos 1:14
-Deut	3	11	nine cubits long	1 Sam 17:4|Amos 2:9
+Deut	3	11	Rabbah	1 Sam 17:4|Amos 2:9
 Deut	3	12	Aroer	Deut 2:36|Deut 4:48|Num 32:33-38|Josh 12:2-6|Josh 13:8-12,14-28|2 Kgs 10:33
 Deut	3	13	the rest	Num 32:39-42|Josh 13:29-32|1 Chr 5:23-26
 Deut	3	14	Jair	1 Chr 2:21-23
@@ -8973,7 +8973,7 @@ Deut	34	10	face to face	Deut 5:4-5|Exod 33:11|Num 12:6-8
 Deut	34	11	signs and wonders	Deut 4:34|Deut 7:19|Ps 78:43-58|Ps 105:26-38
 Josh	1	1	the death	Josh 12:6|Deut 33:1|Deut 34:5|Acts 13:36-37|Rom 1:1|Titus 1:1|Jas 1:1|Rev 1:18
 Josh	1	1	Joshua	Exod 17:9-13|Num 13:8,16|Deut 1:38|Deut 31:3,23|Deut 34:9|Acts 7:45
-Josh	1	1	assistant	Exod 24:13|Num 11:28|1 Kgs 19:16|2 Kgs 3:11|2 Kgs 4:27-29|2 Kgs 5:25-27|Matt 20:26-27|Luke 16:10
+Josh	1	1	Joshua	Exod 24:13|Num 11:28|1 Kgs 19:16|2 Kgs 3:11|2 Kgs 4:27-29|2 Kgs 5:25-27|Matt 20:26-27|Luke 16:10
 Josh	1	2	Moses My servant	Josh 1:1|Isa 42:1|Heb 3:5-6|Heb 7:23-24
 Josh	1	2	arise	Num 27:16-21|Deut 3:28|Deut 31:7
 Josh	1	3	*	Josh 14:9|Deut 11:24|Titus 1:2
@@ -9085,7 +9085,7 @@ Josh	3	15	harvest season	Josh 5:10-12|Lev 23:10-16|Deut 16:1-9
 Josh	3	16	backed up	Josh 3:13|Ps 29:10|Ps 77:19|Ps 114:3|Matt 8:26-27|Matt 14:24-33
 Josh	3	16	Zarethan	1 Kgs 4:12
 Josh	3	16	Zarethan	1 Kgs 7:46
-Josh	3	16	Salt Sea	Josh 15:2|Gen 14:3|Num 34:3|Deut 3:17
+Josh	3	16	Zarethan	Josh 15:2|Gen 14:3|Num 34:3|Deut 3:17
 Josh	3	17	stood firm	Josh 4:3|2 Kgs 2:8
 Josh	3	17	all Israel	Exod 14:22,29|Ps 66:6|Isa 25:8|Heb 11:29
 Josh	4	1	finished crossing	Josh 3:17|Deut 27:2
@@ -9203,11 +9203,11 @@ Josh	6	27	the LORD	Josh 1:5,9|Gen 39:2-3,21|Deut 31:6|Matt 18:20|Matt 28:20|Acts
 Josh	6	27	his fame	Josh 9:1,3,9|1 Sam 2:30|2 Sam 7:9|Matt 4:24|Matt 14:1
 Josh	7	1	acted unfaithfully	Josh 7:20-21|Josh 22:16|2 Chr 24:18|Ezra 9:6|Dan 9:7
 Josh	7	1	Achan	Josh 22:20|1 Chr 2:6-7
-Josh	7	1		Josh 6:17-18
+Josh	7	1	Achan	Josh 6:17-18
 Josh	7	1	anger	Josh 22:18|2 Sam 24:1|1 Chr 21:7|Eccl 9:18|Jonah 1:7|1 Cor 5:1-6|Heb 12:15-16
 Josh	7	2	Ai	Josh 12:9|Gen 12:8
-Josh	7	2		Neh 11:31
-Josh	7	2		Josh 18:12|Gen 28:19|Hos 4:15
+Josh	7	2	Ai	Neh 11:31
+Josh	7	2	Ai	Josh 18:12|Gen 28:19|Hos 4:15
 Josh	7	2	Go up	Josh 2:1|Prov 20:18|Prov 24:6|Matt 10:16|Eph 5:15
 Josh	7	3	wear out	Prov 13:4|Prov 21:25|Luke 13:24|Heb 4:11|Heb 6:11-12|2 Pet 1:5,10
 Josh	7	4	fled	Lev 26:17|Deut 28:25|Deut 32:30|Isa 30:17|Isa 59:2
@@ -9437,8 +9437,8 @@ Josh	11	1	Jabin	Josh 11:10|Josh 12:19|Josh 19:36|Judg 4:2,17
 Josh	11	1	he sent word	Josh 10:3-4|Ps 2:1-4|Ps 83:1-3|Isa 26:11|Isa 43:2,5-7
 Josh	11	2	north	Josh 11:21|Josh 10:6,40|Luke 1:39
 Josh	11	2	Chinnereth	Josh 12:3|Num 34:11
-Josh	11	2		Luke 5:1
-Josh	11	2		Josh 12:23|Josh 17:11|Judg 1:27|1 Kgs 4:11
+Josh	11	2	Chinnereth	Luke 5:1
+Josh	11	2	Chinnereth	Josh 12:23|Josh 17:11|Judg 1:27|1 Kgs 4:11
 Josh	11	3	Jebusites	Josh 15:63|Num 13:29|2 Sam 24:16
 Josh	11	3	Hivites	Judg 3:3
 Josh	11	3	Hermon	Josh 13:11|Deut 4:48|Ps 89:12|Ps 133:3|Song 4:8
@@ -9489,7 +9489,7 @@ Josh	12	1	Mount Hermon	Josh 11:3,17|Deut 3:8-9|Deut 4:48|Ps 133:3
 Josh	12	2	Sihon	Num 21:23-30|Deut 2:24-37|Deut 3:6-17|Neh 9:22|Ps 135:11|Ps 136:19-20
 Josh	12	2	Jabbok River	Gen 32:22|Judg 11:13,22
 Josh	12	3	Sea of Chinnereth	Josh 11:2|Deut 3:17|John 6:1
-Josh	12	3	Salt Sea	Josh 3:16|Josh 15:2,5|Gen 14:3|Gen 19:25|Deut 3:17
+Josh	12	3	Sea of Chinnereth	Josh 3:16|Josh 15:2,5|Gen 14:3|Gen 19:25|Deut 3:17
 Josh	12	3	Beth-jeshimoth	Josh 13:20
 Josh	12	3	slopes of Pisgah	Num 21:20|Deut 3:17|Deut 4:49
 Josh	12	4	Og king of Bashan	Num 21:33-35|Deut 3:1-7,10
@@ -9736,7 +9736,7 @@ Josh	17	1	Gilead	Num 26:29|Num 32:33,40|Deut 3:13-15
 Josh	17	2	the rest	Num 26:29-32
 Josh	17	2	clans	Judg 6:11|Judg 8:2|1 Chr 7:18
 Josh	17	2	Abiezer	Num 26:30
-Josh	17	2		Num 26:31
+Josh	17	2	Abiezer	Num 26:31
 Josh	17	2	Hepher	Num 26:32
 Josh	17	3	*	Num 26:33|Num 27:1|Num 36:2-11
 Josh	17	4	Eleazar	Josh 14:1|Num 34:17-29
@@ -9808,13 +9808,13 @@ Josh	18	23	Ophrah	1 Sam 13:17
 Josh	18	24	Geba	Josh 21:17|Ezra 2:26|Neh 7:30
 Josh	18	25	Gibeon	Josh 9:17|Josh 10:2|1 Kgs 3:4-5|1 Kgs 9:2|Isa 28:21
 Josh	18	25	Ramah	1 Sam 1:1
-Josh	18	25		Josh 7:17|Josh 15:34|Jer 31:15|Matt 27:57
+Josh	18	25	Ramah	Josh 7:17|Josh 15:34|Jer 31:15|Matt 27:57
 Josh	18	26	Mizpeh	Judg 10:17
 Josh	18	26	Chephirah	Josh 9:17|Ezra 2:25
 Josh	18	28	Zelah	2 Sam 21:14
 Josh	18	28	Jebus	Josh 18:16|Josh 15:8,63|2 Sam 5:8
 Josh	18	28	Gibeah	Judg 19:12-15|Judg 20:4-5|1 Sam 10:26|1 Sam 13:15-16|Isa 10:29|Hos 10:9
-Josh	18	28		Num 26:54|Num 33:54
+Josh	18	28	Gibeah	Num 26:54|Num 33:54
 Josh	19	1	second lot	Josh 18:6-11
 Josh	19	1	within	Josh 19:9|Gen 49:5-7
 Josh	19	2	Beersheba (or Sheba), Moladah	Josh 15:28|Gen 21:31|1 Chr 4:28-30
@@ -9827,7 +9827,7 @@ Josh	19	5	Hazar-susah	1 Chr 4:31
 Josh	19	6	Beth-lebaoth	Josh 15:32
 Josh	19	7	Ain	Josh 15:32
 Josh	19	7	Rimmon	Num 33:19-20|1 Chr 4:32
-Josh	19	7		Josh 15:42
+Josh	19	7	Rimmon	Josh 15:42
 Josh	19	8	Baalath-beer	1 Chr 4:33
 Josh	19	8	Ramah	1 Sam 30:27
 Josh	19	9	too large	Exod 16:18|2 Cor 8:14-15
@@ -9836,7 +9836,7 @@ Josh	19	10	Zebulun	Gen 49:13|Deut 33:18-19
 Josh	19	11	Jokneam	Josh 12:22|1 Kgs 4:12|1 Chr 6:68
 Josh	19	12	Chisloth-tabor	Josh 19:22|Judg 4:6,12|Ps 89:12
 Josh	19	12	Daberath	Josh 21:28
-Josh	19	12		1 Chr 6:72
+Josh	19	12	Daberath	1 Chr 6:72
 Josh	19	13	Gath-hepher	2 Kgs 14:25
 Josh	19	15	Kattath	Josh 21:34-35|Judg 1:30
 Josh	19	15	Nahalal	Josh 11:1|Josh 12:20
@@ -9850,11 +9850,11 @@ Josh	19	24	the tribe of Asher	Luke 2:26-38
 Josh	19	25	Helkath	2 Sam 2:16
 Josh	19	25	Achshaph	Josh 11:1|Josh 12:20
 Josh	19	26	Mishal	Josh 21:30|1 Chr 6:74
-Josh	19	26	Carmel	1 Sam 15:12|1 Kgs 18:20,42|Song 7:5|Isa 33:9|Isa 35:2|Isa 37:24|Jer 46:18
+Josh	19	26	Mishal	1 Sam 15:12|1 Kgs 18:20,42|Song 7:5|Isa 33:9|Isa 35:2|Isa 37:24|Jer 46:18
 Josh	19	27	Beth-dagon	1 Sam 5:2
 Josh	19	27	Cabul	1 Kgs 9:13
 Josh	19	28	Kanah	John 2:1,11|John 4:46
-Josh	19	28	Sidon	Josh 11:8|Judg 1:31|Isa 23:2,4,12
+Josh	19	28	Kanah	Josh 11:8|Judg 1:31|Isa 23:2,4,12
 Josh	19	29	Tyre	2 Sam 5:11|Isa 23:1-18|Ezek 26:1-21
 Josh	19	29	Achzib	Gen 38:5|Judg 1:31|Mic 1:14
 Josh	19	30	Aphek	Josh 12:18|Josh 13:4|1 Sam 4:1|1 Kgs 20:30
@@ -9864,12 +9864,12 @@ Josh	19	33	Zaanannim	Judg 4:11
 Josh	19	34	turned	Deut 33:23
 Josh	19	34	Aznoth-tabor	Josh 19:12,22
 Josh	19	35	Hammath	Gen 10:18|Num 13:21|Num 34:8|Num 34:8|1 Kgs 8:65
-Josh	19	35		Josh 11:2
+Josh	19	35	Hammath	Josh 11:2
 Josh	19	35	Chinnereth	Josh 13:27|Mark 6:53
 Josh	19	36	Hazor	Josh 11:1,20|Josh 12:19
 Josh	19	37	Kedesh	Josh 12:22|Josh 20:7
 Josh	19	41	Zorah	Josh 15:33
-Josh	19	41		Judg 13:2,25|Judg 16:31|Judg 18:2|1 Chr 2:53|2 Chr 11:10
+Josh	19	41	Zorah	Judg 13:2,25|Judg 16:31|Judg 18:2|1 Chr 2:53|2 Chr 11:10
 Josh	19	42	Shaalabbin	Judg 1:35
 Josh	19	42	Aijalon	Josh 10:12|Josh 21:24|1 Sam 14:31
 Josh	19	43	Timnah	Gen 38:12|Judg 14:1-2
@@ -9882,7 +9882,7 @@ Josh	19	47	territory	Judg 1:34-35|Judg 18:1-29
 Josh	19	47	renamed it	Judg 18:7,27,29
 Josh	19	49	gave	Ezek 45:7-8
 Josh	19	50	Timnath-serah	Josh 24:30|Judg 2:9
-Josh	19	50		1 Chr 7:24
+Josh	19	50	Timnath-serah	1 Chr 7:24
 Josh	19	51	These are the inheritances	Josh 14:1|Num 34:17-29|Ps 47:3-4|Matt 20:23|Matt 25:34|John 14:2-3|John 17:2|Heb 4:8-9
 Josh	19	51	at Shiloh	Josh 18:1,10|Gen 49:10|Judg 21:19,21|1 Sam 1:3|Ps 78:60|Jer 7:12-14
 Josh	20	1	said	Josh 5:14|Josh 6:2|Josh 7:10|Josh 13:1-7
@@ -9927,7 +9927,7 @@ Josh	21	13	Libnah	Josh 10:29|Josh 15:42|1 Chr 6:57|Isa 37:8
 Josh	21	14	Jattir	Josh 15:48|1 Sam 30:27-28
 Josh	21	14	Eshtemoa	Josh 15:50
 Josh	21	15	Holon	Josh 15:51|1 Chr 6:58
-Josh	21	15	Debir	Josh 12:13|Josh 15:49
+Josh	21	15	Holon	Josh 12:13|Josh 15:49
 Josh	21	16	Ain	Josh 15:42|1 Chr 6:59
 Josh	21	16	Juttah	Josh 15:55
 Josh	21	16	Beth-shemesh	Josh 15:10|1 Sam 6:9,12|1 Chr 6:59
@@ -9941,13 +9941,13 @@ Josh	21	21	Gezer	Josh 16:10|1 Kgs 9:15-17|1 Chr 6:67
 Josh	21	22	Beth-horon	Josh 16:3,5|Josh 18:13-14|1 Chr 6:68
 Josh	21	23	Elteke	Josh 19:44-45
 Josh	21	24	Aijalon	Josh 10:12|Josh 19:42
-Josh	21	24	Gath-rimmon	1 Chr 6:69
+Josh	21	24	Aijalon	1 Chr 6:69
 Josh	21	25	Taanach	Josh 17:11|Judg 5:19
 Josh	21	27	Golan	Josh 20:8|Deut 1:4|Deut 4:43|1 Chr 6:71
 Josh	21	28	Daberath	Josh 19:12|1 Chr 6:72-73
 Josh	21	29	Jarmuth	Josh 10:3,23|Josh 12:11
 Josh	21	30	Mishal	Josh 19:25-28
-Josh	21	30	Abdon	1 Chr 6:74-75
+Josh	21	30	Mishal	1 Chr 6:74-75
 Josh	21	31	Rehob	Judg 1:31|Judg 18:21|1 Chr 6:75
 Josh	21	32	Kedesh	Josh 19:37|Josh 20:7|1 Chr 6:76
 Josh	21	32	Hammoth-dor	Josh 19:35
@@ -10144,7 +10144,7 @@ Judg	1	16	City of Palms	Judg 3:13|Deut 34:3|2 Chr 28:16
 Judg	1	16	near Arad	Num 21:1|Josh 12:14
 Judg	1	16	went to live	Num 10:29-32|1 Sam 15:6
 Judg	1	17	Zephath	2 Chr 14:10
-Judg	1	17	Hormah	Num 14:45|Num 21:3|Josh 19:4
+Judg	1	17	Zephath	Num 14:45|Num 21:3|Josh 19:4
 Judg	1	18	Gaza	Judg 3:3|Judg 16:1-2,21|Exod 23:31|Josh 11:22|Josh 13:3|Josh 15:45-47|1 Sam 6:17
 Judg	1	19	LORD was with	Judg 1:2|Judg 6:12-13|Gen 39:2,21|Josh 1:5,9|Josh 14:12|2 Sam 5:10|2 Kgs 18:7|Ps 46:7,11|Ps 60:12|Eccl 9:11|Isa 7:14|Isa 8:10|Isa 41:10,14-15|Matt 1:23|Rom 8:31
 Judg	1	19	could not drive out	Judg 1:27-32|Josh 7:12|Matt 14:30-31|Matt 17:19-20|Phil 4:13
@@ -10457,7 +10457,7 @@ Judg	6	31	contending	Exod 23:2|Num 14:6|Eph 5:11
 Judg	6	31	put to death	Deut 13:5-18|Deut 17:2-7|1 Kgs 18:40
 Judg	6	31	If Baal is a god	1 Kgs 18:27,29|Ps 115:4-7|Isa 41:23|Isa 46:1,7|Jer 10:5,11|1 Cor 8:4
 Judg	6	32	Jerubbaal	1 Sam 12:11|2 Sam 11:21
-Judg	6	32		Jer 11:13|Hos 9:10
+Judg	6	32	Jerubbaal	Jer 11:13|Hos 9:10
 Judg	6	33	gathered together	Ps 3:1|Ps 27:2-3|Ps 118:10-12|Isa 8:9-10|Rom 8:35-39
 Judg	6	33	people of the east	Judg 6:3|Judg 8:10-11|1 Chr 5:19|Job 1:3
 Judg	6	33	crossed over	Judg 7:24|Josh 3:16
@@ -10672,7 +10672,7 @@ Judg	10	17	Mizpah	Judg 11:11,29|Gen 31:49
 Judg	10	18	Whoever	Judg 1:1|Judg 11:5-8|Isa 3:1-8|Isa 34:12
 Judg	10	18	will be the head	Judg 11:11|Judg 12:7|1 Sam 17:25
 Judg	11	1	Jephthah	Heb 11:32
-Judg	11	1	mighty man of valor	Judg 6:12|2 Kgs 5:1
+Judg	11	1	Jephthah	Judg 6:12|2 Kgs 5:1
 Judg	11	2	drove Jephthah out	Gen 12:10|Deut 23:2|Gal 4:30
 Judg	11	2	another woman	Prov 2:16|Prov 5:3,20|Prov 6:24-26
 Judg	11	3	worthless men	Judg 9:4|1 Sam 22:2|1 Sam 27:2|1 Sam 30:22-24|Job 30:1-10|Acts 17:5
@@ -10928,7 +10928,7 @@ Judg	18	5	of God	Judg 18:14|Judg 17:5,13
 Judg	18	6	Go in peace	1 Kgs 22:6,12,15|Jer 23:21-22,32
 Judg	18	6	watching over	Deut 11:12|Ps 33:18|1 Thess 3:11
 Judg	18	7	Laish	Josh 19:47
-Judg	18	7		Judg 18:27-28|Rev 18:7
+Judg	18	7	Laish	Judg 18:27-28|Rev 18:7
 Judg	18	7	ruler	1 Sam 3:13|1 Kgs 1:6|Rom 13:3|1 Pet 2:14
 Judg	18	8	Zorah and Eshtaol	Judg 18:2,11|Judg 13:2|Judg 16:31
 Judg	18	9	Come on	Num 13:30|Num 14:7-9|Josh 2:23-24
@@ -10958,7 +10958,7 @@ Judg	18	27	burned down	Josh 11:11
 Judg	18	28	no one to deliver	2 Sam 14:6|Ps 7:2|Ps 50:22|Dan 3:15-17
 Judg	18	28	far from	Judg 18:1,7|Josh 11:8|Isa 23:4,12
 Judg	18	28	Beth-rehob	Num 13:21
-Judg	18	28		2 Sam 10:6
+Judg	18	28	Beth-rehob	2 Sam 10:6
 Judg	18	29	Dan	Judg 20:1|Gen 14:14|Josh 19:47|2 Sam 17:11|1 Kgs 12:29-30|1 Kgs 15:20
 Judg	18	29	born	Gen 30:6|Gen 32:28
 Judg	18	30	set up	Exod 20:4|Lev 26:1|Deut 17:2-7|Deut 27:15|Deut 31:16,29|Josh 19:40-48|Ps 78:58-61
@@ -11771,7 +11771,7 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 1 Sam	13	2	in Gibeah	1 Sam 10:26|1 Sam 15:34|Josh 18:28|Judg 19:12|2 Sam 21:6|Isa 10:29
 1 Sam	13	3	outpost	1 Sam 10:5|1 Sam 14:1-6|2 Sam 23:14
 1 Sam	13	3	Geba	Josh 18:24
-1 Sam	13	3		Josh 21:17|Isa 10:29|Zech 14:10
+1 Sam	13	3	Geba	Josh 21:17|Isa 10:29|Zech 14:10
 1 Sam	13	3	blew	Judg 3:27|Judg 6:34|2 Sam 2:28|2 Sam 20:1
 1 Sam	13	4	become a stench	Gen 34:30|Gen 46:34|Exod 5:21|Zech 11:8
 1 Sam	13	4	at Gilgal	1 Sam 10:8|1 Sam 11:14-15|Josh 5:9
@@ -11809,7 +11809,7 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 1 Sam	14	1	did not tell	1 Sam 25:19|Judg 6:27|Judg 14:6|Mic 7:5
 1 Sam	14	2	outskirts	1 Sam 13:15-16|Isa 10:28-29
 1 Sam	14	3	Ahijah	1 Sam 22:9-12,20
-1 Sam	14	3		1 Sam 4:21
+1 Sam	14	3	Ahijah	1 Sam 4:21
 1 Sam	14	3	wearing	1 Sam 2:28|Exod 28:26-32
 1 Sam	14	4	pass	1 Sam 13:23
 1 Sam	14	6	uncircumcised	1 Sam 17:26,36|Gen 17:7-11|Judg 15:18|2 Sam 1:20|Jer 9:23,26|Eph 2:11-12|Phil 3:3
@@ -11888,7 +11888,7 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 1 Sam	15	3	put to death	Exod 20:5|Num 31:17|Isa 14:21-22
 1 Sam	15	3	oxen and sheep	Gen 3:17-18|Rom 8:20-22
 1 Sam	15	4	Telaim	Josh 15:24
-1 Sam	15	4	numbered	1 Sam 11:8|1 Sam 13:15
+1 Sam	15	4	Telaim	1 Sam 11:8|1 Sam 13:15
 1 Sam	15	6	Kenites	1 Sam 27:10|Num 24:21-22|Judg 1:16|Judg 4:11|Judg 5:24|1 Chr 2:55
 1 Sam	15	6	get away	Gen 18:25|Gen 19:12-16|Num 16:26-27,34|Prov 9:6|Acts 2:40|2 Cor 6:17|Rev 18:14
 1 Sam	15	6	showed kindness	Exod 18:9-10,19|Num 10:29-32|2 Tim 1:16
@@ -11960,14 +11960,14 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 1 Sam	16	4	come in peace	1 Kgs 2:13|2 Kgs 9:22|1 Chr 12:17-18
 1 Sam	16	5	Consecrate yourselves	Exod 19:10,14-15|Lev 20:7-8|Num 11:8|Josh 3:5|Josh 7:13|2 Chr 30:17-20|Job 1:5|Ps 26:2-6|Joel 2:16|1 Cor 11:28
 1 Sam	16	6	Eliab	1 Sam 17:13,22|1 Chr 2:13|1 Chr 27:18
-1 Sam	16	6		Judg 8:18|1 Kgs 12:26
+1 Sam	16	6	Eliab	Judg 8:18|1 Kgs 12:26
 1 Sam	16	7	Do not consider	1 Sam 9:2|1 Sam 10:23-24|2 Sam 14:25|Ps 147:10-11|Prov 31:30
 1 Sam	16	7	does not see	Job 10:4|Isa 55:8-9|Luke 16:15|1 Pet 2:4|1 Pet 3:4
 1 Sam	16	7	sees	John 7:24|2 Cor 10:7,10
 1 Sam	16	7	heart	1 Kgs 8:39|1 Chr 28:9|2 Chr 16:9|Ps 7:9|Ps 139:2|Prov 15:11|Prov 16:2|Jer 11:20|Jer 17:10|Jer 20:12|Acts 1:24|Heb 4:13|Rev 2:23
 1 Sam	16	8	Abinadab	1 Sam 17:13|1 Chr 2:13
 1 Sam	16	9	Shammah	1 Sam 17:13|2 Sam 13:3
-1 Sam	16	9		1 Chr 2:13
+1 Sam	16	9	Shammah	1 Chr 2:13
 1 Sam	16	10	seven	1 Chr 2:13-15
 1 Sam	16	11	youngest	1 Sam 17:12-15,28|2 Sam 7:8|1 Chr 17:7|Ps 78:70-71
 1 Sam	16	12	ruddy	1 Sam 17:42|Song 5:10|Lam 4:7|Acts 7:20|Heb 11:23
@@ -11990,8 +11990,8 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 1 Sam	16	23	Saul	1 Sam 18:10-11|Matt 12:43-45|Luke 11:24-26
 1 Sam	17	1	gathered	1 Sam 7:7|1 Sam 13:5|1 Sam 14:46,52|Judg 3:3
 1 Sam	17	1	at Socoh	Josh 15:35
-1 Sam	17	1		2 Chr 11:7
-1 Sam	17	1		2 Chr 28:18
+1 Sam	17	1	at Socoh	2 Chr 11:7
+1 Sam	17	1	at Socoh	2 Chr 28:18
 1 Sam	17	1	between Socoh	Josh 10:10-11|Josh 15:35|Jer 34:7
 1 Sam	17	1	Ephes-dammim	1 Chr 11:13
 1 Sam	17	2	Valley of Elah	1 Sam 17:19|1 Sam 21:9
@@ -12226,8 +12226,8 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 1 Sam	20	42	departed	1 Sam 23:18
 1 Sam	21	1	Nob	1 Sam 22:19|Neh 11:32|Isa 10:32
 1 Sam	21	1	Ahimelech	1 Sam 14:3
-1 Sam	21	1		1 Sam 22:9-19
-1 Sam	21	1		Mark 2:26
+1 Sam	21	1	Ahimelech	1 Sam 22:9-19
+1 Sam	21	1	Ahimelech	Mark 2:26
 1 Sam	21	1	trembled	1 Sam 16:4
 1 Sam	21	2	The king	1 Sam 19:17|1 Sam 22:22|Gen 27:20,24|1 Kgs 13:18|Ps 119:29|Gal 2:12|Col 3:9
 1 Sam	21	3	on hand	1 Sam 21:4|Judg 9:29|Isa 3:6
@@ -12655,10 +12655,10 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 1 Sam	30	26	gift	1 Sam 25:27|Gen 33:11|2 Kgs 5:15|2 Cor 9:5
 1 Sam	30	27	Bethel	Gen 28:19|Josh 16:2|Judg 1:22-23|1 Kgs 12:29
 1 Sam	30	27	Ramoth Negev	Josh 19:8
-1 Sam	30	27	Jattir	Josh 15:48|Josh 21:14
+1 Sam	30	27	Ramoth Negev	Josh 15:48|Josh 21:14
 1 Sam	30	28	Aroer	Josh 13:16
 1 Sam	30	28	Eshtemoa	Josh 15:50
-1 Sam	30	28		Josh 21:14
+1 Sam	30	28	Eshtemoa	Josh 21:14
 1 Sam	30	29	Racal	1 Sam 23:19
 1 Sam	30	29	Jerahmeelites	1 Sam 27:10
 1 Sam	30	29	Kenites	Judg 1:16
@@ -12753,7 +12753,7 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 2 Sam	2	7	be strong and courageous	2 Sam 10:12|Gen 15:1|1 Sam 4:9|1 Sam 31:7,12|1 Cor 16:13|Eph 6:10
 2 Sam	2	8	Abner	1 Sam 14:50|1 Sam 17:55|1 Sam 26:14
 2 Sam	2	8	Ish-bosheth	2 Sam 3:7-8|2 Sam 4:5-6|1 Chr 8:33|1 Chr 9:39
-2 Sam	2	8	Mahanaim	2 Sam 17:26-27|Gen 32:2
+2 Sam	2	8	Ish-bosheth	2 Sam 17:26-27|Gen 32:2
 2 Sam	2	9	Gilead	Num 32:1-42|Josh 13:8-11|Ps 108:8
 2 Sam	2	9	Asher	Gen 30:13|Num 1:40
 2 Sam	2	9	Jezreel	Josh 19:18
@@ -12790,7 +12790,7 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 2 Sam	3	2	Amnon	2 Sam 13:1-29|Gen 49:3-4
 2 Sam	3	2	Ahinoam	1 Sam 25:43
 2 Sam	3	3	Chileab	1 Chr 3:1
-2 Sam	3	3	Abigail	2 Sam 2:2|1 Sam 25:3,42
+2 Sam	3	3	Chileab	2 Sam 2:2|1 Sam 25:3,42
 2 Sam	3	3	Absalom	2 Sam 13:20-28|2 Sam 14:24-33|2 Sam 15:1-18|2 Sam 17:1-14|2 Sam 18:9-18,33
 2 Sam	3	3	Talmai	2 Sam 13:37-38
 2 Sam	3	3	Geshur	Deut 3:14|Josh 13:13|1 Sam 27:8
@@ -12920,17 +12920,17 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 2 Sam	5	24	sound	2 Kgs 7:6
 2 Sam	5	24	move quickly	Judg 4:14|Judg 7:15|1 Sam 14:9-12|1 Chr 14:15|Phil 2:11-12
 2 Sam	5	25	Gibeon	1 Chr 14:16
-2 Sam	5	25	Gezer	Josh 16:10
+2 Sam	5	25	Gibeon	Josh 16:10
 2 Sam	6	1	*	2 Sam 5:1|1 Kgs 8:1|1 Chr 13:1-4|Ps 132:1-6
 2 Sam	6	2	Baale	Josh 15:9-10,60
-2 Sam	6	2		1 Sam 7:1|1 Chr 13:5-6
+2 Sam	6	2	Baale	1 Sam 7:1|1 Chr 13:5-6
 2 Sam	6	2	called by the Name	Lev 24:11-16|Isa 47:4|Isa 54:5
 2 Sam	6	2	enthroned	Exod 25:18-22|1 Sam 4:4|1 Kgs 8:6-7|Ps 80:1|1 Pet 1:12
 2 Sam	6	3	on a new cart	Num 4:5-12|Num 7:9|1 Sam 6:7
 2 Sam	6	4	*	1 Sam 7:1-2|1 Chr 13:7
 2 Sam	6	5	celebrating before the LORD	1 Sam 10:5|1 Sam 16:16|2 Kgs 3:15|1 Chr 13:8|1 Chr 15:10-24|Ps 47:5|Ps 68:25-27|Ps 150:3-5|Dan 3:5,7,10,15|Amos 5:23|Amos 6:5
 2 Sam	6	6	Nacon	1 Chr 13:9
-2 Sam	6	6	took hold of the ark	Num 4:15,19-20
+2 Sam	6	6	Nacon	Num 4:15,19-20
 2 Sam	6	7	God struck him down	Lev 10:1-3|1 Sam 6:19|1 Chr 13:10|1 Chr 15:2,13|1 Cor 11:30-32
 2 Sam	6	8	became angry	1 Chr 13:11-12|Jonah 4:1,9
 2 Sam	6	9	feared the LORD	Num 17:12-13|1 Sam 5:10-11|1 Sam 6:20|Ps 119:120|Isa 6:5|Luke 5:8-9|1 Pet 3:6
@@ -13044,7 +13044,7 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 2 Sam	8	2	became subject	2 Sam 8:6,12-14|2 Kgs 1:1|2 Kgs 3:4-27|1 Chr 18:2
 2 Sam	8	2	brought him tribute	1 Sam 10:27|2 Chr 26:8|Ps 72:10-11|Isa 36:16
 2 Sam	8	3	Hadadezer	1 Chr 18:3
-2 Sam	8	3		2 Sam 10:6|1 Sam 14:47|1 Kgs 11:23-24|Ps 60:1
+2 Sam	8	3	Hadadezer	2 Sam 10:6|1 Sam 14:47|1 Kgs 11:23-24|Ps 60:1
 2 Sam	8	3	Euphrates River	Gen 15:18|Exod 23:31|Deut 11:24|1 Kgs 4:21|Ps 72:8
 2 Sam	8	4	hamstrung	Deut 17:16|Josh 11:6,9|Ps 20:7|Ps 33:16-17
 2 Sam	8	4	kept	1 Kgs 10:26
@@ -13056,9 +13056,9 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 2 Sam	8	8	Betah	1 Chr 18:8
 2 Sam	8	8	large amount	1 Chr 22:14,16|1 Chr 29:7|2 Chr 4:1-18
 2 Sam	8	9	Toi	1 Chr 18:9
-2 Sam	8	9		Amos 6:2
+2 Sam	8	9	Toi	Amos 6:2
 2 Sam	8	10	Joram	1 Chr 18:10
-2 Sam	8	10		Gen 43:27|Isa 39:1
+2 Sam	8	10	Joram	Gen 43:27|Isa 39:1
 2 Sam	8	10	bless him	1 Sam 13:10|1 Kgs 1:47|Ps 129:8
 2 Sam	8	11	dedicated	1 Kgs 7:51|1 Chr 18:11|1 Chr 22:14-16|1 Chr 26:26-28|1 Chr 29:2|Mic 4:13
 2 Sam	8	12	Edom	2 Sam 10:11,14|2 Sam 12:26-31|1 Chr 18:11
@@ -13082,7 +13082,7 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 2 Sam	9	3	son	2 Sam 4:4|2 Sam 19:26
 2 Sam	9	4	Machir	2 Sam 17:27-29
 2 Sam	9	6	Mephibosheth	1 Chr 8:34|1 Chr 9:40
-2 Sam	9	6	fell facedown in reverence	Gen 18:2|Gen 33:3|1 Sam 20:41|1 Sam 25:23
+2 Sam	9	6	Mephibosheth	Gen 18:2|Gen 33:3|1 Sam 20:41|1 Sam 25:23
 2 Sam	9	7	Do not be afraid	Gen 43:18,23|Gen 50:18-21|1 Sam 12:19-20,24|Isa 35:3-4|Mark 5:33-34|Luke 1:12-13,29-30
 2 Sam	9	7	show you kindness	2 Sam 9:1,3|Ruth 2:11-12|2 Tim 1:16-18
 2 Sam	9	7	eat at my table	2 Sam 9:11|2 Sam 19:28,33|1 Kgs 2:7|Ps 41:9|Jer 25:33-34|Matt 6:11|Luke 22:30|Rev 3:20
@@ -13160,7 +13160,7 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 2 Sam	11	17	fell	2 Sam 12:9|Ps 51:14
 2 Sam	11	21	Abimelech	Judg 9:53
 2 Sam	11	21	Jerubbesheth	Judg 6:32|Judg 7:1
-2 Sam	11	21		2 Sam 3:27,34|Ps 39:8|Isa 14:10|Ezek 16:51-52
+2 Sam	11	21	Jerubbesheth	2 Sam 3:27,34|Ps 39:8|Isa 14:10|Ezek 16:51-52
 2 Sam	11	25	for the sword	Josh 7:8-9|1 Sam 6:9|Eccl 9:1-3,11-12
 2 Sam	11	25	Strengthen	2 Sam 12:26
 2 Sam	11	26	she mourned	2 Sam 3:31|2 Sam 14:2|Gen 27:41
@@ -13281,7 +13281,7 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 2 Sam	14	1	Joab	2 Sam 2:18|1 Chr 2:16
 2 Sam	14	1	longed for Absalom	2 Sam 13:39|2 Sam 18:33|2 Sam 19:2,4|Prov 29:26
 2 Sam	14	2	Tekoa	2 Chr 11:6|2 Chr 20:20|Neh 3:5,27|Jer 6:1|Amos 1:1
-2 Sam	14	2	do not anoint yourself with oil	2 Sam 11:26|Ruth 3:3|Ps 104:15|Eccl 9:8|Matt 6:17
+2 Sam	14	2	Tekoa	2 Sam 11:26|Ruth 3:3|Ps 104:15|Eccl 9:8|Matt 6:17
 2 Sam	14	3	put the words	2 Sam 14:19|Exod 4:15|Num 23:5|Deut 18:18|Isa 51:16|Isa 59:21|Jer 1:9
 2 Sam	14	4	fell facedown	2 Sam 1:2|1 Sam 20:41|1 Sam 25:23
 2 Sam	14	4	Help	2 Kgs 6:26-28|Job 29:12-14|Luke 18:3-5
@@ -13379,7 +13379,7 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 2 Sam	15	21	there will your servant be	Ruth 1:16-17|Prov 17:17|Prov 18:24|Matt 8:19-20|John 6:66-69|Acts 11:23|Acts 21:13|2 Cor 7:3
 2 Sam	15	23	weeping	Rom 12:15
 2 Sam	15	23	Kidron	1 Kgs 2:37|John 18:1
-2 Sam	15	23	wilderness	2 Sam 16:2|Matt 3:1,3|Luke 1:80
+2 Sam	15	23	Kidron	2 Sam 16:2|Matt 3:1,3|Luke 1:80
 2 Sam	15	24	Zadok	2 Sam 15:27,35|2 Sam 8:17|2 Sam 20:25|1 Kgs 1:8|1 Kgs 2:35|1 Kgs 4:2-4|1 Chr 6:8-12|Ezek 48:11
 2 Sam	15	24	carrying	2 Sam 6:13|Num 4:15|Num 7:9|Josh 3:3,6,15-17|Josh 4:16-18|Josh 6:4,6|1 Sam 4:3-5,11|1 Chr 15:2
 2 Sam	15	25	Return	2 Sam 12:10-11|1 Sam 4:3-11|Jer 7:4
@@ -13744,11 +13744,11 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 2 Sam	21	11	told	2 Sam 2:4|Ruth 2:11-12
 2 Sam	21	12	bones of Saul	2 Sam 2:5-7|1 Sam 31:11-13
 2 Sam	21	12	Beth-shan	Josh 17:11
-2 Sam	21	12	public square	1 Sam 31:10
+2 Sam	21	12	Beth-shan	1 Sam 31:10
 2 Sam	21	12	Gilboa	2 Sam 1:6,21|1 Sam 28:4|1 Sam 31:1|1 Chr 10:1,8
 2 Sam	21	14	buried	2 Sam 3:32|2 Sam 4:12
 2 Sam	21	14	Zela	Josh 18:28|1 Sam 10:2
-2 Sam	21	14	answered their prayers	2 Sam 24:25|Exod 32:27-29|Num 25:13|Josh 7:26|1 Kgs 18:40-41|Jer 14:1-7|Joel 2:18-19|Amos 7:1-6|Jonah 1:15|Zech 6:8
+2 Sam	21	14	Zela	2 Sam 24:25|Exod 32:27-29|Num 25:13|Josh 7:26|1 Kgs 18:40-41|Jer 14:1-7|Joel 2:18-19|Amos 7:1-6|Jonah 1:15|Zech 6:8
 2 Sam	21	15	Philistines	2 Sam 5:17,22|1 Chr 20:4
 2 Sam	21	15	exhausted	Josh 14:10-11|Ps 71:9,18|Ps 73:26|Eccl 12:3|Isa 40:28-30|Jer 9:23-24|1 Pet 1:24-25
 2 Sam	21	16	descendant	Gen 6:4|Num 13:32-33|Deut 1:28|Deut 2:10,21|Deut 3:11|Deut 9:2|1 Sam 17:4-5
@@ -13769,7 +13769,7 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 2 Sam	21	21	taunted	1 Sam 17:10,25-26,36|2 Kgs 19:13
 2 Sam	21	21	Jonathan	1 Chr 27:32
 2 Sam	21	21	Shimei	1 Sam 16:9|1 Sam 17:3
-2 Sam	21	21	brother	1 Chr 2:13
+2 Sam	21	21	Shimei	1 Chr 2:13
 2 Sam	21	22	four	1 Chr 20:8
 2 Sam	21	22	fell	Josh 14:12|Ps 60:12|Ps 108:13|Ps 118:15|Eccl 9:11|Jer 9:23|Rom 8:31,37
 2 Sam	22	1	David	Ps 50:14|Ps 103:1-6|Ps 116:1-19
@@ -13907,7 +13907,7 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 2 Sam	23	7	burns them to ashes	2 Sam 22:8-10|Isa 27:4|Matt 3:10-12|Matt 13:42|Luke 19:14,27|John 15:6|2 Thess 1:8|2 Thess 2:8|Heb 6:8
 2 Sam	23	8	Tahchemonite	1 Chr 11:11-12|1 Chr 27:2,32
 2 Sam	23	9	Eleazar	1 Chr 11:12-14|1 Chr 27:4
-2 Sam	23	9	taunt	Num 23:7-8|1 Sam 17:10,26,36,45-46
+2 Sam	23	9	Dodo	Num 23:7-8|1 Sam 17:10,26,36,45-46
 2 Sam	23	9	retreated	Isa 63:3,5|Mark 14:50
 2 Sam	23	10	LORD	Josh 10:10,42|Josh 11:8|Judg 15:14,18|1 Sam 11:13|1 Sam 14:6,23|1 Sam 19:5|2 Kgs 5:1|Ps 108:13|Ps 144:10|Rom 15:18|2 Cor 4:5|Eph 6:10-18
 2 Sam	23	10	troops returned	Ps 68:12|Isa 53:12
@@ -13944,17 +13944,17 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 2 Sam	23	26	Tekoite	2 Sam 14:2
 2 Sam	23	27	Abiezer	1 Chr 11:28
 2 Sam	23	27	Anathothite	1 Chr 27:12
-2 Sam	23	27		1 Chr 11:19
+2 Sam	23	27	Anathothite	1 Chr 11:19
 2 Sam	23	28	Maharai	1 Chr 11:30|1 Chr 27:13
 2 Sam	23	29	Heled	1 Chr 11:30
-2 Sam	23	29		1 Chr 27:15
-2 Sam	23	29		1 Chr 11:31
+2 Sam	23	29	Heled	1 Chr 27:15
+2 Sam	23	29	Heled	1 Chr 11:31
 2 Sam	23	30	Benaiah	1 Chr 11:31|1 Chr 27:14
 2 Sam	23	30	Pirathonite	Judg 12:15
 2 Sam	23	30	Hiddai	1 Chr 11:32
 2 Sam	23	30	brooks	Deut 1:24|Judg 2:9
 2 Sam	23	31	Abi-albon	1 Chr 11:32
-2 Sam	23	31		1 Chr 11:33
+2 Sam	23	31	Abi-albon	1 Chr 11:33
 2 Sam	23	32	Jashen	1 Chr 11:34
 2 Sam	23	33	Shammah	1 Chr 11:27
 2 Sam	23	33	Sharar	1 Chr 11:35
@@ -14004,7 +14004,7 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 2 Sam	24	16	relented	Gen 6:6|1 Sam 15:11|Ps 78:38|Ps 90:13|Ps 135:14|Jer 18:7-10|Joel 2:13-14|Amos 7:3,6|Hab 3:2
 2 Sam	24	16	Enough!	Exod 9:28|1 Kgs 19:4|Isa 27:8|Isa 40:1-2|Isa 57:16|Joel 2:13-14|Mark 14:41|2 Cor 2:6
 2 Sam	24	16	Araunah	2 Sam 24:18|1 Chr 21:15|2 Chr 3:1
-2 Sam	24	16		2 Sam 5:8|Gen 10:16|Josh 15:63|Judg 1:21|Judg 19:11|Zech 9:7
+2 Sam	24	16	Araunah	2 Sam 5:8|Gen 10:16|Josh 15:63|Judg 1:21|Judg 19:11|Zech 9:7
 2 Sam	24	17	said	1 Chr 21:16-17
 2 Sam	24	17	have sinned	2 Sam 24:10|Job 7:20|Job 42:6|Ps 51:2-5|Isa 6:5
 2 Sam	24	17	these sheep	1 Kgs 22:17|Ps 44:11|Ps 74:1|Ezek 34:2-6,23-24|Zech 13:7
@@ -14219,7 +14219,7 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 1 Kgs	2	36	Shimei	1 Kgs 2:8-9|2 Sam 16:5-9|Prov 20:8,26
 1 Kgs	2	36	Build	1 Kgs 1:53|2 Sam 14:24,28
 1 Kgs	2	37	cross	1 Kgs 15:13|2 Sam 15:23|2 Kgs 23:6|2 Chr 29:16|Jer 31:40|John 18:1
-1 Kgs	2	37	blood	1 Kgs 2:31,33|Lev 20:9|Josh 2:19|2 Sam 1:16|Ezek 18:13
+1 Kgs	2	37	Kidron	1 Kgs 2:31,33|Lev 20:9|Josh 2:19|2 Sam 1:16|Ezek 18:13
 1 Kgs	2	38	sentence	1 Kgs 20:4|2 Kgs 20:19
 1 Kgs	2	39	Achish	1 Sam 21:10|1 Sam 27:2-3
 1 Kgs	2	40	set out	Prov 15:27|Luke 12:15|1 Tim 6:10
@@ -14296,7 +14296,7 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 1 Kgs	4	2	chief officials	Exod 18:21|2 Sam 8:15-18|2 Sam 20:23-26|1 Cor 12:28
 1 Kgs	4	2	Azariah	1 Chr 6:8-10|1 Chr 27:17
 1 Kgs	4	3	Shisha	2 Sam 20:25
-1 Kgs	4	3		1 Chr 18:6
+1 Kgs	4	3	Shisha	1 Chr 18:6
 1 Kgs	4	3	recorder	2 Sam 8:16|2 Sam 20:24|1 Chr 18:15|Isa 62:6
 1 Kgs	4	4	Benaiah	1 Kgs 2:35
 1 Kgs	4	4	Zadok	1 Kgs 2:26-27,35
@@ -14308,7 +14308,7 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 1 Kgs	4	7	Each one	1 Chr 27:1-15
 1 Kgs	4	8	Ben-hur	Judg 17:1|Judg 19:1
 1 Kgs	4	9	Shaalbim	Josh 19:42
-1 Kgs	4	9		1 Sam 6:12,20
+1 Kgs	4	9	Shaalbim	1 Sam 6:12,20
 1 Kgs	4	10	Socoh	Josh 15:35
 1 Kgs	4	10	Hepher	Josh 12:17|Josh 17:2
 1 Kgs	4	11	Naphath-dor	Josh 12:23|Josh 17:11|Judg 1:27
@@ -14316,8 +14316,8 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 1 Kgs	4	12	Megiddo	2 Kgs 23:29-30
 1 Kgs	4	12	Beth-shean	1 Sam 31:10,12
 1 Kgs	4	12	Zarethan	1 Kgs 7:46
-1 Kgs	4	12		Josh 3:16
-1 Kgs	4	12		1 Kgs 18:46
+1 Kgs	4	12	Zarethan	Josh 3:16
+1 Kgs	4	12	Zarethan	1 Kgs 18:46
 1 Kgs	4	12	Abel-meholah	1 Kgs 19:16
 1 Kgs	4	13	Ramoth-gilead	1 Kgs 22:3|Deut 4:43|Josh 20:8|Josh 21:38|2 Kgs 9:1,14
 1 Kgs	4	13	villages	Num 32:41|Deut 3:14
@@ -14336,7 +14336,7 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 1 Kgs	4	21	offered tribute	1 Sam 10:27|2 Kgs 17:3|2 Chr 17:5|2 Chr 32:23|Ps 68:29|Ps 72:10-11|Ps 76:11
 1 Kgs	4	23	ten fat	Neh 5:17-18
 1 Kgs	4	24	Gaza	Gen 10:19|Judg 16:1
-1 Kgs	4	24		1 Kgs 4:21|Ps 72:8,11
+1 Kgs	4	24	Gaza	1 Kgs 4:21|Ps 72:8,11
 1 Kgs	4	24	had peace	1 Kgs 5:4|1 Chr 22:9|Ps 72:3,7|Isa 9:7|Luke 2:14|Heb 7:1-2
 1 Kgs	4	25	securely	Isa 60:18|Jer 23:5-6|Jer 33:15-16|Ezek 38:11
 1 Kgs	4	25	each man	2 Kgs 18:31|Mic 4:4|Zech 3:10
@@ -14359,7 +14359,7 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 1 Kgs	4	33	animals	Gen 1:20-25
 1 Kgs	4	34	*	1 Kgs 10:1|2 Chr 9:1,23|Isa 2:2|Zech 8:23
 1 Kgs	5	1	Hiram	1 Kgs 5:10,13|1 Kgs 9:12-14|2 Chr 2:3
-1 Kgs	5	1	sent envoys	2 Sam 8:10|2 Sam 10:1-2|Ps 45:12
+1 Kgs	5	1	Hiram	2 Sam 8:10|2 Sam 10:1-2|Ps 45:12
 1 Kgs	5	1	friend of David	2 Sam 5:11|1 Chr 14:1|Amos 1:9
 1 Kgs	5	2	*	2 Chr 2:3
 1 Kgs	5	3	could not build	2 Sam 7:5-11|1 Chr 22:4-6|2 Chr 6:6-8
@@ -14771,7 +14771,7 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 1 Kgs	11	4	wholeheartedly devoted	1 Kgs 11:6,38|1 Kgs 6:12-13|1 Kgs 8:61|1 Kgs 9:4|1 Kgs 15:3,14|2 Kgs 20:3|1 Chr 28:9|1 Chr 29:19|2 Chr 17:3|2 Chr 25:2|2 Chr 31:20-21|2 Chr 34:2
 1 Kgs	11	5	Ashtoreth	1 Kgs 11:33|Judg 2:13|Judg 10:6|1 Sam 7:3-4|1 Sam 12:10|2 Kgs 23:13|Jer 2:10-13
 1 Kgs	11	5	Milcom	1 Kgs 11:7|Lev 18:21|Lev 20:2-5
-1 Kgs	11	5		Zeph 1:5
+1 Kgs	11	5	Milcom	Zeph 1:5
 1 Kgs	11	6	follow the LORD completely	Num 14:24|Josh 14:8,14
 1 Kgs	11	7	built a high place	Lev 26:30|Num 33:52|2 Kgs 21:2-3|2 Kgs 23:13-14|Ps 78:58|Ezek 20:28-29
 1 Kgs	11	7	Chemosh	Num 21:29|Judg 11:24|Jer 48:13
@@ -14809,7 +14809,7 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 1 Kgs	11	22	let me go	2 Sam 18:22-23|Ps 37:8|Mark 14:31
 1 Kgs	11	23	God raised up	1 Kgs 11:14|2 Sam 16:11|Ezra 1:1|Isa 13:17|Isa 37:26|Isa 45:5|Ezek 38:16
 1 Kgs	11	23	Hadadezer	2 Sam 8:3|2 Sam 10:8,15-18|1 Chr 18:3-9|1 Chr 19:6,16-19
-1 Kgs	11	23		Ps 60:1
+1 Kgs	11	23	Hadadezer	Ps 60:1
 1 Kgs	11	24	to Damascus	1 Kgs 19:15|1 Kgs 20:34|Gen 14:15|Acts 9:2
 1 Kgs	11	25	throughout the days	1 Kgs 5:4|2 Chr 15:2
 1 Kgs	11	25	hostility	Gen 34:30|Deut 23:7|2 Sam 16:21|Ps 106:40|Zech 11:8
@@ -14853,7 +14853,7 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 1 Kgs	11	43	Rehoboam	1 Chr 3:10|2 Chr 9:31|2 Chr 13:7|Matt 1:5
 1 Kgs	12	1	Rehoboam	1 Kgs 11:43|2 Chr 10:1-19
 1 Kgs	12	1	Shechem	Gen 12:6
-1 Kgs	12	1		Gen 33:18-19|Josh 20:7|Josh 24:1,32|Judg 9:1|Ps 60:6|Acts 7:16
+1 Kgs	12	1	Shechem	Gen 33:18-19|Josh 20:7|Josh 24:1,32|Judg 9:1|Ps 60:6|Acts 7:16
 1 Kgs	12	2	Jeroboam son of Nebat	1 Kgs 11:26-31,40|2 Chr 10:2-3
 1 Kgs	12	4	yoke	1 Kgs 4:7,20,22-23,25|1 Kgs 9:15,22-23|1 Sam 8:11-18|2 Chr 10:4-5|Matt 11:29-30|Matt 23:4|1 John 5:3
 1 Kgs	12	6	consulted	2 Sam 16:20|2 Sam 17:5|Job 12:12|Job 32:7|Prov 27:10|Jer 42:2-5|Jer 43:2
@@ -14879,8 +14879,8 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 1 Kgs	12	16	Israelites went home	Judg 8:35|2 Sam 15:13|2 Sam 16:11
 1 Kgs	12	17	Israelites	1 Kgs 11:13,36|2 Chr 10:17|2 Chr 11:13-17
 1 Kgs	12	18	Adoram	1 Kgs 4:6|1 Kgs 5:14
-1 Kgs	12	18		2 Sam 20:24|2 Chr 10:18
-1 Kgs	12	18		Exod 17:4|Num 14:10|2 Chr 24:21|Acts 5:26|Acts 7:57-58
+1 Kgs	12	18	Adoram	2 Sam 20:24|2 Chr 10:18
+1 Kgs	12	18	Adoram	Exod 17:4|Num 14:10|2 Chr 24:21|Acts 5:26|Acts 7:57-58
 1 Kgs	12	18	escaped to Jerusalem	1 Kgs 20:18-20|Prov 28:1-2|Amos 2:16
 1 Kgs	12	19	Israel	1 Sam 10:19|2 Kgs 17:21|2 Chr 10:19|2 Chr 13:5-7,17|Isa 7:17
 1 Kgs	12	19	rebellion	Heb 6:6
@@ -15074,9 +15074,9 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 1 Kgs	15	21	Tirzah	1 Kgs 14:17|1 Kgs 16:15-18|Song 6:4
 1 Kgs	15	22	summoned	2 Chr 16:6
 1 Kgs	15	22	Geba	Josh 18:24
-1 Kgs	15	22		Josh 21:17
+1 Kgs	15	22	Geba	Josh 21:17
 1 Kgs	15	22	Mizpah	Josh 18:26|1 Sam 7:5
-1 Kgs	15	22		Jer 40:6,10
+1 Kgs	15	22	Mizpah	Jer 40:6,10
 1 Kgs	15	23	the rest	1 Kgs 15:7-8|1 Kgs 14:29-31
 1 Kgs	15	23	old age	2 Chr 16:12-14|Ps 90:10
 1 Kgs	15	24	Jehoshaphat	1 Kgs 22:41-43|2 Chr 17:1-9|Matt 1:8
@@ -15147,7 +15147,7 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 1 Kgs	16	33	did more to provoke	1 Kgs 16:30|1 Kgs 21:19,25|1 Kgs 22:6,8
 1 Kgs	16	34	according to the word that the LORD had spoken	Josh 6:26|Josh 23:14-15|Zech 1:5|Matt 24:35
 1 Kgs	17	1	Elijah	Matt 11:14|Matt 16:14|Matt 27:47,49|Luke 1:17|Luke 4:25-26|Luke 9:30,33,54|John 1:21,25|Rom 11:2
-1 Kgs	17	1		1 Kgs 22:14|2 Kgs 3:14|2 Kgs 5:16|Isa 49:18|Matt 7:29|Luke 1:17
+1 Kgs	17	1	Elijah	1 Kgs 22:14|2 Kgs 3:14|2 Kgs 5:16|Isa 49:18|Matt 7:29|Luke 1:17
 1 Kgs	17	1	before whom	Deut 10:8|Jer 15:19|Luke 1:19|Luke 21:36|Acts 27:23
 1 Kgs	17	1	dew nor rain	Luke 4:25|Jas 5:17|Rev 11:6
 1 Kgs	17	2	*	1 Kgs 12:22|1 Chr 17:3|Jer 7:1|Jer 11:1|Jer 18:1|Hos 1:1-2
@@ -15158,7 +15158,7 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 1 Kgs	17	7	the brook	Isa 40:30-31|Isa 54:10
 1 Kgs	17	8	the word	1 Kgs 17:2|Gen 22:14|Isa 41:17|Heb 13:6
 1 Kgs	17	9	Zarephath	Obad 1:20|Luke 4:26
-1 Kgs	17	9		Matt 15:21-22
+1 Kgs	17	9	Zarephath	Matt 15:21-22
 1 Kgs	17	9	widow	1 Kgs 17:4|Judg 7:2,4|Rom 4:17-21|2 Cor 4:7
 1 Kgs	17	10	bring me	Gen 21:15|Gen 24:17|John 4:7|2 Cor 11:27|Heb 11:37
 1 Kgs	17	11	as she was going	Gen 24:18-19|Matt 10:42|Matt 25:35-40|Heb 13:2
@@ -15325,7 +15325,7 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 1 Kgs	19	15	Hazael	2 Kgs 8:8-15,28|2 Kgs 9:14|Amos 1:4
 1 Kgs	19	16	Jehu	2 Kgs 9:1-3,6-14
 1 Kgs	19	16	Elisha	1 Kgs 19:19-21|Luke 4:27
-1 Kgs	19	16	Abel-meholah	1 Kgs 4:12|Judg 7:22
+1 Kgs	19	16	Elisha	1 Kgs 4:12|Judg 7:22
 1 Kgs	19	17	whoever escapes	Isa 24:17-18|Amos 2:14|Amos 5:19
 1 Kgs	19	17	the sword of Hazael	2 Kgs 8:12|2 Kgs 10:32|2 Kgs 13:3,22
 1 Kgs	19	17	the sword of Jehu	2 Kgs 9:14-26|2 Kgs 10:6-11
@@ -15379,7 +15379,7 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 1 Kgs	20	24	Dismiss	1 Kgs 20:1,16|1 Kgs 22:31|Prov 21:30
 1 Kgs	20	25	surely prevail	Ps 10:3
 1 Kgs	20	26	Aphek	1 Kgs 20:30|Josh 13:4|Josh 19:30|Judg 1:31
-1 Kgs	20	26		1 Sam 4:1|1 Sam 29:1|2 Kgs 13:17
+1 Kgs	20	26	Aphek	1 Sam 4:1|1 Sam 29:1|2 Kgs 13:17
 1 Kgs	20	27	gathered supplies	Josh 1:11|Judg 7:8
 1 Kgs	20	27	two small flocks	Deut 32:30|Judg 6:5|1 Sam 13:5-8|1 Sam 14:2|2 Chr 32:7-8|Eccl 9:11
 1 Kgs	20	28	man of God	1 Kgs 20:13,22|1 Kgs 13:1|1 Kgs 17:18|2 Chr 20:14-20
@@ -15575,7 +15575,7 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 2 Kgs	1	2	lattice	Judg 5:28|Song 2:9|Acts 20:9
 2 Kgs	1	2	injured himself	1 Kgs 22:34|2 Chr 21:14-15|Job 31:3
 2 Kgs	1	2	Baal-zebub	2 Kgs 1:3,6,16|Matt 10:25|Matt 12:24-27|Mark 3:22|Luke 11:15
-2 Kgs	1	2	god of Ekron	Judg 11:24|1 Sam 5:10|1 Kgs 11:33|Isa 37:12,19
+2 Kgs	1	2	Baal-zebub	Judg 11:24|1 Sam 5:10|1 Kgs 11:33|Isa 37:12,19
 2 Kgs	1	2	recover	2 Kgs 8:7-10|1 Kgs 14:3
 2 Kgs	1	3	angel	2 Kgs 1:15|1 Kgs 19:5,7|Acts 8:26|Acts 12:7-11
 2 Kgs	1	3	Elijah	2 Kgs 1:8|1 Kgs 17:1
@@ -15659,7 +15659,7 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 2 Kgs	2	24	forty-two of the boys	Exod 20:5|1 Kgs 13:24|1 Kgs 19:17|1 Kgs 20:36
 2 Kgs	2	25	Mount Carmel	2 Kgs 4:25|1 Kgs 18:19,42
 2 Kgs	3	1	Jehoram	2 Kgs 1:17|2 Kgs 8:16
-2 Kgs	3	1		1 Kgs 22:51
+2 Kgs	3	1	Jehoram	1 Kgs 22:51
 2 Kgs	3	2	did evil	2 Kgs 6:31-32|2 Kgs 21:6,20|1 Sam 15:19|1 Kgs 16:19
 2 Kgs	3	2	but not as	1 Kgs 16:33|1 Kgs 21:20,25
 2 Kgs	3	2	mother	2 Kgs 9:22,34|1 Kgs 21:5-15,25
@@ -16182,7 +16182,7 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 2 Kgs	11	1	annihilate	Matt 2:13,16|Matt 21:38-39
 2 Kgs	11	1	royal heirs	2 Kgs 25:25|Jer 41:1
 2 Kgs	11	2	Jehosheba	2 Chr 22:11
-2 Kgs	11	2		2 Kgs 8:16
+2 Kgs	11	2	Jehosheba	2 Kgs 8:16
 2 Kgs	11	2	Joram	2 Kgs 12:1-2
 2 Kgs	11	2	Joash	2 Kgs 8:19|Prov 21:30|Isa 7:6-7|Isa 37:35|Isa 65:8-9|Jer 33:17,21,26
 2 Kgs	11	2	bedroom	1 Kgs 6:5-6,8,10|Jer 35:2|Ezek 40:45
@@ -16353,8 +16353,8 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 2 Kgs	14	19	fled to Lachish	Josh 10:31|Mic 1:13
 2 Kgs	14	20	buried him	2 Kgs 8:24|2 Kgs 9:28|2 Kgs 12:21|1 Kgs 2:10|1 Kgs 11:43|2 Chr 21:20|2 Chr 26:23|2 Chr 33:20
 2 Kgs	14	21	Azariah	2 Kgs 15:13|2 Chr 26:1
-2 Kgs	14	21		Matt 1:8-9
-2 Kgs	14	21		2 Kgs 21:24|1 Chr 3:12
+2 Kgs	14	21	Azariah	Matt 1:8-9
+2 Kgs	14	21	Azariah	2 Kgs 21:24|1 Chr 3:12
 2 Kgs	14	22	Elath	2 Kgs 16:6|Deut 2:8|1 Kgs 9:26|2 Chr 26:2
 2 Kgs	14	23	Jeroboam	2 Kgs 14:27|Hos 1:1|Amos 1:1|Amos 7:9-11
 2 Kgs	14	24	in the sight	2 Kgs 21:6|Gen 38:7|Deut 9:18|1 Kgs 21:25
@@ -16362,7 +16362,7 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 2 Kgs	14	25	Lebo-hamath	Num 13:21|Num 34:7-8|Ezek 47:16-18|Amos 6:14
 2 Kgs	14	25	Sea of the Arabah	Gen 14:3|Deut 3:17
 2 Kgs	14	25	Jonah	Jonah 1:1|Matt 12:39-40|Matt 16:4
-2 Kgs	14	25		Josh 19:13
+2 Kgs	14	25	Jonah	Josh 19:13
 2 Kgs	14	26	saw that the affliction	2 Kgs 13:4|Exod 3:7,9|Judg 10:16|Ps 106:43-45|Isa 63:9
 2 Kgs	14	26	slave and free	Deut 32:36|1 Kgs 14:10|1 Kgs 21:21
 2 Kgs	14	27	said that He would not	2 Kgs 13:23|Hos 1:6
@@ -16390,7 +16390,7 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 2 Kgs	15	12	your sons	2 Kgs 13:1,10,13|2 Kgs 14:29
 2 Kgs	15	12	fulfilled	2 Kgs 9:25-26,36-37|2 Kgs 10:10|Num 23:19|Zech 1:6|Mark 13:31|John 10:35|John 19:24,36-37|Acts 1:16
 2 Kgs	15	13	Uzziah’s	Matt 1:8-9
-2 Kgs	15	13	one full month	1 Kgs 16:15|Job 20:15|Ps 55:23|Prov 28:2,17
+2 Kgs	15	13	Uzziah’s	1 Kgs 16:15|Job 20:15|Ps 55:23|Prov 28:2,17
 2 Kgs	15	14	Tirzah	1 Kgs 14:17|1 Kgs 15:21,33|1 Kgs 16:8-9,15,17
 2 Kgs	15	15	*	2 Kgs 15:11|1 Kgs 14:19,29|1 Kgs 22:39
 2 Kgs	15	16	Tiphsah	1 Kgs 4:24
@@ -16410,11 +16410,11 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 2 Kgs	15	27	Pekah	2 Kgs 15:25,37|Isa 7:1,4,9
 2 Kgs	15	28	evil	2 Kgs 15:9,18|2 Kgs 13:2,6|2 Kgs 21:2
 2 Kgs	15	29	Tiglath-pileser	2 Kgs 16:7|1 Chr 5:6,26|2 Chr 28:20-21
-2 Kgs	15	29		Isa 9:1
+2 Kgs	15	29	Tiglath-pileser	Isa 9:1
 2 Kgs	15	29	Ijon	1 Kgs 15:20|2 Chr 16:4
 2 Kgs	15	29	Abel-beth-maacah	2 Sam 20:14-15
 2 Kgs	15	29	Janoah	Josh 16:6
-2 Kgs	15	29		Josh 19:37|Josh 20:7
+2 Kgs	15	29	Janoah	Josh 19:37|Josh 20:7
 2 Kgs	15	29	Hazor	Josh 11:1,10,13|Josh 12:19|Judg 4:2
 2 Kgs	15	29	Gilead	Num 32:1,40|Deut 3:15|Amos 1:3,13
 2 Kgs	15	29	Galilee	Josh 20:7|1 Kgs 9:11|Isa 9:1-2|Matt 4:15-16
@@ -16447,7 +16447,7 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 2 Kgs	16	6	recovered	2 Kgs 14:22|Deut 2:8
 2 Kgs	16	6	Elath	1 Kgs 9:26|2 Chr 26:2
 2 Kgs	16	7	Tiglath-pileser	2 Kgs 15:29|1 Chr 5:26|2 Chr 28:20
-2 Kgs	16	7	your servant and your son	1 Kgs 20:4,32-33
+2 Kgs	16	7	Tiglath-pileser	1 Kgs 20:4,32-33
 2 Kgs	16	7	save me	Ps 146:3-5|Jer 17:5|Lam 4:17|Hos 14:3
 2 Kgs	16	8	silver and gold	2 Kgs 16:17-18|2 Kgs 12:17-18|2 Kgs 18:15-16|2 Chr 16:2|2 Chr 28:20-21
 2 Kgs	16	8	gift to the king	Ps 7:15-16|Isa 7:17|Isa 8:7-8
@@ -16476,7 +16476,7 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 2 Kgs	16	20	Hezekiah	2 Kgs 18:1|1 Chr 3:13|2 Chr 29:1|Isa 1:1|Hos 1:1|Mic 1:1|Matt 1:9
 2 Kgs	17	2	not like the kings	2 Kgs 3:2|2 Kgs 10:31|2 Kgs 13:2,11|2 Kgs 15:9,18,24|2 Chr 30:5-11
 2 Kgs	17	3	Shalmaneser	2 Kgs 18:9|Hos 10:14
-2 Kgs	17	3	king of Assyria	2 Kgs 15:19,29|2 Kgs 16:7|2 Kgs 18:13|2 Kgs 19:36-37|Isa 7:7-8|Isa 10:5-6,11-12
+2 Kgs	17	3	Shalmaneser	2 Kgs 15:19,29|2 Kgs 16:7|2 Kgs 18:13|2 Kgs 19:36-37|Isa 7:7-8|Isa 10:5-6,11-12
 2 Kgs	17	3	Hoshea	2 Kgs 16:8|2 Kgs 18:14-16,31
 2 Kgs	17	3	paid	2 Sam 8:2,6
 2 Kgs	17	4	conspired	2 Kgs 24:1,20|Ezek 17:13-19
@@ -16545,7 +16545,7 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 2 Kgs	17	24	king of Assyria	Ezra 4:2-10
 2 Kgs	17	24	Babylon	2 Kgs 17:30|2 Chr 33:11
 2 Kgs	17	24	Avva	2 Kgs 17:31|2 Kgs 18:31|Isa 37:13
-2 Kgs	17	24		2 Kgs 19:13|Isa 10:9|Isa 36:19
+2 Kgs	17	24	Avva	2 Kgs 19:13|Isa 10:9|Isa 36:19
 2 Kgs	17	24	towns	2 Kgs 17:6|Matt 10:5
 2 Kgs	17	25	did not worship	2 Kgs 17:28,32,34,41|Josh 22:25|Jer 10:7|Dan 6:26|Jonah 1:9
 2 Kgs	17	25	He sent	2 Kgs 2:24|1 Kgs 13:24|1 Kgs 20:36|Jer 5:6|Jer 15:3|Ezek 14:15,21
@@ -16650,7 +16650,7 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 2 Kgs	19	1	entered	2 Chr 7:15-16|Job 1:20-21
 2 Kgs	19	2	he sent Eliakim	2 Kgs 18:18|2 Kgs 22:13-14|Isa 37:2-5
 2 Kgs	19	2	prophet Isaiah	2 Chr 26:22|Matt 4:14|Luke 3:4
-2 Kgs	19	2	son of Amoz	Isa 1:1|Isa 2:1
+2 Kgs	19	2	prophet Isaiah	Isa 1:1|Isa 2:1
 2 Kgs	19	3	Today	2 Kgs 18:29|Ps 39:11|Ps 123:3-4|Jer 30:5-7|Hos 5:15|Hos 6:1
 2 Kgs	19	3	disgrace	Ps 95:8|Heb 3:15-16
 2 Kgs	19	3	children	Isa 26:17-18|Isa 66:9|Hos 13:13
@@ -16784,7 +16784,7 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 2 Kgs	20	21	rested	2 Kgs 21:18|1 Kgs 2:10|1 Kgs 11:43|1 Kgs 14:31|2 Chr 26:23|2 Chr 32:33
 2 Kgs	20	21	Manasseh	2 Kgs 21:1
 2 Kgs	21	1	was twelve	2 Kgs 20:21|1 Chr 3:13|2 Chr 32:33|2 Chr 33:1-9|Matt 1:10
-2 Kgs	21	1	Hephzibah	Prov 5:19|Isa 62:4
+2 Kgs	21	1	Manasseh	Prov 5:19|Isa 62:4
 2 Kgs	21	2	he did evil	2 Kgs 21:7,16|2 Kgs 16:2-4|2 Kgs 22:17|2 Chr 33:2-4
 2 Kgs	21	2	abominations	Lev 18:25-29|Deut 12:31|2 Chr 36:14|Ezek 16:51
 2 Kgs	21	3	the high places	2 Kgs 18:4,22|2 Chr 32:12|2 Chr 34:3
@@ -16891,7 +16891,7 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 2 Kgs	23	4	remove	2 Kgs 21:3,7|2 Chr 33:3,7|2 Chr 34:3-4
 2 Kgs	23	4	Baal	2 Kgs 17:16|Judg 2:13|1 Kgs 16:31|1 Kgs 18:19,26,40|1 Kgs 19:18|Isa 27:9|Jer 7:9
 2 Kgs	23	4	Kidron	2 Sam 15:23|John 18:1
-2 Kgs	23	4	Bethel	1 Kgs 12:29|Hos 4:15|Amos 4:4
+2 Kgs	23	4	Kidron	1 Kgs 12:29|Hos 4:15|Amos 4:4
 2 Kgs	23	5	idolatrous priests	Hos 10:5|Zeph 1:4-5
 2 Kgs	23	5	all the host	2 Kgs 21:3-4|Jer 8:1-2|Jer 44:17-19
 2 Kgs	23	6	Asherah pole	2 Kgs 21:7|Judg 3:7|1 Kgs 14:23|1 Kgs 16:33|Jer 17:2
@@ -16904,7 +16904,7 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 2 Kgs	23	9	priests of the high places	Ezek 44:10-14|Mal 2:8-9
 2 Kgs	23	9	ate unleavened bread	1 Sam 2:36|Ezek 44:29-31
 2 Kgs	23	10	Topheth	Isa 30:33|Jer 7:31-32|Jer 19:6,11-13
-2 Kgs	23	10	Valley of Ben-hinnom	Josh 15:8|2 Chr 28:3|2 Chr 33:6|Jer 19:2|Jer 32:35|Matt 5:22
+2 Kgs	23	10	Topheth	Josh 15:8|2 Chr 28:3|2 Chr 33:6|Jer 19:2|Jer 32:35|Matt 5:22
 2 Kgs	23	10	sacrifice	2 Kgs 16:3|2 Kgs 17:17|2 Kgs 21:6|Lev 18:21|Deut 18:10|Jer 32:35|Ezek 16:21|Ezek 20:26,31|Ezek 23:37-39
 2 Kgs	23	11	sun	2 Kgs 23:5|2 Chr 14:5|2 Chr 34:4|Ezek 8:16
 2 Kgs	23	12	roof	Deut 22:8|Jer 19:13|Zeph 1:5
@@ -16946,12 +16946,12 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 2 Kgs	23	29	Josiah went	2 Chr 35:20-23
 2 Kgs	23	29	killed him	2 Kgs 22:20|Eccl 8:14|Eccl 9:1-2|Isa 57:1-2|Rom 11:33
 2 Kgs	23	29	Megiddo	2 Kgs 9:27|Josh 17:11|Judg 1:27|Judg 5:19|1 Kgs 4:12|Zech 12:11
-2 Kgs	23	29		Rev 16:16
+2 Kgs	23	29	Megiddo	Rev 16:16
 2 Kgs	23	29	faced him	2 Kgs 14:8,11
 2 Kgs	23	30	servants	2 Kgs 9:28|1 Kgs 22:33-38|2 Chr 35:24
 2 Kgs	23	30	people of the land	2 Kgs 14:21|2 Kgs 21:24|2 Chr 36:1-4
 2 Kgs	23	31	Jehoahaz	1 Chr 3:15|Jer 22:11
-2 Kgs	23	31		2 Kgs 24:18
+2 Kgs	23	31	Jehoahaz	2 Kgs 24:18
 2 Kgs	23	32	*	2 Kgs 21:2-7,21-22
 2 Kgs	23	33	imprisoned	2 Chr 36:3-4|Ezek 19:3-4
 2 Kgs	23	33	Riblah	2 Kgs 25:6|Num 34:11|Jer 39:5-6|Jer 52:9-10,26-27
@@ -16979,8 +16979,8 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 2 Kgs	24	7	king of Egypt did not march out	Jer 37:5-7|Jer 46:2
 2 Kgs	24	7	Brook of Egypt	Gen 15:18|Num 34:5|Josh 15:4|1 Kgs 4:21|Isa 27:12
 2 Kgs	24	8	Jehoiachin	1 Chr 3:16|Jer 24:1
-2 Kgs	24	8		Jer 22:24,28|Jer 37:1
-2 Kgs	24	8		Matt 1:11-12
+2 Kgs	24	8	Jehoiachin	Jer 22:24,28|Jer 37:1
+2 Kgs	24	8	Jehoiachin	Matt 1:11-12
 2 Kgs	24	8	eighteen years old	2 Chr 36:9
 2 Kgs	24	10	At that time	Dan 1:1-2
 2 Kgs	24	10	came under siege	2 Kgs 25:2
@@ -17005,7 +17005,7 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 2 Kgs	24	20	Zedekiah also rebelled	2 Chr 36:13|Jer 27:12-15|Jer 38:17-21|Ezek 17:15-20
 2 Kgs	25	1	in the ninth year	2 Chr 36:17-21|Jer 34:2-6|Jer 39:1-10|Jer 52:4-11|Ezek 24:1-14
 2 Kgs	25	1	Nebuchadnezzar	2 Kgs 24:1,10|1 Chr 6:15|Jer 27:8|Jer 32:28|Jer 43:10|Jer 51:34|Ezek 26:7
-2 Kgs	25	1	king of Babylon	Dan 4:1-18
+2 Kgs	25	1	Nebuchadnezzar	Dan 4:1-18
 2 Kgs	25	1	encamped	Isa 29:3|Jer 32:24|Ezek 4:1-8|Ezek 21:22-24|Luke 19:43-44
 2 Kgs	25	3	the ninth day	Jer 39:2|Jer 52:6|Zech 8:19
 2 Kgs	25	3	famine	Lev 26:26|Deut 28:52-53|Lam 4:4-10|Ezek 4:9-17|Ezek 5:10,12|Ezek 7:15|Ezek 14:21
@@ -17059,15 +17059,15 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 2 Kgs	25	30	daily portion	Neh 11:23|Neh 12:47|Dan 1:5|Matt 6:11|Luke 11:3|Acts 6:1
 2 Kgs	25	30	for the rest of his life	Gen 48:15-16
 1 Chr	1	1	Seth	Gen 4:25-26|Gen 5:3,8|Luke 3:38
-1 Chr	1	1		Gen 5:9-11|Luke 3:38
+1 Chr	1	1	Seth	Gen 5:9-11|Luke 3:38
 1 Chr	1	2	Kenan	Gen 5:12-14|Luke 3:37
-1 Chr	1	2		Gen 5:15-17|Luke 3:37
+1 Chr	1	2	Kenan	Gen 5:15-17|Luke 3:37
 1 Chr	1	2	Mahalalel	Gen 5:18-20|Luke 3:37
 1 Chr	1	3	Enoch	Gen 5:21-24|Heb 11:5|Jude 1:14
-1 Chr	1	3		Gen 5:25-27|Luke 3:37
+1 Chr	1	3	Enoch	Gen 5:25-27|Luke 3:37
 1 Chr	1	3	Methuselah	Gen 5:28-31|Luke 3:36
 1 Chr	1	4	Noah	Gen 5:32|Gen 6:8-9|Gen 7:1|Gen 9:29|Isa 54:9-10|Ezek 14:14|Matt 24:37-38|Luke 3:36|Luke 17:26
-1 Chr	1	4		Heb 11:7|2 Pet 2:5
+1 Chr	1	4	Noah	Heb 11:7|2 Pet 2:5
 1 Chr	1	4	Shem	Gen 5:32|Gen 6:10|Gen 9:18
 1 Chr	1	5	*	Gen 10:1-5|Ezek 27:13|Ezek 38:2-3,6|Ezek 39:1
 1 Chr	1	6	Ashkenaz	Gen 10:3
@@ -17088,7 +17088,7 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 1 Chr	1	17	sons of Shem	Gen 10:22-32|Gen 11:10
 1 Chr	1	17	Elam	Gen 14:1|Isa 11:11|Isa 21:2|Isa 22:6|Jer 25:25|Ezek 32:24|Dan 8:2
 1 Chr	1	17	Asshur	Num 24:22-24|Ezra 4:2|Ps 83:8
-1 Chr	1	17		Ezek 27:23|Ezek 32:22|Hos 14:3
+1 Chr	1	17	Asshur	Ezek 27:23|Ezek 32:22|Hos 14:3
 1 Chr	1	17	Lud	Isa 66:19|Ezek 27:10
 1 Chr	1	17	Aram	Num 23:7
 1 Chr	1	17	Meshech	Gen 10:23
@@ -17101,17 +17101,17 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 1 Chr	1	24	Shem	Gen 11:10-26
 1 Chr	1	24	Shelah	Luke 3:35
 1 Chr	1	25	Eber	Luke 3:35
-1 Chr	1	25		Luke 3:35
+1 Chr	1	25	Eber	Luke 3:35
 1 Chr	1	25	Peleg	Luke 3:35
 1 Chr	1	26	Serug	Luke 3:35
-1 Chr	1	26		Luke 3:34
+1 Chr	1	26	Serug	Luke 3:34
 1 Chr	1	26	Nahor	Luke 3:34
 1 Chr	1	27	Abram	Gen 11:27-32|Gen 17:5|Josh 24:2|Neh 9:7
 1 Chr	1	28	Isaac	Gen 17:19-21|Gen 21:2-5,12
 1 Chr	1	28	Ishmael	Gen 16:11-16|Gen 21:9-10
 1 Chr	1	29	firstborn	Gen 25:12-16
 1 Chr	1	29	Nebaioth	Gen 28:9
-1 Chr	1	29		Isa 60:7
+1 Chr	1	29	Nebaioth	Isa 60:7
 1 Chr	1	29	Kedar	Ps 120:4|Song 1:5|Isa 21:17
 1 Chr	1	30	Dumah	Isa 21:11
 1 Chr	1	30	Hadad	Gen 25:15
@@ -17140,26 +17140,26 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 1 Chr	1	44	Bozrah	Isa 34:6|Isa 63:1|Jer 49:13|Amos 1:12|Mic 2:12
 1 Chr	1	48	Shaul	Gen 36:37
 1 Chr	1	50	Hadad	Gen 36:39
-1 Chr	1	50		Gen 36:39
+1 Chr	1	50	Hadad	Gen 36:39
 1 Chr	1	51	Alvah	Gen 36:40
 1 Chr	1	54	chiefs	Gen 36:41-43
 1 Chr	2	1	Israel	Gen 32:28|Gen 49:2
 1 Chr	2	1	Reuben	Gen 29:32-35|Gen 30:5-24|Gen 35:18,22-26|Gen 46:8-27|Gen 49:4-28|Exod 1:2-4|Num 1:5-15|Num 13:4-15|Num 26:5-65|Rev 7:5-8
 1 Chr	2	3	Er	1 Chr 9:5|Gen 38:2-10|Gen 46:12|Num 26:19
 1 Chr	2	4	Tamar	Gen 38:13-30|Ruth 4:12|Matt 1:3
-1 Chr	2	4	Perez	1 Chr 9:4|Num 26:21|Ruth 4:18|Neh 11:4
+1 Chr	2	4	Tamar	1 Chr 9:4|Num 26:21|Ruth 4:18|Neh 11:4
 1 Chr	2	4	Perez	Matt 1:3|Luke 3:33
-1 Chr	2	4	Zerah	1 Chr 9:6|Num 26:13,20|Neh 11:24|Matt 1:3
+1 Chr	2	4	Perez	1 Chr 9:6|Num 26:13,20|Neh 11:24|Matt 1:3
 1 Chr	2	5	Hezron	Gen 46:12|Num 26:21|Ruth 4:18|Matt 1:3|Luke 3:33
 1 Chr	2	6	Zimri	Josh 7:1,17-18
-1 Chr	2	6	Ethan	1 Kgs 4:31|1 Kgs 4:31
+1 Chr	2	6	Zimri	1 Kgs 4:31|1 Kgs 4:31
 1 Chr	2	7	Carmi	1 Chr 4:1
 1 Chr	2	7	Achar	Josh 7:1-5
-1 Chr	2	7	violating the ban on devoted things	Deut 7:26|Deut 13:17|Josh 6:18|Josh 7:11-15,25|Josh 22:20
+1 Chr	2	7	Achar	Deut 7:26|Deut 13:17|Josh 6:18|Josh 7:11-15,25|Josh 22:20
 1 Chr	2	9	Ram	Ruth 4:19|Matt 1:3|Luke 3:3
-1 Chr	2	9	Caleb	1 Chr 2:18-19,24,42
+1 Chr	2	9	Ram	1 Chr 2:18-19,24,42
 1 Chr	2	10	Amminadab	Ruth 4:19-20|Matt 1:4|Luke 3:33
-1 Chr	2	10	Nahshon	Num 1:7|Num 2:3|Num 7:12,17|Num 10:14|Ruth 4:20|Matt 1:4|Luke 3:32
+1 Chr	2	10	Amminadab	Num 1:7|Num 2:3|Num 7:12,17|Num 10:14|Ruth 4:20|Matt 1:4|Luke 3:32
 1 Chr	2	11	Salmon	Ruth 4:21|Matt 1:4-5|Luke 3:32
 1 Chr	2	12	Jesse	1 Chr 10:14|Ruth 4:22|1 Sam 16:1|Isa 11:1,10|Matt 1:5|Luke 3:32|Acts 13:22|Rom 15:12
 1 Chr	2	13	firstborn	1 Sam 16:6-13|1 Sam 17:13,28
@@ -17188,9 +17188,9 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 1 Chr	2	46	Caleb’s	1 Chr 2:18-19,48
 1 Chr	2	48	concubine	1 Chr 2:46|Gen 25:5-6
 1 Chr	2	49	father of Madmannah	1 Chr 2:42|Josh 15:31|Isa 10:31
-1 Chr	2	49	Machbenah	Josh 15:57|2 Sam 21:6
+1 Chr	2	49	father of Madmannah	Josh 15:57|2 Sam 21:6
 1 Chr	2	50	Ephrathah	1 Chr 2:19-20
-1 Chr	2	50	Kiriath-jearim	1 Chr 2:53|1 Chr 13:5-6|Josh 15:9,60|1 Sam 7:1
+1 Chr	2	50	Ephrathah	1 Chr 2:53|1 Chr 13:5-6|Josh 15:9,60|1 Sam 7:1
 1 Chr	2	51	Salma	1 Chr 4:4
 1 Chr	2	51	Bethlehem	Gen 35:19|Ruth 1:19|Ruth 2:4|Ruth 4:11|Matt 2:1,6|John 7:42
 1 Chr	2	52	Haroeh	1 Chr 4:2
@@ -17215,34 +17215,34 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 1 Chr	3	4	he reigned	2 Sam 2:11|2 Sam 5:4-5|1 Kgs 2:11
 1 Chr	3	4	in Jerusalem	2 Sam 5:4,14-16
 1 Chr	3	5	Shimea	1 Chr 14:4|2 Sam 5:14
-1 Chr	3	5		2 Sam 7:2-4|2 Sam 12:1-15|Luke 3:31
+1 Chr	3	5	Shimea	2 Sam 7:2-4|2 Sam 12:1-15|Luke 3:31
 1 Chr	3	5	Solomon	1 Chr 28:5-6|2 Sam 12:24-25
 1 Chr	3	5	Bathsheba	2 Sam 11:3
-1 Chr	3	5		Matt 1:6
+1 Chr	3	5	Bathsheba	Matt 1:6
 1 Chr	3	5	Ammiel	2 Sam 11:3
 1 Chr	3	6	Elishua	1 Chr 14:5|2 Sam 5:15
-1 Chr	3	6		1 Sam 14:5
+1 Chr	3	6	Elishua	1 Sam 14:5
 1 Chr	3	7	Nogah	2 Sam 5:15-16
 1 Chr	3	8	Eliada	1 Chr 14:7
-1 Chr	3	8		1 Chr 14:7|2 Sam 5:14-16
+1 Chr	3	8	Eliada	1 Chr 14:7|2 Sam 5:14-16
 1 Chr	3	9	concubines	2 Sam 5:13
 1 Chr	3	9	Tamar	2 Sam 13:1-20
 1 Chr	3	10	Rehoboam	1 Kgs 11:43|1 Kgs 14:31|1 Kgs 15:6|Matt 1:7
-1 Chr	3	10		1 Kgs 15:1
-1 Chr	3	10		2 Chr 13:1
+1 Chr	3	10	Rehoboam	1 Kgs 15:1
+1 Chr	3	10	Abijah	2 Chr 13:1
 1 Chr	3	10	Abijah	1 Kgs 15:8|2 Chr 14:1
 1 Chr	3	10	Jehoshaphat	1 Kgs 15:24|2 Chr 17:1|Matt 1:8
 1 Chr	3	11	Joram	1 Kgs 22:50|2 Chr 21:1
-1 Chr	3	11		2 Kgs 8:24|2 Chr 21:17
-1 Chr	3	11		1 Chr 22:1-6
-1 Chr	3	11		2 Kgs 11:21|2 Chr 24:1
+1 Chr	3	11	Joram	2 Kgs 8:24|2 Chr 21:17
+1 Chr	3	11	Ahaziah	1 Chr 22:1-6
+1 Chr	3	11	Ahaziah	2 Kgs 11:21|2 Chr 24:1
 1 Chr	3	12	Amaziah	2 Kgs 14:1|2 Chr 25:1
 1 Chr	3	12	Azariah	2 Kgs 14:21|2 Kgs 15:30|2 Chr 26:1
-1 Chr	3	12		Matt 1:8-9
-1 Chr	3	12		2 Kgs 15:5,32|2 Chr 27:1|Matt 1:9
+1 Chr	3	12	Azariah	Matt 1:8-9
+1 Chr	3	12	Azariah	2 Kgs 15:5,32|2 Chr 27:1|Matt 1:9
 1 Chr	3	13	Ahaz	2 Kgs 16:1|2 Chr 28:1-8|Matt 1:9
-1 Chr	3	13		2 Kgs 18:1|2 Chr 29:1|Matt 1:9
-1 Chr	3	13		2 Kgs 21:1|2 Chr 33:1|Matt 1:10
+1 Chr	3	13	Ahaz	2 Kgs 18:1|2 Chr 29:1|Matt 1:9
+1 Chr	3	13	Hezekiah	2 Kgs 21:1|2 Chr 33:1|Matt 1:10
 1 Chr	3	14	Amon	2 Kgs 21:19|2 Chr 33:20-21
 1 Chr	3	14	Josiah	2 Kgs 22:1|2 Chr 34:1|Matt 1:10-11
 1 Chr	3	14		2 Kgs 23:30
@@ -17253,11 +17253,11 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 1 Chr	3	14		2 Kgs 23:30|2 Chr 36:1
 1 Chr	3	14		Jer 22:11
 1 Chr	3	16	Jeconiah	2 Kgs 24:6,8|2 Kgs 25:27|2 Chr 36:9
-1 Chr	3	16		Jer 22:24,28
-1 Chr	3	16		Matt 1:11
-1 Chr	3	16		1 Chr 3:15|2 Kgs 24:17
+1 Chr	3	16	Jeconiah	Jer 22:24,28
+1 Chr	3	16	Jeconiah	Matt 1:11
+1 Chr	3	16	Jeconiah	1 Chr 3:15|2 Kgs 24:17
 1 Chr	3	17	Shealtiel	Ezra 3:2,8|Ezra 5:2
-1 Chr	3	17		Matt 1:12
+1 Chr	3	17	Shealtiel	Matt 1:12
 1 Chr	3	19	Zerubbabel	Ezra 2:2|Ezra 3:2|Hag 1:12-14|Hag 2:2,4|Zech 4:6-9|Matt 1:12
 1 Chr	3	21	Pelatiah	Neh 10:22
 1 Chr	3	22	Hattush	Ezra 8:2
@@ -17265,7 +17265,7 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 1 Chr	4	1	Hezron	1 Chr 2:9
 1 Chr	4	1	Carmi	1 Chr 2:18
 1 Chr	4	2	Reaiah	1 Chr 2:52
-1 Chr	4	2		1 Chr 2:53-54|Josh 15:33|Judg 13:25
+1 Chr	4	2	Reaiah	1 Chr 2:53-54|Josh 15:33|Judg 13:25
 1 Chr	4	3	Etam	Judg 15:11|2 Chr 11:6
 1 Chr	4	4	Gedor	1 Chr 4:18,39|Josh 15:36
 1 Chr	4	4	Hur	1 Chr 2:19,50
@@ -17285,27 +17285,27 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 1 Chr	4	14	craftsmen	2 Kgs 24:14|Neh 11:35
 1 Chr	4	15	Caleb	Num 13:6,30|Num 14:6-10,24,30|Josh 14:6-14|Josh 15:13-20|Judg 1:12-14
 1 Chr	4	17	Eshtemoa	1 Chr 4:19|1 Chr 6:57|Josh 15:50
-1 Chr	4	17		1 Chr 21:24|1 Sam 30:28
+1 Chr	4	17	Eshtemoa	1 Chr 21:24|1 Sam 30:28
 1 Chr	4	18	Judean wife	1 Chr 4:4,39|1 Chr 2:42|Josh 15:58
 1 Chr	4	18	Soco	Josh 15:34-35,48
 1 Chr	4	19	Keilah	Josh 15:44|1 Sam 23:1-13
 1 Chr	4	21	Shelah	1 Chr 2:3|1 Chr 9:5|Gen 38:5|Gen 46:12|Num 26:20|Neh 11:5
 1 Chr	4	23	These were the potters	1 Chr 4:14|Ps 81:6
 1 Chr	4	24	Nemuel	Gen 46:10|Exod 6:15
-1 Chr	4	24		Num 26:12-14
+1 Chr	4	24	Nemuel	Num 26:12-14
 1 Chr	4	24	Jarib	Gen 46:10
 1 Chr	4	27	as numerous as	Num 2:4,13|Num 26:14,22
 1 Chr	4	28	Beersheba	Josh 15:28-29|Josh 19:2-3,9
 1 Chr	4	29	Bilhah	Josh 19:3
 1 Chr	4	29	Ezem	Josh 19:4
 1 Chr	4	30	Bethuel	Josh 19:4
-1 Chr	4	30		1 Chr 12:1|Josh 15:31|Josh 19:5|1 Sam 27:6|1 Sam 30:1|Neh 11:28
+1 Chr	4	30	Bethuel	1 Chr 12:1|Josh 15:31|Josh 19:5|1 Sam 27:6|1 Sam 30:1|Neh 11:28
 1 Chr	4	31	Hazar-susim	Josh 19:5-6
 1 Chr	4	32	Etam	Josh 19:7
 1 Chr	4	33	Baal	Josh 19:8
 1 Chr	4	38	listed by name	1 Chr 5:24|Gen 6:4
 1 Chr	4	39	Gedor	1 Chr 4:4,18|Josh 12:13
-1 Chr	4	39		Josh 15:58
+1 Chr	4	39	Gedor	Josh 15:58
 1 Chr	4	40	the land	Judg 18:7-10
 1 Chr	4	40	Hamites	Gen 9:22-29|Gen 10:6|Ps 78:51|Ps 105:23
 1 Chr	4	41	Hezekiah	2 Kgs 18:8-12|Isa 14:28-32
@@ -17352,7 +17352,7 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 1 Chr	5	26	stirred up	2 Sam 24:1|2 Chr 33:11|Ezra 1:5|Isa 10:5-6|Isa 13:2-5
 1 Chr	5	26	Pul	2 Kgs 15:19
 1 Chr	5	26	Tiglath-pileser	1 Chr 5:6|2 Kgs 15:29|2 Kgs 16:7
-1 Chr	5	26	Halah, Habor	2 Kgs 17:6|2 Kgs 18:11|2 Kgs 19:12|Isa 37:12
+1 Chr	5	26	Tiglath-pileser	2 Kgs 17:6|2 Kgs 18:11|2 Kgs 19:12|Isa 37:12
 1 Chr	6	1	sons of Levi	1 Chr 23:6|Gen 46:11|Exod 6:16|Num 3:17|Num 26:57
 1 Chr	6	1	Gershon	1 Chr 6:16,20
 1 Chr	6	2	sons of Kohath	1 Chr 23:12|Exod 6:18,21-24
@@ -17372,21 +17372,21 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 1 Chr	6	13	Hilkiah	2 Kgs 22:12-14|2 Chr 34:14-20|2 Chr 35:8
 1 Chr	6	14	Seraiah	2 Kgs 25:18|Ezra 7:1|Neh 11:11|Zech 6:11
 1 Chr	6	15	Jehozadak	Ezra 5:2
-1 Chr	6	15		Hag 1:1,12,14|Hag 2:2
-1 Chr	6	15		2 Kgs 25:18,21|2 Chr 36:17-21|Jer 39:9|Jer 52:12-15,28
+1 Chr	6	15	Jehozadak	Hag 1:1,12,14|Hag 2:2
+1 Chr	6	15	Jehozadak	2 Kgs 25:18,21|2 Chr 36:17-21|Jer 39:9|Jer 52:12-15,28
 1 Chr	6	15	by the hand	Exod 4:13|2 Kgs 14:27|Acts 14:27|Rom 15:18
 1 Chr	6	16	Gershom	1 Chr 6:1|Exod 6:16
 1 Chr	6	17	sons of Gershom	1 Chr 23:7|Num 3:18,21
 1 Chr	6	17	Shimei	Exod 6:17
 1 Chr	6	18	Amram	1 Chr 6:2-3|1 Chr 23:12
 1 Chr	6	19	Mahli	1 Chr 23:21|1 Chr 24:26|Exod 6:19
-1 Chr	6	19		Num 3:20|Num 26:57-58
+1 Chr	6	19	Mahli	Num 3:20|Num 26:57-58
 1 Chr	6	22	Amminadab	1 Chr 6:2,18|Exod 6:21,24
 1 Chr	6	25	Elkanah	1 Chr 6:35-36|Exod 6:24
 1 Chr	6	26	Zophai	1 Chr 6:35|1 Sam 1:1
 1 Chr	6	26	Nahath	1 Sam 1:1
 1 Chr	6	27	Eliab	1 Sam 1:1
-1 Chr	6	27		1 Sam 1:1,19-20
+1 Chr	6	27	Eliab	1 Sam 1:1,19-20
 1 Chr	6	28	Joel	1 Chr 6:33|1 Sam 8:2
 1 Chr	6	29	Mahli	1 Chr 6:19|Num 3:33
 1 Chr	6	31	David put in charge	1 Chr 15:16-22,27|1 Chr 25:1-31
@@ -17397,13 +17397,13 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 1 Chr	6	33	Heman	1 Chr 15:17,19|1 Chr 16:41-42|1 Chr 25:1-5|2 Chr 5:12|2 Chr 29:14|Ps 88:1
 1 Chr	6	33	Samuel	1 Chr 6:28|1 Sam 1:20,28
 1 Chr	6	37	Ebiasaph	Exod 6:21-24
-1 Chr	6	37		Num 16:1-35|Num 26:10-11|Ps 42:1|Ps 44:1|Ps 45:1|Ps 49:1|Ps 84:1|Ps 85:1
+1 Chr	6	37	Ebiasaph	Num 16:1-35|Num 26:10-11|Ps 42:1|Ps 44:1|Ps 45:1|Ps 49:1|Ps 84:1|Ps 85:1
 1 Chr	6	38	Izhar	Num 3:19
-1 Chr	6	38		1 Chr 16:1
+1 Chr	6	38	Izhar	1 Chr 16:1
 1 Chr	6	39	Asaph	1 Chr 15:17-19|1 Chr 16:7|1 Chr 25:2|1 Chr 26:1|2 Chr 5:12|2 Chr 20:14|2 Chr 29:13,30|2 Chr 35:15|Ezra 2:41|Ezra 3:10|Neh 7:44|Neh 11:17,22|Neh 12:35,46|Ps 50:1|Ps 73:1|Ps 74:1|Ps 75:1|Ps 76:1|Ps 77:1|Ps 78:1|Ps 79:1|Ps 80:1|Ps 81:1|Ps 82:1|Ps 83:1
 1 Chr	6	43	Gershom	1 Chr 6:1,16-17,20|1 Chr 23:6|Gen 46:11|Exod 2:22|Exod 6:16|Num 3:17
 1 Chr	6	44	Ethan	1 Chr 25:1,3,6
-1 Chr	6	44		Ps 89:1
+1 Chr	6	44	Ethan	Ps 89:1
 1 Chr	6	44	Kishi	1 Chr 15:17
 1 Chr	6	47	Merari	1 Chr 23:21,28|Exod 6:19|Num 3:20,33-36|Num 4:42|Num 7:8|Num 10:17|Josh 21:7,34-40
 1 Chr	6	48	fellow Levites	1 Chr 23:2|1 Chr 25:1-26|Num 3:1-4|Num 8:5-26|Num 16:9-10|Num 18:1-32
@@ -17421,12 +17421,12 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 1 Chr	6	57	Libnah	Josh 10:29|Josh 15:42|Josh 21:13-14
 1 Chr	6	57	Jattir	1 Chr 4:17|Josh 15:48
 1 Chr	6	58	Hilen	Josh 15:51|Josh 21:15
-1 Chr	6	58		Josh 10:3,38|Josh 12:13|Josh 15:49
+1 Chr	6	58	Hilen	Josh 10:3,38|Josh 12:13|Josh 15:49
 1 Chr	6	59	Ashan	1 Chr 4:32|Josh 15:42|Josh 21:16
-1 Chr	6	59		Josh 15:10|Josh 21:16|1 Sam 6:12-19|Jer 43:13
+1 Chr	6	59	Ashan	Josh 15:10|Josh 21:16|1 Sam 6:12-19|Jer 43:13
 1 Chr	6	60	Geba	1 Chr 8:6|Josh 18:24|Josh 21:17|1 Sam 13:3
 1 Chr	6	60	Alemeth	Josh 21:18
-1 Chr	6	60		1 Kgs 2:26|Isa 10:30|Jer 1:1|Jer 11:23|Jer 37:12
+1 Chr	6	60	Alemeth	1 Kgs 2:26|Isa 10:30|Jer 1:1|Jer 11:23|Jer 37:12
 1 Chr	6	61	Kohathites	1 Chr 6:1-2,18,33
 1 Chr	6	61	rest	1 Chr 6:66|Josh 21:4-5,20-26
 1 Chr	6	62	Gershomites	1 Chr 6:71-76|Exod 2:22|Josh 21:27-33
@@ -17436,9 +17436,9 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 1 Chr	6	67	Shechem	Gen 33:18|Gen 35:4|Josh 20:7|Josh 21:21
 1 Chr	6	67	Gezer	Josh 12:12|Josh 16:3,10|Josh 21:21|1 Kgs 9:16
 1 Chr	6	68	Jokmeam	Josh 21:22
-1 Chr	6	68		Josh 10:11|Josh 16:5|1 Sam 13:18
+1 Chr	6	68	Jokmeam	Josh 10:11|Josh 16:5|1 Sam 13:18
 1 Chr	6	69	Aijalon	Josh 10:12
-1 Chr	6	69		Josh 21:24
+1 Chr	6	69	Aijalon	Josh 21:24
 1 Chr	6	69	Gath-rimmon	Josh 21:24-25
 1 Chr	6	70	Aner	Josh 21:25
 1 Chr	6	70	Bileam	Josh 17:11
@@ -17449,7 +17449,7 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 1 Chr	6	74	Mashal	Josh 19:26|Josh 21:30
 1 Chr	6	75	Hukok	Josh 21:31
 1 Chr	6	76	Kedesh in Galilee	Josh 12:22|Josh 19:37|Josh 20:7|Josh 21:32|Judg 4:6
-1 Chr	6	76		Josh 21:32
+1 Chr	6	76	Kedesh in Galilee	Josh 21:32
 1 Chr	6	77	Rimmono	Josh 21:34-35
 1 Chr	6	78	Bezer	Deut 4:41-43|Josh 20:8|Josh 21:36
 1 Chr	6	78	Jahzah	Josh 21:36-37
@@ -17470,7 +17470,7 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 1 Chr	7	12	Huppites	Num 26:39
 1 Chr	7	12	Ir	Num 26:38
 1 Chr	7	13	Jahziel	Gen 46:24|Num 26:48
-1 Chr	7	13		Gen 46:24|Num 26:49
+1 Chr	7	13	Jahziel	Gen 46:24|Num 26:49
 1 Chr	7	13	Shallum	Gen 30:3-8|Gen 35:22|Gen 46:25
 1 Chr	7	14	Machir	1 Chr 2:21-23|Gen 50:23|Num 26:29-34|Num 27:1|Num 32:30-42|Deut 3:13-15|Josh 13:31|Josh 17:1-3|Judg 5:14
 1 Chr	7	15	Zelophehad	Num 26:33|Num 27:1-11|Num 36:1-12
@@ -17481,24 +17481,24 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 1 Chr	7	22	relatives	Job 2:11
 1 Chr	7	24	Beth-horon	Josh 16:3,5|1 Kgs 9:17|2 Chr 8:5
 1 Chr	7	27	Nun	Num 13:8,16
-1 Chr	7	27		Exod 17:9-14|Exod 24:13|Exod 32:17|Num 11:28|Num 14:6|Num 27:18|Deut 31:23
+1 Chr	7	27	Joshua	Exod 17:9-14|Exod 24:13|Exod 32:17|Num 11:28|Num 14:6|Num 27:18|Deut 31:23
 1 Chr	7	27	Joshua	Acts 7:45|Heb 4:8
 1 Chr	7	28	Bethel	Gen 28:19|Josh 16:2|Judg 1:22
 1 Chr	7	28	Naaran	1 Chr 6:66-67
 1 Chr	7	29	Manasseh	Josh 17:7-11
 1 Chr	7	29	Beth-shean	1 Sam 31:10
-1 Chr	7	29	Taanach	Judg 5:19|1 Kgs 4:12
+1 Chr	7	29	Beth-shean	Judg 5:19|1 Kgs 4:12
 1 Chr	7	29	Megiddo	Judg 1:27|1 Kgs 9:15|2 Kgs 9:27|2 Kgs 23:29|2 Chr 35:22|Zech 12:11|Rev 16:16
 1 Chr	7	29	lived	Josh 16:1-10|Judg 1:22-29
 1 Chr	7	30	Imnah	Gen 46:17|Num 26:44-46
-1 Chr	7	30	Ishvah	Gen 46:17
+1 Chr	7	30	Imnah	Gen 46:17
 1 Chr	7	40	number	1 Chr 21:1-5|2 Sam 24:1-9
 1 Chr	8	1	Bela	1 Chr 7:6-12|Gen 46:21
 1 Chr	8	1	Aharah	Num 26:38
 1 Chr	8	3	Addar	Gen 46:21|Num 26:40
 1 Chr	8	5	Gera	Judg 3:15
 1 Chr	8	5	Shephuphan	1 Chr 7:12
-1 Chr	8	5		Num 26:39
+1 Chr	8	5	Shephuphan	Num 26:39
 1 Chr	8	6	Ehud	1 Chr 7:10|Judg 3:20-30|Judg 4:1
 1 Chr	8	6		Gen 46:21
 1 Chr	8	6	Geba	1 Chr 6:60
@@ -17515,11 +17515,11 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 1 Chr	8	32	Shimeah	1 Chr 9:38
 1 Chr	8	33	Ner	1 Chr 9:39|1 Sam 9:1|1 Sam 14:50-51
 1 Chr	8	33	Kish	1 Sam 9:1|Acts 13:21
-1 Chr	8	33		1 Sam 14:49|1 Sam 31:2
+1 Chr	8	33	Kish	1 Sam 14:49|1 Sam 31:2
 1 Chr	8	33	Abinadab	1 Sam 14:49
-1 Chr	8	33	Esh-baal	2 Sam 2:8|2 Sam 4:12
+1 Chr	8	33	Abinadab	2 Sam 2:8|2 Sam 4:12
 1 Chr	8	34	Merib-baal	2 Sam 4:4|2 Sam 9:6,10|2 Sam 19:24-30
-1 Chr	8	34		2 Sam 9:12
+1 Chr	8	34	Merib-baal	2 Sam 9:12
 1 Chr	8	35	Tarea	1 Chr 9:41
 1 Chr	8	36	Jehoaddah	1 Chr 9:42
 1 Chr	8	37	Raphah	1 Chr 9:43
@@ -17534,15 +17534,15 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 1 Chr	9	4	Bani	Neh 8:7|Neh 10:13
 1 Chr	9	4	Perez	1 Chr 2:5|1 Chr 4:1|Gen 46:12|Num 26:20|Neh 11:4,6
 1 Chr	9	5	Shilonites	Num 26:20
-1 Chr	9	5		Neh 11:5
+1 Chr	9	5	Shilonites	Neh 11:5
 1 Chr	9	6	Zerahites	1 Chr 2:4,6|Gen 38:30
-1 Chr	9	6		Num 26:20
+1 Chr	9	6	Zerahites	Num 26:20
 1 Chr	9	7	Sallu	Neh 8:4|Neh 10:20|Neh 11:7
 1 Chr	9	10	Jehoiarib	Neh 11:10-24|Neh 12:19
 1 Chr	9	11	Azariah	1 Chr 6:8-15|Neh 10:2|Neh 11:11
-1 Chr	9	11		1 Chr 24:5|Num 4:15-16,28,33|2 Kgs 23:4|2 Kgs 25:18|Neh 11:11|Acts 5:24,26
+1 Chr	9	11	Azariah	1 Chr 24:5|Num 4:15-16,28,33|2 Kgs 23:4|2 Kgs 25:18|Neh 11:11|Acts 5:24,26
 1 Chr	9	12	Meshillemith	Neh 11:12-13
-1 Chr	9	12		1 Chr 24:14|Ezra 2:37|Neh 7:40
+1 Chr	9	12	Meshillemith	1 Chr 24:14|Ezra 2:37|Neh 7:40
 1 Chr	9	13	able men	1 Chr 26:6,30,32|Neh 11:14
 1 Chr	9	14	Shemaiah	Neh 11:15
 1 Chr	9	14	Hashabiah	Neh 10:11|Neh 12:24
@@ -17550,10 +17550,10 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 1 Chr	9	15	Mattaniah	Neh 11:17,22
 1 Chr	9	15	Mica	1 Chr 12:25
 1 Chr	9	15	Zichri	1 Chr 25:2|Neh 10:12
-1 Chr	9	15		1 Chr 11:17
-1 Chr	9	15		1 Chr 12:35
+1 Chr	9	15	Zichri	1 Chr 11:17
+1 Chr	9	15	Zichri	1 Chr 12:35
 1 Chr	9	16	Obadiah	Neh 11:17
-1 Chr	9	16		1 Chr 12:25
+1 Chr	9	16	Obadiah	1 Chr 12:25
 1 Chr	9	16	Jeduthun	1 Chr 25:1,3,6|2 Chr 35:15
 1 Chr	9	16	Netophathites	1 Chr 2:54|Neh 7:26|Neh 12:28-30
 1 Chr	9	17	gatekeepers	1 Chr 23:5|1 Chr 26:1-32|Neh 11:19
@@ -17597,7 +17597,7 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 1 Chr	9	38	Shimeam	1 Chr 8:32
 1 Chr	9	39	Ner	1 Chr 8:33|1 Sam 14:50-51
 1 Chr	9	39	Saul	1 Chr 10:2|1 Sam 13:22|1 Sam 14:1,49
-1 Chr	9	39		1 Sam 31:2
+1 Chr	9	39	Abinadab	1 Sam 31:2
 1 Chr	9	39	Esh-baal	1 Chr 8:33
 1 Chr	9	40	Merib-baal	1 Chr 8:34-36
 1 Chr	9	41	Ahaz	1 Chr 8:35
@@ -17607,7 +17607,7 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 1 Chr	10	1	Mount Gilboa	1 Chr 10:8|1 Sam 28:4|1 Sam 31:1|2 Sam 1:6,21|2 Sam 21:12
 1 Chr	10	2	Jonathan	1 Chr 8:33|1 Chr 9:39|1 Sam 14:6,39-40|2 Kgs 23:29|Isa 57:1-2
 1 Chr	10	2	Abinadab	1 Sam 14:49
-1 Chr	10	2	Malchishua	Exod 20:5|2 Kgs 25:7
+1 Chr	10	2	Abinadab	Exod 20:5|2 Kgs 25:7
 1 Chr	10	3	intensified	1 Sam 31:3-6|2 Sam 1:4-10|Amos 2:14
 1 Chr	10	3	archers	Gen 49:23-24
 1 Chr	10	4	Draw	Judg 9:54
@@ -17621,7 +17621,7 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 1 Chr	10	9	cut off his head	1 Chr 10:4|1 Sam 31:9-10|2 Sam 1:20|Matt 14:11
 1 Chr	10	9	proclaim the news	Judg 16:23-24|Dan 5:2-4,23
 1 Chr	10	10	their gods	1 Sam 31:10
-1 Chr	10	10	temple of Dagon	1 Sam 5:2-7
+1 Chr	10	10	temple of their gods	1 Sam 5:2-7
 1 Chr	10	11	heard	1 Sam 11:1-11|1 Sam 31:11-13|2 Sam 2:4-7
 1 Chr	10	12	the oak	Gen 35:8|2 Sam 21:12-14
 1 Chr	10	12	fasted	Gen 50:10|2 Sam 3:35
@@ -17701,13 +17701,13 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 1 Chr	11	29	Sibbecai	1 Chr 27:11|2 Sam 23:27-28
 1 Chr	11	30	Maharai	1 Chr 27:13
 1 Chr	11	30	Heled	1 Chr 27:15
-1 Chr	11	30		2 Sam 23:29
+1 Chr	11	30	Heled	2 Sam 23:29
 1 Chr	11	31	Ithai	2 Sam 23:29
 1 Chr	11	32	Hurai	2 Sam 23:30
-1 Chr	11	32		2 Sam 23:31
+1 Chr	11	32	Hurai	2 Sam 23:31
 1 Chr	11	34	Hashem	2 Sam 23:32-33
 1 Chr	11	35	Sachar	2 Sam 23:33
-1 Chr	11	35		2 Sam 23:34
+1 Chr	11	35	Sachar	2 Sam 23:34
 1 Chr	11	37	Hezro	2 Sam 23:35
 1 Chr	11	38	Joel	2 Sam 23:36
 1 Chr	11	40	Ithrite	2 Sam 20:26
@@ -17737,7 +17737,7 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 1 Chr	12	17	judge you	Zech 3:2|Jude 1:9
 1 Chr	12	18	Spirit	Judg 6:34|Judg 13:25|Isa 59:17
 1 Chr	12	18	came upon Amasai	1 Chr 2:17|2 Sam 17:25|2 Sam 19:13|2 Sam 20:4-8
-1 Chr	12	18		2 Kgs 10:5
+1 Chr	12	18	came upon Amasai	2 Kgs 10:5
 1 Chr	12	18	with you	Ruth 1:16|2 Sam 15:21|2 Kgs 9:32|Matt 12:30
 1 Chr	12	18	Peace	Gal 6:16|Eph 6:23-24
 1 Chr	12	18	your God	1 Sam 25:28-29|2 Sam 5:2|Zech 8:23|John 6:67-68
@@ -17783,10 +17783,10 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 1 Chr	13	5	assembled	1 Sam 7:1|2 Sam 6:1
 1 Chr	13	5	River Shihor	Num 34:5-8|Josh 13:3-6
 1 Chr	13	5	River Shihor	1 Kgs 4:21|Jer 2:18
-1 Chr	13	5	Lebo-hamath	Num 34:8|Josh 13:5|1 Kgs 8:65|2 Kgs 25:21
-1 Chr	13	5	Kiriath-jearim	1 Chr 13:6|1 Sam 6:21|1 Sam 7:1
+1 Chr	13	5	River Shihor	Num 34:8|Josh 13:5|1 Kgs 8:65|2 Kgs 25:21
+1 Chr	13	5	Lebo-hamath	1 Chr 13:6|1 Sam 6:21|1 Sam 7:1
 1 Chr	13	6	Baalah	Josh 15:9,60|2 Sam 6:2
-1 Chr	13	6	enthroned between the cherubim	Exod 25:22|Num 7:89|1 Sam 4:4|2 Kgs 19:15|Ps 80:1|Ps 99:1|Isa 37:16
+1 Chr	13	6	Baalah	Exod 25:22|Num 7:89|1 Sam 4:4|2 Kgs 19:15|Ps 80:1|Ps 99:1|Isa 37:16
 1 Chr	13	6	called by the Name	Exod 20:24|Exod 23:21|Num 6:27|1 Kgs 8:16
 1 Chr	13	7	new cart	1 Chr 15:2,13|Num 4:15|1 Sam 6:7|2 Sam 6:3
 1 Chr	13	7	house	1 Sam 7:1-2
@@ -17803,18 +17803,18 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 1 Chr	13	13	Gittite	2 Sam 4:3
 1 Chr	13	14	blessed	1 Chr 26:5|Gen 30:27|Gen 39:5|Prov 3:9-10|Prov 10:22|Mal 3:10-11
 1 Chr	14	1	Hiram	2 Sam 5:11-16|1 Kgs 5:1,8-12|2 Chr 2:11-12
-1 Chr	14	1		1 Chr 22:2|1 Kgs 5:6,9-10,18|2 Chr 2:3,8-10|Ezra 3:7
+1 Chr	14	1	Hiram	1 Chr 22:2|1 Kgs 5:6,9-10,18|2 Chr 2:3,8-10|Ezra 3:7
 1 Chr	14	1	to build a palace	1 Chr 17:1|2 Sam 7:2|1 Kgs 7:1-12|Jer 22:13-15
 1 Chr	14	2	the LORD	1 Chr 17:17|2 Sam 7:16|Ps 89:20-37
 1 Chr	14	2	his kingdom	Num 24:7|2 Sam 7:8
 1 Chr	14	2	for the sake of	1 Kgs 10:9|2 Chr 2:11|Esth 4:14|Isa 1:25-27|Dan 2:30
 1 Chr	14	3	took	1 Chr 3:1-4|Deut 17:17|2 Sam 5:13|1 Kgs 11:3|Prov 5:18-19|Eccl 7:26-29|Eccl 9:9|Mal 2:14|Matt 19:4-5,8
 1 Chr	14	4	Shammua	1 Chr 3:5-9
-1 Chr	14	4		2 Sam 5:14
-1 Chr	14	4		2 Sam 12:1|Luke 3:31
+1 Chr	14	4	Shammua	2 Sam 5:14
+1 Chr	14	4	Shammua	2 Sam 12:1|Luke 3:31
 1 Chr	14	4	Solomon	1 Chr 22:9-12|1 Chr 28:5-6|2 Sam 12:24-25|1 Kgs 1:13,17|1 Kgs 2:15|1 Kgs 3:3,5-11|Matt 1:6
 1 Chr	14	5	Elishua	1 Chr 3:6
-1 Chr	14	5		2 Sam 5:15
+1 Chr	14	5	Elishua	2 Sam 5:15
 1 Chr	14	7	Eliphelet	1 Chr 3:8
 1 Chr	14	8	When	1 Sam 21:11|2 Sam 5:17-25
 1 Chr	14	8	anointed	1 Chr 11:3|2 Sam 5:3
@@ -17835,7 +17835,7 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 1 Chr	14	15	God	Isa 13:4|Isa 45:1-2|Mic 2:12-13
 1 Chr	14	16	did as God	Gen 6:22|Exod 39:42-43|John 2:5|John 13:17|John 15:14
 1 Chr	14	16	Gibeon	2 Sam 5:25
-1 Chr	14	16		1 Chr 6:67|Josh 16:10
+1 Chr	14	16	Gibeon	1 Chr 6:67|Josh 16:10
 1 Chr	14	17	David’s fame	Josh 6:27|2 Chr 26:8|Ps 18:44
 1 Chr	14	17	fear him	Exod 15:14-16|Deut 2:25|Deut 11:25|Josh 2:9-11|Josh 9:24
 1 Chr	15	1	buildings	2 Sam 5:9|2 Sam 13:7-8|2 Sam 14:24
@@ -18063,7 +18063,7 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 1 Chr	18	2	defeated	Num 24:17|Judg 3:29-30|2 Sam 8:2|Ps 60:8|Isa 11:14
 1 Chr	18	2	brought him tribute	1 Sam 10:27|1 Kgs 10:2,25|2 Kgs 3:4-5|Ps 68:29-30|Ps 72:8-10|Isa 16:1
 1 Chr	18	3	Hadadezer	2 Sam 8:3
-1 Chr	18	3		1 Sam 14:47|2 Sam 10:6|Ps 60:1
+1 Chr	18	3	Hadadezer	1 Sam 14:47|2 Sam 10:6|Ps 60:1
 1 Chr	18	3	Euphrates River	Gen 15:18|Exod 23:31
 1 Chr	18	4	seven thousand	2 Sam 8:4
 1 Chr	18	4	hamstrung	Deut 17:16|Josh 11:6,9|Ps 20:7|Ps 33:16-17
@@ -18094,10 +18094,10 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 1 Chr	18	15	Joab	1 Chr 11:6|2 Sam 8:16
 1 Chr	18	15	Jehoshaphat	1 Kgs 4:3
 1 Chr	18	16	Ahimelech	2 Sam 8:17
-1 Chr	18	16		2 Sam 20:25|1 Kgs 2:35
+1 Chr	18	16	Ahimelech	2 Sam 20:25|1 Kgs 2:35
 1 Chr	18	16	Shavsha	2 Sam 8:17
-1 Chr	18	16		2 Sam 20:25
-1 Chr	18	16		1 Kgs 4:3
+1 Chr	18	16	Shavsha	2 Sam 20:25
+1 Chr	18	16	Shavsha	1 Kgs 4:3
 1 Chr	18	17	Benaiah	2 Sam 8:18|2 Sam 15:18|2 Sam 20:7,23|2 Sam 23:19-23|1 Kgs 1:38,44|1 Kgs 2:34-35
 1 Chr	18	17	Cherethites	Zeph 2:5
 1 Chr	18	17	at the king’s side	1 Chr 23:28
@@ -18121,7 +18121,7 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 1 Chr	19	6	Zobah	2 Chr 18:3,5,9|1 Sam 14:47|2 Sam 8:3|1 Kgs 11:23-24
 1 Chr	19	7	hired	1 Chr 18:4|Exod 14:9|Judg 4:3|1 Sam 13:5|2 Chr 14:9|Ps 20:7-9
 1 Chr	19	7	king of Maacah	2 Sam 10:6
-1 Chr	19	7	Medeba	Num 21:30|Josh 13:9|Isa 15:2
+1 Chr	19	7	king of Maacah	Num 21:30|Josh 13:9|Isa 15:2
 1 Chr	19	8	Joab	1 Chr 11:6,10-47|2 Sam 23:8-39
 1 Chr	19	9	arrayed themselves	1 Sam 17:2|2 Sam 18:4|2 Chr 13:3|2 Chr 14:10|Isa 28:6|Jer 50:42|Joel 2:5
 1 Chr	19	9	kings	2 Sam 10:8|1 Kgs 20:1,24
@@ -18153,11 +18153,11 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 1 Chr	20	4	Sibbecai	1 Chr 11:29
 1 Chr	20	4	Sippai	2 Sam 21:18
 1 Chr	20	5	Jair	2 Sam 21:19
-1 Chr	20	5		1 Sam 17:4|1 Sam 21:9|1 Sam 22:10|2 Sam 21:19
+1 Chr	20	5	Jair	1 Sam 17:4|1 Sam 21:9|1 Sam 22:10|2 Sam 21:19
 1 Chr	20	6	of great stature	2 Sam 21:20
 1 Chr	20	7	taunted	1 Sam 17:10,26,36|Isa 37:23
 1 Chr	20	7	Shimei	1 Chr 2:13
-1 Chr	20	7		1 Sam 16:9
+1 Chr	20	7	Shimei	1 Sam 16:9
 1 Chr	20	8	fell	Josh 14:12|Eccl 9:11|Jer 9:23|Rom 8:31
 1 Chr	21	1	Satan	2 Sam 24:1|1 Kgs 22:20-22|Job 1:6-12|Job 2:1,4-6|Zech 3:1|Matt 4:3|Luke 22:31|John 13:2|Acts 5:3|Jas 1:13|Rev 12:10
 1 Chr	21	1	incited David	Luke 11:53|Heb 10:24
@@ -18285,7 +18285,7 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 1 Chr	23	6	divided	2 Chr 8:14|2 Chr 29:25|2 Chr 31:2|2 Chr 35:10|Ezra 6:18
 1 Chr	23	6	divisions	1 Chr 24:1|1 Chr 26:1
 1 Chr	23	6	Gershon	1 Chr 6:1,16
-1 Chr	23	6		Exod 6:16-24|Num 26:57-58
+1 Chr	23	6	Gershon	Exod 6:16-24|Num 26:57-58
 1 Chr	23	7	Gershonites	1 Chr 6:17-20|1 Chr 15:7|1 Chr 26:21
 1 Chr	23	7	Ladan	Exod 6:17
 1 Chr	23	8	Jehiel	1 Chr 15:18,20-21
@@ -18300,10 +18300,10 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 1 Chr	23	14	his sons	1 Chr 26:23-25
 1 Chr	23	15	Gershom	Exod 2:22|Exod 4:20|Exod 18:3-4
 1 Chr	23	16	Shebuel	1 Chr 24:20|1 Chr 25:20
-1 Chr	23	16		1 Chr 26:24
+1 Chr	23	16	Shebuel	1 Chr 26:24
 1 Chr	23	17	first	1 Chr 26:25
 1 Chr	23	18	Shelomith	1 Chr 24:22
-1 Chr	23	18		1 Chr 26:26
+1 Chr	23	18	Shelomith	1 Chr 26:26
 1 Chr	23	19	Hebron	1 Chr 23:12|1 Chr 15:9|1 Chr 24:23
 1 Chr	23	21	Merari	1 Chr 23:6|1 Chr 6:20,30|1 Chr 24:26-30
 1 Chr	23	21	Mahli	Exod 6:19
@@ -18346,7 +18346,7 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 1 Chr	24	6	scribe	1 Kgs 4:3|2 Chr 34:13|Ezra 7:6|Neh 8:1|Matt 8:19|Matt 13:52|Matt 23:1-2
 1 Chr	24	6	family	1 Chr 23:24
 1 Chr	24	7	Jehoiarib	1 Chr 9:10|Neh 12:19
-1 Chr	24	7	Jedaiah	Ezra 2:36|Neh 7:39|Neh 11:10
+1 Chr	24	7	Jehoiarib	Ezra 2:36|Neh 7:39|Neh 11:10
 1 Chr	24	8	Harim	Ezra 2:39|Ezra 10:21|Neh 7:35|Neh 12:15
 1 Chr	24	9	Mijamin	Neh 12:17
 1 Chr	24	10	Abijah	Neh 12:4,17|Luke 1:5
@@ -18383,7 +18383,7 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 1 Chr	25	4	Heman	1 Chr 6:33|1 Chr 15:17,19|1 Chr 16:41-42|Ps 88:1
 1 Chr	25	4	Uzziel	1 Chr 24:24
 1 Chr	25	4	Shebuel	1 Chr 25:20|1 Chr 24:20
-1 Chr	25	4		1 Chr 25:22|1 Chr 24:30
+1 Chr	25	4	Shebuel	1 Chr 25:22|1 Chr 24:30
 1 Chr	25	4	Hothir	1 Chr 25:28,30
 1 Chr	25	5	king’s seer	1 Chr 21:9|1 Sam 9:9
 1 Chr	25	5	God had given	1 Chr 28:5|Gen 33:5|Ps 127:3|Isa 8:18
@@ -18413,9 +18413,9 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 1 Chr	26	20	treasuries	1 Chr 26:22|1 Chr 9:26-30|1 Chr 22:3-4,14-16|1 Chr 28:12-19|1 Chr 29:2-8|1 Kgs 14:26|1 Kgs 15:18|Mal 3:10
 1 Chr	26	20	dedicated things	1 Chr 26:26-28|1 Chr 18:11|1 Kgs 7:51|2 Chr 31:11-12
 1 Chr	26	21	Ladan	1 Chr 6:17
-1 Chr	26	21		1 Chr 23:7
+1 Chr	26	21	Ladan	1 Chr 23:7
 1 Chr	26	22	Jehieli	1 Chr 23:8|1 Chr 29:8
-1 Chr	26	22		1 Chr 26:20|Neh 10:38
+1 Chr	26	22	Jehieli	1 Chr 26:20|Neh 10:38
 1 Chr	26	23	Amramites	1 Chr 23:12|Num 3:19,27
 1 Chr	26	24	Shebuel	1 Chr 23:15-16|1 Chr 24:20
 1 Chr	26	25	Eliezer	1 Chr 23:15|Exod 18:4
@@ -18432,7 +18432,7 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 1 Chr	26	29	officers	1 Chr 23:4|2 Chr 19:8-11
 1 Chr	26	30	Hebronites	1 Chr 23:12,19
 1 Chr	26	31	Jerijah	1 Chr 23:19
-1 Chr	26	31		1 Chr 29:27|1 Kgs 2:11
+1 Chr	26	31	Jerijah	1 Chr 29:27|1 Kgs 2:11
 1 Chr	26	31	Jazer	Josh 21:39|Isa 16:9
 1 Chr	26	32	heads of families	1 Chr 15:12|1 Chr 23:24|1 Chr 24:31
 1 Chr	26	32	Reubenites	1 Chr 12:37
@@ -18443,26 +18443,26 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 1 Chr	27	1	each month	1 Kgs 4:7,27
 1 Chr	27	2	Jashobeam	1 Chr 11:11|2 Sam 23:8
 1 Chr	27	3	Perez	Gen 38:29|Num 26:20
-1 Chr	27	3		Gen 49:8-10|Num 7:12|Num 10:14
+1 Chr	27	3	Perez	Gen 49:8-10|Num 7:12|Num 10:14
 1 Chr	27	4	Dodai	1 Chr 11:12|2 Sam 23:9
 1 Chr	27	5	Benaiah	1 Chr 18:17|1 Kgs 4:4
 1 Chr	27	5	the priest	1 Kgs 4:5
 1 Chr	27	6	mighty	1 Chr 11:22-25|2 Sam 22:20-23|2 Sam 23:20-23
 1 Chr	27	7	Asahel	1 Chr 11:26|2 Sam 2:18-23|2 Sam 23:24
 1 Chr	27	8	Shamhuth	1 Chr 11:27
-1 Chr	27	8	Izrahite	1 Chr 26:29|2 Sam 23:25
+1 Chr	27	8	Shamhuth	1 Chr 26:29|2 Sam 23:25
 1 Chr	27	9	Ira	1 Chr 11:28|2 Sam 23:26
 1 Chr	27	10	Helez	1 Chr 11:27
 1 Chr	27	10	Pelonite	2 Sam 23:26
 1 Chr	27	11	Sibbecai	1 Chr 11:29|2 Sam 21:18
 1 Chr	27	11	Zerahite	Num 26:20
 1 Chr	27	12	Anathothite	1 Chr 11:28
-1 Chr	27	12		2 Sam 23:27
+1 Chr	27	12	Anathothite	2 Sam 23:27
 1 Chr	27	13	Maharai	1 Chr 11:30|2 Sam 23:28
 1 Chr	27	14	Benaiah	1 Chr 11:31|2 Sam 23:30
 1 Chr	27	15	Heldai	1 Chr 11:30
-1 Chr	27	15		2 Sam 23:29
-1 Chr	27	15		1 Chr 4:13|Judg 3:9
+1 Chr	27	15	Heldai	2 Sam 23:29
+1 Chr	27	15	Heldai	1 Chr 4:13|Judg 3:9
 1 Chr	27	17	Hashabiah	1 Chr 26:30
 1 Chr	27	17	Aaron	1 Chr 12:27-28|1 Chr 24:4,31
 1 Chr	27	18	Elihu	1 Sam 16:6|1 Sam 17:13,29
@@ -18668,7 +18668,7 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 2 Chr	2	1	royal palace	1 Kgs 7:1|1 Kgs 9:1
 2 Chr	2	2	conscripted	2 Chr 2:18|1 Kgs 5:15-16
 2 Chr	2	3	Hiram	1 Kgs 5:1
-2 Chr	2	3	did for my father David	2 Sam 5:11|1 Chr 14:1
+2 Chr	2	3	Hiram	2 Sam 5:11|1 Chr 14:1
 2 Chr	2	4	build	2 Chr 2:1|1 Kgs 8:18
 2 Chr	2	4	dedicate	1 Kgs 8:63
 2 Chr	2	4	burning	Exod 30:7
@@ -18702,7 +18702,7 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 2 Chr	3	1	Solomon	1 Kgs 6:1-14
 2 Chr	3	1	Mount Moriah	Gen 22:2,14
 2 Chr	3	1	Ornan	2 Sam 24:18-25
-2 Chr	3	1		1 Chr 21:18|1 Chr 22:1
+2 Chr	3	1	Ornan	1 Chr 21:18|1 Chr 22:1
 2 Chr	3	2	second month	1 Kgs 6:1
 2 Chr	3	3	Solomon	1 Chr 28:11-19
 2 Chr	3	3	long	1 Kgs 6:2-3
@@ -18742,7 +18742,7 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 2 Chr	4	16	pots	2 Chr 4:11|Exod 27:3|Exod 38:3|Zech 14:20-21
 2 Chr	4	16	meat forks	1 Sam 2:13-14|1 Chr 28:17
 2 Chr	4	16	Huram	1 Kgs 7:13-14,45
-2 Chr	4	16		2 Chr 2:13
+2 Chr	4	16	Huram	2 Chr 2:13
 2 Chr	4	17	Zeredah	1 Kgs 7:46
 2 Chr	4	18	weight	1 Kgs 7:47|1 Chr 22:3,14|Jer 52:20
 2 Chr	4	19	furnishings	2 Chr 36:10,18|1 Kgs 7:48-50|2 Kgs 24:13|2 Kgs 25:13-15|Ezra 1:7-11|Jer 28:3|Jer 52:18-19|Dan 5:2-3,23
@@ -19046,7 +19046,7 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 2 Chr	9	30	Solomon	1 Kgs 11:42-43
 2 Chr	9	31	rested	2 Sam 7:12|1 Kgs 1:21|1 Kgs 2:10
 2 Chr	10	1	Rehoboam	1 Kgs 12:1|1 Chr 3:10|Matt 1:7
-2 Chr	10	1		Gen 12:6
+2 Chr	10	1	Rehoboam	Gen 12:6
 2 Chr	10	1	Shechem	Gen 37:12-13|Josh 20:7|Josh 24:1|Judg 9:1
 2 Chr	10	1	all Israel	1 Kgs 4:1|1 Chr 12:38
 2 Chr	10	2	Jeroboam	1 Kgs 11:26,28,40|1 Kgs 12:2
@@ -19098,14 +19098,14 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 2 Chr	11	6	Tekoa	2 Chr 20:20|2 Sam 14:2|Neh 3:5,27|Jer 6:1|Amos 1:1
 2 Chr	11	7	Beth-zur	Josh 15:58
 2 Chr	11	7	Soco	Josh 15:35
-2 Chr	11	7	Adullam	Josh 12:15|Josh 15:35|1 Sam 22:1|2 Sam 23:13|Mic 1:15
+2 Chr	11	7	Soco	Josh 12:15|Josh 15:35|1 Sam 22:1|2 Sam 23:13|Mic 1:15
 2 Chr	11	8	Gath	1 Chr 18:1
 2 Chr	11	8	Mareshah	Josh 15:44
 2 Chr	11	8	Ziph	Josh 15:24|1 Sam 23:14,19|Ps 54:1
 2 Chr	11	9	Lachish	2 Chr 32:9|Josh 10:5,11|Josh 15:35,39
 2 Chr	11	10	Zorah	Josh 15:33
-2 Chr	11	10	Aijalon	Josh 19:41-42
-2 Chr	11	10	Hebron	Gen 23:2|Num 13:22|Josh 14:14|Josh 20:7|2 Sam 2:11
+2 Chr	11	10	Zorah	Josh 19:41-42
+2 Chr	11	10	Aijalon	Gen 23:2|Num 13:22|Josh 14:14|Josh 20:7|2 Sam 2:11
 2 Chr	11	11	strengthened	Isa 22:10-11
 2 Chr	11	11	officers	2 Chr 11:23|2 Chr 17:19
 2 Chr	11	12	shields	2 Chr 26:14-15|2 Chr 32:5|2 Sam 13:19,22
@@ -19137,7 +19137,7 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 2 Chr	12	3	countless	2 Chr 14:9|Judg 6:5|Rev 9:16
 2 Chr	12	3	Libyans	2 Chr 16:8|Ezek 30:5|Nah 3:9
 2 Chr	12	3	Cushites	2 Chr 14:12|2 Chr 16:8|Isa 43:3|Dan 11:43|Nah 3:9
-2 Chr	12	3		Gen 10:6-8
+2 Chr	12	3	Cushites	Gen 10:6-8
 2 Chr	12	4	fortified cities	2 Chr 11:5-12|Isa 36:1|Jer 5:10
 2 Chr	12	4	came as far as	2 Kgs 18:17|Isa 8:8|Isa 10:11
 2 Chr	12	5	Shemaiah	2 Chr 11:2|1 Kgs 12:22
@@ -19170,7 +19170,7 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 2 Chr	12	15	war	1 Kgs 14:30
 2 Chr	12	16	rested	1 Kgs 14:29-31
 2 Chr	12	16	Abijah	2 Chr 13:1|1 Kgs 14:31
-2 Chr	12	16		1 Chr 3:10|Matt 1:7
+2 Chr	12	16	Abijah	1 Chr 3:10|Matt 1:7
 2 Chr	13	1	eighteenth year	2 Chr 12:16|1 Kgs 15:1-8
 2 Chr	13	2	Micaiah	2 Chr 11:20
 2 Chr	13	2	Micaiah daughter of Uriel	1 Kgs 15:2
@@ -19322,7 +19322,7 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 2 Chr	16	4	store cities	2 Chr 8:6|2 Chr 17:12|1 Kgs 9:19
 2 Chr	16	6	carried away	1 Kgs 15:22
 2 Chr	16	6	Geba	Josh 18:24-26
-2 Chr	16	6		2 Chr 21:17|1 Chr 6:60|Isa 10:29|Zech 14:10
+2 Chr	16	6	Geba	2 Chr 21:17|1 Chr 6:60|Isa 10:29|Zech 14:10
 2 Chr	16	6	Mizpah	Josh 15:38|Josh 18:26|1 Sam 7:6,16|1 Sam 10:17
 2 Chr	16	7	Hanani	2 Chr 19:2|2 Chr 20:34|1 Kgs 16:1
 2 Chr	16	7	Because	Ps 146:3-6|Isa 31:1|Isa 32:2|Jer 17:5-6|Eph 1:12-13
@@ -19349,7 +19349,7 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 2 Chr	16	14	blended perfumes	Exod 30:25-37|Eccl 10:1
 2 Chr	16	14	great fire	2 Chr 21:19|Jer 34:5
 2 Chr	17	1	Jehoshaphat	1 Kgs 15:24|1 Kgs 22:41|1 Chr 11:10|Matt 1:8
-2 Chr	17	1	strengthened himself	2 Chr 12:1|2 Chr 26:8|2 Chr 32:5|1 Sam 23:16|Ezek 7:27|Eph 6:10
+2 Chr	17	1	Jehoshaphat	2 Chr 12:1|2 Chr 26:8|2 Chr 32:5|1 Sam 23:16|Ezek 7:27|Eph 6:10
 2 Chr	17	2	stationed troops	2 Chr 11:11-12
 2 Chr	17	2	cities of Ephraim	2 Chr 15:8
 2 Chr	17	3	LORD was with	2 Chr 15:2,9|Gen 39:2-3,21|Exod 3:12|Exod 4:12|Josh 1:5,9|Judg 2:18|Judg 6:12|2 Sam 5:10|1 Chr 22:18|Ps 46:7,11|Isa 8:10|Isa 41:10|Matt 1:23|Matt 18:20|Matt 28:20|2 Tim 4:22
@@ -19605,13 +19605,13 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 2 Chr	21	17	carried off	Job 5:3-4
 2 Chr	21	17	his sons	2 Chr 22:1|2 Chr 24:7
 2 Chr	21	17	Jehoahaz	2 Chr 22:1
-2 Chr	21	17		2 Chr 22:6
+2 Chr	21	17	Jehoahaz	2 Chr 22:6
 2 Chr	21	18	an incurable disease	2 Chr 21:15|2 Kgs 9:29|Acts 12:23
 2 Chr	21	19	did not make	2 Chr 16:14|Jer 34:5
 2 Chr	21	20	to no one’s regret	2 Chr 23:21|Prov 10:7|Jer 22:18,28
 2 Chr	22	1	the people	2 Chr 23:3|2 Chr 26:1|2 Chr 33:25|2 Chr 36:1
 2 Chr	22	1	Ahaziah	2 Chr 21:17
-2 Chr	22	1		2 Kgs 8:24-29|1 Chr 3:11
+2 Chr	22	1	Ahaziah	2 Kgs 8:24-29|1 Chr 3:11
 2 Chr	22	1	killed	2 Chr 21:16-17
 2 Chr	22	2	twenty-two	2 Kgs 8:26
 2 Chr	22	2	Athaliah	2 Chr 21:6|1 Kgs 16:28
@@ -19623,7 +19623,7 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 2 Chr	22	5	Ramoth-gilead	2 Chr 18:3,31|2 Chr 19:2|1 Kgs 22:3|Dan 5:22
 2 Chr	22	6	he returned	2 Kgs 9:15
 2 Chr	22	6	Ahaziah	2 Chr 22:1,7
-2 Chr	22	6		2 Chr 21:17
+2 Chr	22	6	Ahaziah	2 Chr 21:17
 2 Chr	22	6	to visit Joram	2 Kgs 8:29|2 Kgs 10:13-14
 2 Chr	22	7	downfall	Mal 4:3
 2 Chr	22	7	came from God	2 Chr 10:15|Deut 32:35|Judg 14:4|1 Kgs 12:15|1 Kgs 22:20|Ps 9:16|Isa 46:10|Hos 14:9
@@ -19691,7 +19691,7 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 2 Chr	23	20	commanders	2 Kgs 11:9-10,19
 2 Chr	23	21	*	2 Kgs 11:20|Ps 58:10-11|Prov 11:10|Rev 18:20|Rev 19:1-4
 2 Chr	24	1	Joash	2 Kgs 11:21|2 Kgs 12:1
-2 Chr	24	1		1 Chr 3:11
+2 Chr	24	1	Joash	1 Chr 3:11
 2 Chr	24	2	Joash	2 Chr 25:2|2 Chr 26:4-5|2 Kgs 12:2|Ps 78:36-37|Ps 106:12-13|Mark 4:16-17
 2 Chr	24	2	all the days of Jehoiada	2 Chr 24:17-22|Isa 29:13
 2 Chr	24	3	took for him	2 Chr 24:15|Gen 21:21|Gen 24:4
@@ -19796,8 +19796,8 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 2 Chr	25	22	fled	1 Sam 4:10|1 Kgs 22:36
 2 Chr	25	23	captured Amaziah	2 Chr 33:11|2 Chr 36:6,10|Prov 16:18|Prov 29:23|Dan 4:37|Obad 1:3|Luke 14:11
 2 Chr	25	23	Jehoahaz	2 Chr 21:17|2 Chr 22:1
-2 Chr	25	23		2 Chr 22:6
-2 Chr	25	23		Neh 8:16|Neh 12:39
+2 Chr	25	23	Jehoahaz	2 Chr 22:6
+2 Chr	25	23	Jehoahaz	Neh 8:16|Neh 12:39
 2 Chr	25	23	Corner Gate	2 Chr 26:9|Jer 31:38
 2 Chr	25	24	all the gold	2 Chr 12:9|2 Kgs 14:14
 2 Chr	25	25	Jehoash	2 Kgs 14:17-22
@@ -19808,9 +19808,9 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 2 Chr	25	28	City of Judah	2 Kgs 14:20
 2 Chr	26	1	All the people	2 Chr 22:1|2 Chr 33:25
 2 Chr	26	1	Uzziah	2 Kgs 14:21|2 Kgs 15:1-7|1 Chr 3:12
-2 Chr	26	1		Matt 1:8-9
+2 Chr	26	1	Uzziah	Matt 1:8-9
 2 Chr	26	2	Eloth	2 Chr 8:17|2 Kgs 14:22|2 Kgs 16:6
-2 Chr	26	2		2 Chr 25:23,28
+2 Chr	26	2	Eloth	2 Chr 25:23,28
 2 Chr	26	3	Uzziah	Isa 1:1|Isa 6:1|Hos 1:1|Amos 1:1|Zech 14:5
 2 Chr	26	3	Jecoliah	2 Kgs 15:2-3
 2 Chr	26	4	just as	2 Chr 25:2
@@ -19904,15 +19904,15 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 2 Chr	28	18	Philistines	Ezek 16:27,57
 2 Chr	28	18	Beth-shemesh	Josh 15:10|1 Sam 6:9
 2 Chr	28	18	Aijalon	2 Chr 11:10
-2 Chr	28	18		Josh 15:41
+2 Chr	28	18	Aijalon	Josh 15:41
 2 Chr	28	18	Soco	Josh 15:48
-2 Chr	28	18		Judg 14:1
+2 Chr	28	18	Soco	Judg 14:1
 2 Chr	28	19	humbled	Deut 28:43|1 Sam 2:7|Job 40:12|Ps 106:41-43|Prov 29:23
 2 Chr	28	19	because Ahaz	Hos 5:11|Mic 6:16
 2 Chr	28	19	Israel	2 Chr 21:2
 2 Chr	28	19	thrown off restraint	Gen 3:7,11|Exod 32:25|Rev 3:17-18|Rev 16:15
 2 Chr	28	20	Tiglath-pileser	2 Kgs 15:29|2 Kgs 16:7-10
-2 Chr	28	20		1 Chr 5:26|Hos 5:13
+2 Chr	28	20	Tiglath-pileser	1 Chr 5:26|Hos 5:13
 2 Chr	28	20	afflicted	2 Kgs 17:5|Isa 7:20|Isa 30:3,16|Jer 2:37
 2 Chr	28	21	taken a portion	2 Chr 12:9|2 Kgs 18:15-16|Prov 20:25
 2 Chr	28	22	time of his distress	2 Chr 33:12|Ps 50:15|Isa 1:5|Ezek 21:13|Hos 5:15|Rev 16:9-11
@@ -19928,7 +19928,7 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 2 Chr	28	26	rest of the acts	2 Chr 20:34|2 Chr 27:7-9|2 Kgs 16:19-20
 2 Chr	28	27	not placed	2 Chr 21:20|2 Chr 26:23|2 Chr 33:20|1 Sam 2:30|Prov 10:7
 2 Chr	29	1	Hezekiah	2 Kgs 18:1-3|1 Chr 3:13|Isa 1:1|Hos 1:1|Mic 1:1|Matt 1:9-10
-2 Chr	29	1		2 Chr 26:5|Isa 8:2
+2 Chr	29	1	Hezekiah	2 Chr 26:5|Isa 8:2
 2 Chr	29	3	first year of his reign	2 Chr 34:3|Ps 101:3|Eccl 9:10|Matt 6:33|Gal 1:16
 2 Chr	29	3	opened	2 Chr 29:7|2 Chr 28:24|2 Kgs 16:14-18
 2 Chr	29	4	square on the east side	2 Chr 32:6|Neh 3:29|Jer 19:2
@@ -19953,7 +19953,7 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 2 Chr	29	12	Merarites	1 Chr 6:19,44|1 Chr 15:6|1 Chr 23:21-23
 2 Chr	29	12	Gershonites	1 Chr 6:17,20-21|1 Chr 15:7|1 Chr 23:7-11
 2 Chr	29	13	Elizaphanites	Lev 10:4
-2 Chr	29	13		1 Chr 15:8
+2 Chr	29	13	Elizaphanites	1 Chr 15:8
 2 Chr	29	13	Asaphites	1 Chr 6:39|1 Chr 15:17|1 Chr 25:2
 2 Chr	29	14	Hemanites	1 Chr 6:33|1 Chr 15:19
 2 Chr	29	14	Jeduthunites	1 Chr 25:1,3,6
@@ -20221,7 +20221,7 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 2 Chr	32	33	paid him honor	2 Chr 16:14|Gen 50:10-11|Num 20:29|Deut 34:8|1 Sam 2:30|1 Sam 25:1|Prov 10:7
 2 Chr	32	33	Manasseh	2 Chr 33:1-20
 2 Chr	33	1	Manasseh	2 Chr 32:33|2 Kgs 21:1-18|1 Chr 3:13|Matt 1:10
-2 Chr	33	1	twelve years old	2 Chr 34:1-2|Eccl 10:16|Isa 3:4,12
+2 Chr	33	1	Manasseh	2 Chr 34:1-2|Eccl 10:16|Isa 3:4,12
 2 Chr	33	2	following	2 Chr 28:3|2 Chr 36:14|Lev 18:24-30|Lev 20:22-23|Deut 12:31|Deut 18:9,14|2 Kgs 17:11,15|2 Kgs 21:2,9|Ezra 9:14|Ps 106:35-40|Ezek 11:12
 2 Chr	33	3	rebuilt	Eccl 2:19|Eccl 9:18
 2 Chr	33	3	Hezekiah	2 Chr 30:14|2 Chr 31:1|2 Chr 32:12|2 Kgs 18:4|2 Kgs 21:3
@@ -20330,7 +20330,7 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 2 Chr	34	19	tore his clothes	2 Kgs 19:1|2 Kgs 22:11,19|Jer 36:22-24|Joel 2:13
 2 Chr	34	20	Ahikam	2 Kgs 25:22|Jer 26:24|Jer 40:6,9,14
 2 Chr	34	20	Abdon	2 Kgs 22:12
-2 Chr	34	20		Jer 26:22
+2 Chr	34	20	Abdon	Jer 26:22
 2 Chr	34	20	Asaiah	2 Kgs 22:12
 2 Chr	34	21	inquire	Exod 18:15|1 Sam 9:9|1 Kgs 22:5-7|Jer 21:2|Ezek 14:1-11|Ezek 20:1-7
 2 Chr	34	21	remaining	2 Chr 28:6|2 Chr 33:11|2 Kgs 17:6-7|2 Kgs 22:13|Isa 37:2-4|Jer 42:2
@@ -20433,13 +20433,13 @@ Ruth	4	22	David	1 Chr 2:15|Matt 1:6|Luke 3:31
 2 Chr	36	7	articles	2 Kgs 24:13|Ezra 1:7-11|Jer 27:16-18|Jer 28:3|Dan 5:2-4
 2 Chr	36	8	written	2 Kgs 24:5-6
 2 Chr	36	8	Jehoiachin	1 Chr 3:16-17
-2 Chr	36	8		Jer 22:24,28
-2 Chr	36	8		Matt 1:11-12
+2 Chr	36	8	Jehoiachin	Jer 22:24,28
+2 Chr	36	8	Jehoiachin	Matt 1:11-12
 2 Chr	36	9	eighteen years old	2 Kgs 24:8-9
 2 Chr	36	10	King Nebuchadnezzar	2 Kgs 24:10-17|2 Kgs 25:27-30|Jer 29:2|Ezek 1:2
 2 Chr	36	10	articles	2 Chr 36:7|Jer 27:18-22|Dan 1:1-2|Dan 5:2,23
 2 Chr	36	10	Zedekiah	2 Kgs 24:17
-2 Chr	36	10		1 Chr 3:15-16|Jer 37:1
+2 Chr	36	10	Zedekiah	1 Chr 3:15-16|Jer 37:1
 2 Chr	36	11	twenty-one	2 Kgs 24:18-20|Jer 52:1-3
 2 Chr	36	12	humble	2 Chr 32:26|2 Chr 33:12,19,23|Exod 10:3|Dan 5:22-23|Jas 4:10|1 Pet 5:6
 2 Chr	36	12	before Jeremiah	Jer 21:1-10|Jer 27:12-22|Jer 28:1-17|Jer 34:2-22|Jer 37:2-21|Jer 38:14-28
@@ -20589,8 +20589,8 @@ Ezra	2	70	*	Ezra 6:16-17|1 Chr 11:2|Neh 7:73|Neh 11:3-36
 Ezra	3	1	seventh month	Exod 23:14-17|Lev 16:29|Lev 23:24,27-44|Num 29:1-40|Neh 8:2,14
 Ezra	3	1	as one man	Judg 20:1|Neh 8:1|Zeph 3:9|Acts 2:46|Acts 4:32|1 Cor 1:10
 Ezra	3	2	Jeshua	Hag 1:1,12,14|Hag 2:2-4|Zech 3:1,8|Zech 6:11
-Ezra	3	2	Zerubbabel son of Shealtiel	Ezra 2:2|1 Chr 3:17,19|Hag 2:21,23|Zech 4:6-10|Matt 1:12-13|Luke 3:27
-Ezra	3	2	altar of the God of Israel	Exod 20:24-25|Num 28:3-31|Deut 12:5-7|2 Chr 6:6|Ps 78:68
+Ezra	3	2	Jeshua	Ezra 2:2|1 Chr 3:17,19|Hag 2:21,23|Zech 4:6-10|Matt 1:12-13|Luke 3:27
+Ezra	3	2	Zerubbabel son of Shealtiel	Exod 20:24-25|Num 28:3-31|Deut 12:5-7|2 Chr 6:6|Ps 78:68
 Ezra	3	3	the altar	2 Chr 4:1
 Ezra	3	3	they feared the people of the land	Ezra 4:11-16|Ezra 8:21-22|Ps 27:1-2|Ps 56:2-4
 Ezra	3	3	morning and evening burnt offerings	Exod 29:38-42|Num 28:2-8
@@ -21006,7 +21006,7 @@ Ezra	10	26	descendants of Elam	Ezra 10:2|Ezra 2:7,31|Ezra 8:7|Neh 7:12,34
 Ezra	10	27	descendants of Zattu	Ezra 2:8|Neh 7:13
 Ezra	10	28	descendants of Bebai	Ezra 2:11|Ezra 8:11|Neh 7:16
 Ezra	10	29	descendants of Bani	Ezra 2:10|Neh 7:15
-Ezra	10	29		Neh 10:4
+Ezra	10	29	descendants of Bani	Neh 10:4
 Ezra	10	30	descendants of Pahath-moab	Ezra 2:6|Ezra 8:4|Neh 7:11
 Ezra	10	31	descendants of Harim	Ezra 2:32|Neh 7:35
 Ezra	10	31	Malchijah	Neh 3:11
@@ -21090,7 +21090,7 @@ Neh	2	17	disgrace	Neh 1:3|1 Sam 11:2|Ps 44:13|Ps 79:4,12|Ps 89:50-51|Jer 24:9|La
 Neh	2	18	set their hands	2 Sam 2:7|1 Chr 11:10|1 Chr 19:13|2 Chr 32:5|Ezra 6:22|Hag 1:13-14|Eph 6:10|Phil 2:13
 Neh	2	19	Sanballat	Neh 2:10|Neh 6:1-2
 Neh	2	19	Geshem	Neh 6:9
-Neh	2	19	mocked us and ridiculed us	Job 30:1|Ps 44:13-14|Ps 79:4|Ps 80:6|Jer 20:8|Mark 5:40|Heb 11:36
+Neh	2	19	Geshem	Job 30:1|Ps 44:13-14|Ps 79:4|Ps 80:6|Jer 20:8|Mark 5:40|Heb 11:36
 Neh	2	19	rebelling against the king	Neh 6:6|Ezra 4:15-16|Luke 23:2|John 19:12|Acts 24:5
 Neh	2	20	God of heaven	Neh 2:4|2 Chr 26:5|Ps 20:5|Ps 35:27|Ps 102:13-14|Ps 122:6|Eccl 7:18
 Neh	2	20	no portion, right, or claim	Ezra 4:3|Acts 8:21
@@ -21106,7 +21106,7 @@ Neh	3	3	its beams	Neh 3:6|Neh 2:8
 Neh	3	3	its doors	Neh 6:1|Neh 7:1
 Neh	3	4	Meremoth	Neh 3:21|Neh 10:15
 Neh	3	4	Uriah	Ezra 8:33
-Neh	3	4	Hakkoz	Neh 10:7
+Neh	3	4	Uriah	Neh 10:7
 Neh	3	5	Tekoites	Neh 3:27|2 Sam 14:2|Amos 1:1
 Neh	3	5	their nobles	Judg 5:23|Jer 5:4-5|1 Cor 1:26|1 Tim 6:17-18
 Neh	3	5	did not put their shoulders	Jer 27:2,8,12|Jer 30:8-9|Matt 11:29|Acts 15:10
@@ -21136,7 +21136,7 @@ Neh	3	15	Mizpah	Neh 3:7|Judg 20:1,3
 Neh	3	15	Mizpah	Jer 40:6
 Neh	3	15	Pool of Shelah	Isa 8:6
 Neh	3	15	Pool of Shelah	Luke 13:4|John 9:7
-Neh	3	15	City of David	2 Sam 5:6-7
+Neh	3	15	Pool of Shelah	2 Sam 5:6-7
 Neh	3	16	ruler	Neh 3:9,12,14
 Neh	3	16	Beth-zur	Josh 15:58|1 Chr 2:45|2 Chr 11:7
 Neh	3	16	tombs of David	2 Chr 16:14|Acts 2:29
@@ -21329,7 +21329,7 @@ Neh	7	5	enrolled by genealogy	Neh 7:64|1 Chr 9:1-9|Ezra 2:62
 Neh	7	6	people of the province	Ezra 2:1-70|Ezra 5:8|Ezra 6:2
 Neh	7	6	Nebuchadnezzar	2 Kgs 24:14-16|2 Kgs 25:11|2 Chr 36:1-23|Jer 39:1-18|Jer 52:1-34
 Neh	7	7	Zerubbabel	Neh 12:1,7,10|Ezek 1:11
-Neh	7	7	Jeshua	Neh 2:2|Hag 1:1|Matt 1:12-13
+Neh	7	7	Zerubbabel	Neh 2:2|Hag 1:1|Matt 1:12-13
 Neh	7	7	Zerubbabel	Ezra 3:8-9|Ezra 5:2|Zech 3:1-3
 Neh	7	7	Jeshua	Ezra 2:2
 Neh	7	7	Azariah, Raamiah	Ezra 2:2
@@ -21476,7 +21476,7 @@ Neh	8	16	Gate of Ephraim	Neh 12:37,39|2 Kgs 14:13
 Neh	8	17	lived in them	John 1:14|Heb 11:9,13
 Neh	8	17	Joshua son of Nun	Josh 1:1
 Neh	8	17	Joshua son of Nun	Heb 4:8
-Neh	8	17	had not celebrated like this	2 Chr 7:8-10|2 Chr 8:13|Ezra 3:4
+Neh	8	17	Joshua son of Nun	2 Chr 7:8-10|2 Chr 8:13|Ezra 3:4
 Neh	8	17	had not celebrated like this	2 Chr 30:26|2 Chr 35:18
 Neh	8	17	great rejoicing	1 Chr 29:22|2 Chr 7:10|2 Chr 30:21-23
 Neh	8	18	Day after day	Deut 31:10-13
@@ -21613,13 +21613,13 @@ Neh	10	4	Malluch	Neh 12:2
 Neh	10	5	Harim	Neh 3:11
 Neh	10	5	Meremoth	Neh 3:4,21|Neh 12:3
 Neh	10	6	Ginnethon	Neh 12:4
-Neh	10	6		Neh 3:20
+Neh	10	6	Ginnethon	Neh 3:20
 Neh	10	7	Meshullam	Neh 3:6|Neh 8:4|Neh 11:11|Neh 12:13,25-33
 Neh	10	7	Abijah	Neh 12:4
 Neh	10	7	Mijamin	Neh 12:5
-Neh	10	7		Neh 12:17,41
+Neh	10	7	Mijamin	Neh 12:17,41
 Neh	10	8	Bilgai	Neh 12:5
-Neh	10	8		Neh 3:29|Neh 12:6,18,42|Ezra 10:21
+Neh	10	8	Bilgai	Neh 3:29|Neh 12:6,18,42|Ezra 10:21
 Neh	10	9	Jeshua	Neh 3:19|Neh 7:43|Neh 8:7|Neh 9:4
 Neh	10	9	Henadad	Neh 3:18,24|Neh 12:8,24
 Neh	10	10	Shebaniah	Neh 8:7|Neh 9:4-5|Ezra 10:23
@@ -21628,7 +21628,7 @@ Neh	10	12	Sherebiah	Neh 8:7|Neh 9:4|Neh 12:8
 Neh	10	14	Parosh	Neh 3:11|Neh 7:8,11-13
 Neh	10	14	Zattu	Ezra 2:3-70
 Neh	10	14	Bani	Neh 7:15
-Neh	10	14		Ezra 2:10
+Neh	10	14	Bani	Ezra 2:10
 Neh	10	15	Azgad	Neh 7:16-17|Ezra 2:11-12|Ezra 8:11-12|Ezra 10:28
 Neh	10	16	Bigvai	Neh 7:19-21|Ezra 2:14-16|Ezra 8:14
 Neh	10	18	Hashum	Neh 7:22-73|Ezra 2:17-70
@@ -21718,7 +21718,7 @@ Neh	11	23	command from the king	1 Chr 9:33|Ezra 6:8-9|Ezra 7:20-24
 Neh	11	24	Meshezabel	Neh 10:21
 Neh	11	24	Zerah	Gen 38:30
 Neh	11	24	Zerah	Num 26:20|Matt 1:3
-Neh	11	24	king’s agent	1 Chr 18:17|1 Chr 23:28
+Neh	11	24	Zerah	1 Chr 18:17|1 Chr 23:28
 Neh	11	25	Kiriath-arba	Josh 14:15
 Neh	11	25	Dibon	Josh 15:22
 Neh	11	25	Dibon	Josh 15:21
@@ -21743,7 +21743,7 @@ Neh	11	31	Michmash	1 Sam 13:11,23|Isa 10:28
 Neh	11	31	Aija	Neh 7:32
 Neh	11	31	Aija	Gen 12:8
 Neh	11	31	Aija	Josh 8:9
-Neh	11	31	Bethel	Gen 28:19|Josh 18:13
+Neh	11	31	Aija	Gen 28:19|Josh 18:13
 Neh	11	32	Anathoth	Neh 7:27|Josh 21:18|Isa 10:30|Jer 1:1
 Neh	11	32	Nob	1 Sam 21:1|1 Sam 22:19|Isa 10:32
 Neh	11	33	Ramah	Josh 18:25|1 Sam 7:17|Matt 2:18
@@ -21756,7 +21756,7 @@ Neh	11	36	divisions	Gen 49:7
 Neh	12	1	priests	Neh 7:7|Ezra 2:1-2
 Neh	12	1	Zerubbabel	1 Chr 3:17-19|Ezra 3:8|Ezra 4:2|Ezra 5:2|Hag 1:1,12,14|Hag 2:2,21-23|Zech 4:6-10|Matt 1:12-13
 Neh	12	1	Jeshua	Neh 12:10|Zech 3:1-9|Zech 6:11
-Neh	12	1	Seraiah, Jeremiah, Ezra	Neh 12:12-21|Neh 10:2-8|Ezra 2:2
+Neh	12	1	Jeshua	Neh 12:12-21|Neh 10:2-8|Ezra 2:2
 Neh	12	4	Ginnethon	Luke 1:5
 Neh	12	6	Joiarib	Neh 11:10|1 Chr 9:10
 Neh	12	7	Sallu	1 Chr 24:18
@@ -22233,7 +22233,7 @@ Esth	10	3	second only to King Xerxes	Gen 41:44|1 Sam 23:17|2 Chr 28:7|Dan 5:16,2
 Esth	10	3	highly favored	Esth 3:2|Rom 14:18
 Esth	10	3	seeking the good	Neh 2:10|Ps 122:6-9|Rom 9:2-3|Rom 10:1
 Job	1	1	Uz	Gen 10:23|Gen 22:20-21
-Job	1	1		Gen 36:28|1 Chr 1:17,42|Jer 25:20|Lam 4:21
+Job	1	1	Uz	Gen 36:28|1 Chr 1:17,42|Jer 25:20|Lam 4:21
 Job	1	1	Job	Ezek 14:14,20|Jas 5:11
 Job	1	1	blameless	Job 1:8|Job 2:3|Job 23:11-12|Job 31:1-40|Gen 6:9|Gen 17:1|2 Kgs 20:3|2 Chr 31:20-21|Luke 1:6
 Job	1	1	fearing God	Gen 22:12|Prov 8:13|Prov 16:6|1 Pet 3:11
@@ -29068,7 +29068,7 @@ Ps	120	4	Sharp arrows	Ps 57:4|Ps 59:7|Prov 11:9,12,18|Prov 16:27|Prov 18:8,21|Ja
 Ps	120	4	burning coals	Ps 7:13|Ps 52:5|Ps 140:9,11|Deut 32:23-24|Prov 12:22|Prov 19:5,9|Rev 21:8
 Ps	120	5	Woe to me	Jer 9:2-3,6|Jer 15:10|Mic 7:1-2|2 Pet 2:7-8|Rev 2:13
 Ps	120	5	Meshech	Gen 10:2|Ezek 27:13
-Ps	120	5	tents of Kedar	Gen 25:13|1 Sam 25:1|Song 1:5|Isa 60:6-7|Jer 49:28-29
+Ps	120	5	Meshech	Gen 25:13|1 Sam 25:1|Song 1:5|Isa 60:6-7|Jer 49:28-29
 Ps	120	6	those who hate peace	Ps 57:4|1 Sam 20:30-33|Ezek 2:6|Matt 10:16,36|Titus 3:3
 Ps	120	7	in favor of peace	Ps 34:14|Ps 35:20|Ps 55:20|2 Sam 20:19|Matt 5:9|Rom 12:18|Eph 2:14-17|Heb 12:14
 Ps	120	7	when I speak	1 Sam 24:9-11|1 Sam 26:2-4
@@ -32867,8 +32867,8 @@ Isa	15	1	in a night	Exod 12:29-30|1 Thess 5:1-3
 Isa	15	1	Ar	Num 21:28|Deut 2:9,18
 Isa	15	1	destroyed	Isa 16:7
 Isa	15	1	Kir	Isa 16:11
-Isa	15	1		2 Kgs 3:25
-Isa	15	1		Jer 48:31,36
+Isa	15	1	Kir	2 Kgs 3:25
+Isa	15	1	Kir	Jer 48:31,36
 Isa	15	2	goes up	Isa 16:12|Josh 13:17|Jer 48:18,22-23
 Isa	15	2	Moab	Isa 15:3|Isa 14:31|Isa 16:7|Jer 48:31,39
 Isa	15	2	Nebo	Num 32:3,38|Deut 34:1|Jer 48:1
@@ -32886,7 +32886,7 @@ Isa	15	5	slope	Jer 48:5,34
 Isa	15	5	With weeping	2 Sam 15:23,30
 Isa	15	5	destruction	Isa 22:5|Jer 4:20
 Isa	15	6	Nimrim	Num 32:3,36
-Isa	15	6		Josh 13:27
+Isa	15	6	Nimrim	Josh 13:27
 Isa	15	6	grass	Isa 16:9-10|Joel 1:10-12|Hab 3:17-18|Rev 8:7
 Isa	15	7	wealth	Isa 5:29|Isa 10:6,14|Nah 2:12-13
 Isa	15	7	Brook of the Willows	Ps 137:1-2
@@ -33491,7 +33491,7 @@ Isa	30	3	disgrace	Isa 45:16-17|Jer 17:5-6|Rom 5:5|Rom 10:11
 Isa	30	4	princes	Isa 57:9|2 Kgs 17:4|Hos 7:11-12,16
 Isa	30	4	Zoan	Isa 19:11|Num 13:22|Ezek 30:14
 Isa	30	4	Hanes	Jer 43:7
-Isa	30	4		Ezek 30:18
+Isa	30	4	Hanes	Ezek 30:18
 Isa	30	5	*	Isa 30:16|Isa 20:5-6|Isa 31:1-3|Jer 2:36
 Isa	30	6	burden	Isa 46:1-2|Isa 57:9|Hos 8:9-10|Hos 12:1
 Isa	30	6	beasts	1 Kgs 10:2|Matt 12:42
@@ -33842,7 +33842,7 @@ Isa	37	12	Eden	Gen 2:8|Ezek 27:23|Ezek 28:13|Amos 1:5
 Isa	37	12	Telassar	2 Kgs 19:12
 Isa	37	13	Hamath	Isa 10:9|Isa 36:19|Jer 49:23
 Isa	37	13	Ivvah	2 Kgs 17:24,30-31
-Isa	37	13		2 Kgs 18:34|2 Kgs 19:13
+Isa	37	13	Ivvah	2 Kgs 18:34|2 Kgs 19:13
 Isa	37	14	received	2 Kgs 19:14
 Isa	37	14	went up	Isa 37:1|1 Kgs 8:28-30,38|1 Kgs 9:3|2 Chr 6:20-42|Ps 27:5|Ps 62:1-3|Ps 74:10|Ps 76:1-3|Ps 123:1-4|Ps 143:6|Joel 2:17-20
 Isa	37	15	*	1 Sam 7:8-9|2 Sam 7:18-29|2 Kgs 19:15-19|2 Chr 14:11|2 Chr 20:6-12|Dan 9:3-4|Phil 4:6-7|Jas 5:13
@@ -36675,8 +36675,8 @@ Jer	22	23	nestled in the cedars	Jer 21:13|Jer 48:28|Jer 49:16|Num 24:21|Amos 9:2
 Jer	22	23	how you will groan	Jer 3:21|Jer 4:31|Jer 6:24|Jer 30:5-6|Jer 50:4-5|Hos 5:15|Hos 6:1|Hos 7:14
 Jer	22	23	when pangs of anguish come upon you	Jer 4:30-31
 Jer	22	24	Coniah	Jer 22:28|Jer 37:1|2 Kgs 24:6-8
-Jer	22	24		1 Chr 3:16
-Jer	22	24		Matt 1:11-12
+Jer	22	24	Coniah	1 Chr 3:16
+Jer	22	24	Coniah	Matt 1:11-12
 Jer	22	24	signet ring	Jer 22:6|Song 8:6|Hag 2:23
 Jer	22	25	I will hand you over	Jer 22:28|Jer 21:7|Jer 34:20-21|Jer 38:16|2 Kgs 24:15-16
 Jer	22	25	those you dread	Prov 10:24
@@ -36843,7 +36843,7 @@ Jer	25	23	all who cut the corners of their hair	Jer 9:26|Jer 49:32
 Jer	25	24	Arabia	1 Kgs 10:15|2 Chr 9:14|Isa 21:13|Ezek 27:21
 Jer	25	24	mixed tribes	Jer 25:20|Jer 49:28-33|Jer 50:37|Gen 25:2-4,12-16|Gen 37:25-28|Ezek 30:5
 Jer	25	25	Zimri	Gen 25:2
-Jer	25	25	Elam	Jer 49:34-39|Gen 10:22|Gen 14:1|Isa 11:11|Isa 22:6|Ezek 32:24|Dan 8:2
+Jer	25	25	Zimri	Jer 49:34-39|Gen 10:22|Gen 14:1|Isa 11:11|Isa 22:6|Ezek 32:24|Dan 8:2
 Jer	25	25	Media	Jer 51:11,28|Isa 13:17|Dan 5:28
 Jer	25	26	all the kings of the north	Jer 25:9|Jer 50:9|Ezek 32:30
 Jer	25	26	the king of Sheshach	Jer 51:41
@@ -37784,9 +37784,9 @@ Jer	43	13	sacred pillars	Isa 19:18
 Jer	44	1	concerning	Jer 42:15-18|Jer 43:5-7
 Jer	44	1	Migdol	Jer 46:14|Exod 14:2|Ezek 29:10
 Jer	44	1	Tahpanhes	Jer 43:7|Ezek 30:18
-Jer	44	1	Memphis	Jer 2:16|Jer 46:14,19|Isa 19:13|Ezek 30:16
+Jer	44	1	Tahpanhes	Jer 2:16|Jer 46:14,19|Isa 19:13|Ezek 30:16
 Jer	44	1	land of Pathros	Gen 10:14
-Jer	44	1		Isa 11:11|Ezek 29:14|Ezek 30:14
+Jer	44	1	land of Pathros	Isa 11:11|Ezek 29:14|Ezek 30:14
 Jer	44	2	You have seen	Jer 39:1-8|Exod 19:4|Deut 29:2|Josh 23:3|Zech 1:6
 Jer	44	2	desolation	Jer 44:22|Jer 4:7|Jer 7:34|Jer 9:11|Jer 25:11|Jer 34:22|Lev 26:32-33,43|2 Kgs 21:13|Isa 6:11|Isa 24:12|Isa 64:10-11|Lam 1:1,16|Lam 5:18|Mic 3:12
 Jer	44	3	the evil they have done	Jer 2:17-19|Jer 4:17-18|Jer 5:19,29|Jer 9:12-14|Jer 11:17|Jer 16:11-12|Jer 19:3-4|Jer 22:9|Ezra 9:6-11|Neh 9:33|Lam 1:8|Lam 4:13|Ezek 8:17-18|Ezek 9:9|Ezek 22:25-31|Dan 9:5|Zech 7:12-13
@@ -39923,7 +39923,7 @@ Ezek	21	17	strike My hands together	Ezek 21:14|Ezek 22:13|Num 24:10
 Ezek	21	17	satisfy My wrath	Ezek 5:13|Ezek 16:42|Deut 28:63|Isa 1:24|Zech 6:8
 Ezek	21	19	*	Ezek 4:1-3|Ezek 5:1-17|Jer 1:10
 Ezek	21	20	Rabbah of the Ammonites	Ezek 25:5|Deut 3:11|2 Sam 12:26|Jer 49:2|Amos 1:14
-Ezek	21	20	fortified Jerusalem	2 Sam 5:9|2 Chr 26:9|2 Chr 32:5|2 Chr 33:14|Ps 48:12-13|Ps 125:1-2|Isa 22:10|Lam 4:12
+Ezek	21	20	Rabbah of the Ammonites	2 Sam 5:9|2 Chr 26:9|2 Chr 32:5|2 Chr 33:14|Ps 48:12-13|Ps 125:1-2|Isa 22:10|Lam 4:12
 Ezek	21	21	king of Babylon stands	Prov 16:33|Prov 21:1
 Ezek	21	21	seek an omen	Num 23:28|Deut 18:10|1 Sam 15:23|Prov 16:10|Acts 16:16
 Ezek	21	21	shakes the arrows	Gen 31:19,30|Judg 17:5|Judg 18:14,18,20,24|2 Kgs 23:24|Hos 3:4|Hos 4:12|Zech 10:2
@@ -40277,7 +40277,7 @@ Ezek	27	3	merchant of the peoples	Ezek 27:12-36|Isa 23:3,8,11|Rev 18:3,11-15
 Ezek	27	3	I am perfect in beauty	Ezek 27:4,10-11|Ezek 28:12-17|Ps 50:2|Isa 23:9
 Ezek	27	4	heart of the seas	Ezek 26:5
 Ezek	27	5	from Senir	Deut 3:9|Song 4:8
-Ezek	27	5	cedar from Lebanon	1 Kgs 5:1,6|Ps 29:5|Ps 92:12|Ps 104:16|Isa 14:8
+Ezek	27	5	from Senir	1 Kgs 5:1,6|Ps 29:5|Ps 92:12|Ps 104:16|Isa 14:8
 Ezek	27	6	oaks from Bashan	Isa 2:13|Zech 11:2
 Ezek	27	6	coasts of Cyprus	Gen 10:4
 Ezek	27	6	coasts of Cyprus	Num 24:24|Jer 2:10
@@ -40314,10 +40314,10 @@ Ezek	27	21	Kedar	Gen 25:13|1 Chr 1:29|Song 1:5|Isa 21:16|Isa 60:7
 Ezek	27	21	lambs, rams, and goats	2 Chr 17:11|Isa 60:7
 Ezek	27	22	Sheba	Gen 10:7|1 Kgs 10:1-13|1 Chr 1:9|2 Chr 9:1-12|Ps 72:10,15|Isa 60:6
 Ezek	27	23	Haran	Gen 11:31-32|Gen 12:4|2 Kgs 19:12|Isa 37:12|Acts 7:4
-Ezek	27	23	Canneh	Gen 10:10,22
+Ezek	27	23	Haran	Gen 10:10,22
 Ezek	27	23	Canneh	Isa 10:9
 Ezek	27	23	Canneh	Amos 6:2
-Ezek	27	23	Eden	Gen 2:8|Amos 1:5
+Ezek	27	23	Canneh	Gen 2:8|Amos 1:5
 Ezek	27	23	merchants of Sheba	Gen 25:3|Job 1:15
 Ezek	27	23	Asshur	Gen 32:22|Num 24:22|Ps 83:8|Isa 7:18,20
 Ezek	27	24	fine garments	2 Kgs 2:8
@@ -40440,7 +40440,7 @@ Ezek	29	12	desolation among desolate lands	Ezek 30:7|Jer 25:15-19|Jer 27:6-11
 Ezek	29	12	disperse the Egyptians	Ezek 30:23|Jer 46:19
 Ezek	29	13	end of forty years	Isa 19:22|Jer 46:26
 Ezek	29	14	Pathros	Ezek 30:14|Gen 10:14|1 Chr 1:12
-Ezek	29	14		Isa 11:11|Jer 44:1
+Ezek	29	14	Pathros	Isa 11:11|Jer 44:1
 Ezek	29	15	lowliest of kingdoms	Ezek 17:6,14|Ezek 30:13|Zech 10:11
 Ezek	29	15	rule over the nations	Ezek 31:2|Ezek 32:2|Dan 11:42-43|Nah 3:8-9
 Ezek	29	16	object of trust	Ezek 29:6-7|Ezek 17:15-17|Isa 20:5|Isa 30:1-6|Isa 31:1-3|Isa 36:4-6|Jer 2:18-19,36-37|Jer 37:5-7|Lam 4:17|Hos 5:13|Hos 7:11|Hos 12:1|Hos 14:3
@@ -40494,7 +40494,7 @@ Ezek	30	16	set fire to Egypt	Ezek 30:8-9|Ezek 28:18
 Ezek	30	17	On	Gen 41:45
 Ezek	30	18	Tahpanhes	Jer 2:16
 Ezek	30	18	Tahpanhes	Jer 43:7-9|Jer 46:14
-Ezek	30	18	day will be darkened	Exod 10:15|Isa 5:30|Isa 9:19|Isa 13:10|Joel 3:15|Matt 24:29
+Ezek	30	18	Tahpanhes	Exod 10:15|Isa 5:30|Isa 9:19|Isa 13:10|Joel 3:15|Matt 24:29
 Ezek	30	18	break the yoke	Ezek 29:15|Isa 9:4|Isa 10:27|Isa 14:25
 Ezek	30	18	proud strength	Ezek 31:18|Ezek 32:18-32|Isa 14:11|Jer 46:20-26
 Ezek	30	18	cloud will cover	Ezek 30:3|Isa 19:1
@@ -41392,7 +41392,7 @@ Ezek	47	15	Hethlon	Ezek 48:1
 Ezek	47	15	Zedad	Num 34:8
 Ezek	47	16	Hamath	Num 13:21|Num 34:8|1 Kgs 8:65|Amos 6:14|Zech 9:2
 Ezek	47	16	Berothah	2 Sam 8:8
-Ezek	47	16	Damascus	Gen 14:15|1 Chr 18:5|Acts 9:2
+Ezek	47	16	Berothah	Gen 14:15|1 Chr 18:5|Acts 9:2
 Ezek	47	17	Hazar-enan	Ezek 48:1|Num 34:9
 Ezek	47	18	Gilead	Gen 31:23,47
 Ezek	47	18	Gilead	Num 32:1|Judg 10:8
@@ -42297,7 +42297,7 @@ Dan	12	13	rest	Dan 12:3|Isa 57:1|Zech 3:7|Matt 19:28|Luke 2:29-30|2 Cor 5:1|2 Th
 Dan	12	13	arise	Ps 1:5|Luke 21:36|Jude 1:14-15
 Hos	1	1	word of the LORD	Jer 1:2,4|Ezek 1:3|Joel 1:1|Jonah 1:1|Zech 1:1|John 10:35|2 Pet 1:21
 Hos	1	1	Hosea	Rom 9:25
-Hos	1	1	days of Uzziah	Isa 1:1|Mic 1:1
+Hos	1	1	Hosea	Isa 1:1|Mic 1:1
 Hos	1	1	Uzziah, Jotham, Ahaz, and Hezekiah	2 Kgs 14:16-29|2 Kgs 15:1-2,32|2 Kgs 16:1-20|2 Kgs 18:1-37|2 Chr 26:1-23
 Hos	1	2	first spoke	Mark 1:1
 Hos	1	2	Go, take	Hos 3:1|Isa 20:2-3|Jer 13:1-11|Ezek 4:1-5
@@ -43360,7 +43360,7 @@ Amos	7	8	what do you see	Jer 1:11-13|Zech 5:2
 Amos	7	8	setting a plumb line	Lam 2:8
 Amos	7	8	no longer spare them	Amos 8:2|Jer 15:6|Ezek 7:2-9|Mic 7:18|Nah 1:8-9
 Amos	7	9	high places of Isaac	Amos 3:14|Amos 5:5|Amos 8:14
-Amos	7	9		Gen 26:23-25|Gen 46:1|Lev 26:30-31
+Amos	7	9	Isaac	Gen 26:23-25|Gen 46:1|Lev 26:30-31
 Amos	7	9	rise up against the house of Jeroboam	2 Kgs 15:8-10
 Amos	7	10	priest of Bethel	1 Kgs 12:31-32|1 Kgs 13:33|2 Kgs 14:23-24|2 Chr 13:8-9|Jer 20:1-3|Jer 29:26-27|Matt 21:23
 Amos	7	10	conspired against you	1 Kgs 18:17|Jer 26:8-11|Jer 37:13-15|Jer 38:4|Luke 23:2|Acts 5:28|Acts 24:5
@@ -43671,7 +43671,7 @@ Mic	1	9	reached even Judah	2 Kgs 18:9-13|Isa 8:7-8
 Mic	1	9	gate of my people	Mic 1:12|2 Chr 32:1-23|Isa 10:28-32|Isa 37:22-36
 Mic	1	10	Do not tell it in Gath	2 Sam 1:20|Amos 5:13|Amos 6:10
 Mic	1	10	Beth-leaphrah	Josh 18:23
-Mic	1	10	Roll in the dust	Job 2:8|Jer 6:26|Lam 3:29
+Mic	1	10	Beth-leaphrah	Job 2:8|Jer 6:26|Lam 3:29
 Mic	1	11	Depart	Isa 16:2|Jer 48:6,9
 Mic	1	11	shameful nakedness	Mic 1:8|Isa 20:4|Isa 47:2-3|Jer 13:22|Ezek 16:37|Nah 3:5
 Mic	1	12	Maroth	Ruth 1:20
@@ -44311,7 +44311,7 @@ Zeph	2	3	sheltered	Gen 7:15-16|Exod 12:27|Ps 31:20|Ps 32:6-7|Ps 57:1|Ps 91:1|Pro
 Zeph	2	4	Gaza	Jer 25:20|Jer 47:1-7|Ezek 25:15-17|Amos 1:6-8|Zech 9:5-7
 Zeph	2	4	noon	Ps 91:6|Jer 6:4|Jer 15:8
 Zeph	2	5	Cherethites	Jer 47:7|Ezek 25:16
-Zeph	2	5	word of the LORD is against you	Amos 3:1|Amos 5:1|Zech 1:6|Mark 12:12
+Zeph	2	5	Cherethites	Amos 3:1|Amos 5:1|Zech 1:6|Mark 12:12
 Zeph	2	5	Canaan	Josh 13:3|Judg 3:3
 Zeph	2	6	seacoast	Zeph 2:14-15|Isa 17:2|Ezek 25:5
 Zeph	2	7	coast	Isa 14:29-32|Obad 1:19|Zech 9:6-7|Acts 8:26,40
@@ -45231,7 +45231,7 @@ Matt	1	2	Jacob the father	Gen 29:32-35|Gen 30:5-20|Gen 35:16-19|Gen 46:8-27|Gen 
 Matt	1	3	Judah	Gen 38:27,29-30|Gen 46:12|Num 26:20-21|1 Chr 2:3-4
 Matt	1	3	Zerah	1 Chr 9:6
 Matt	1	3	Tamar	Gen 38:6,11,24-26
-Matt	1	3	Perez	Gen 46:12|Num 26:21|Ruth 4:18|1 Chr 2:5|1 Chr 4:1
+Matt	1	3	Tamar	Gen 46:12|Num 26:21|Ruth 4:18|1 Chr 2:5|1 Chr 4:1
 Matt	1	3	Hezron	Luke 3:33
 Matt	1	3	Ram	Ruth 4:19|1 Chr 2:9
 Matt	1	4	Amminadab	Ruth 4:19-20|1 Chr 2:10-12
@@ -45248,24 +45248,24 @@ Matt	1	6	Uriah	2 Sam 23:39|1 Chr 11:41
 Matt	1	7	Rehoboam	1 Kgs 11:43|1 Kgs 12:1-24|1 Chr 3:10|2 Chr 9:31|2 Chr 13:7
 Matt	1	7	Rehoboam	1 Kgs 14:31
 Matt	1	7	Abijah	2 Chr 12:1
-Matt	1	7	Asa	1 Kgs 15:8-23|2 Chr 14:1-15
+Matt	1	7	Abijah	1 Kgs 15:8-23|2 Chr 14:1-15
 Matt	1	8	Jehoshaphat	1 Kgs 15:24|1 Kgs 22:2-50|2 Kgs 3:1|2 Chr 17:1-19
 Matt	1	8	Jehoshaphat	1 Kgs 22:50|2 Kgs 8:16
 Matt	1	8	Joram	1 Chr 3:11|2 Chr 21:1
 Matt	1	8	Uzziah	2 Kgs 14:21|2 Kgs 15:1-6
 Matt	1	8	Uzziah	2 Chr 26:1-23
 Matt	1	9	Jotham	2 Kgs 15:7,32-38|1 Chr 3:11-13|2 Chr 26:21|2 Chr 27:1-9
-Matt	1	9	Ahaz	2 Kgs 15:38|2 Kgs 16:1-20|2 Chr 27:9|2 Chr 28:1-27|Isa 7:1-13
-Matt	1	9	Hezekiah	2 Kgs 16:20|2 Kgs 18:1-20|2 Chr 28:27|2 Chr 29:1-32|Isa 36:1-22
+Matt	1	9	Jotham	2 Kgs 15:38|2 Kgs 16:1-20|2 Chr 27:9|2 Chr 28:1-27|Isa 7:1-13
+Matt	1	9	Ahaz	2 Kgs 16:20|2 Kgs 18:1-20|2 Chr 28:27|2 Chr 29:1-32|Isa 36:1-22
 Matt	1	10	Manasseh	2 Kgs 20:21|2 Kgs 21:1-18|2 Kgs 24:3-4|1 Chr 3:13-15|2 Chr 32:33|2 Chr 33:1-19
-Matt	1	10	Amon	2 Kgs 21:19-26|2 Chr 33:20-24
+Matt	1	10	Manasseh	2 Kgs 21:19-26|2 Chr 33:20-24
 Matt	1	10	Josiah	1 Kgs 13:2|2 Kgs 21:26|2 Kgs 22:1-20|2 Kgs 23:1-30|2 Chr 33:25|2 Chr 34:1-33|2 Chr 35:1-27|Jer 1:2-3
 Matt	1	11	Jeconiah	2 Kgs 23:31-37|2 Kgs 24:1-20|1 Chr 3:15-17|2 Chr 36:1-8|Jer 2:10-28
 Matt	1	11	exile to Babylon	2 Kgs 24:14-16|2 Kgs 25:11|2 Chr 36:10,20|Jer 27:20|Jer 39:9|Jer 52:11-15,28-30|Dan 1:2
 Matt	1	12	Jeconiah	2 Kgs 25:27
 Matt	1	12	Jeconiah	1 Chr 3:17,19-24
 Matt	1	12	Jeconiah	Jer 22:24,28
-Matt	1	12	Zerubbabel	Ezra 3:2|Ezra 5:2|Neh 12:1|Hag 1:1,12,14|Hag 2:2,23
+Matt	1	12	Jeconiah	Ezra 3:2|Ezra 5:2|Neh 12:1|Hag 1:1,12,14|Hag 2:2,23
 Matt	1	12	Shealtiel, Shealtiel the father of Zerubbabel	Luke 3:27
 Matt	1	16	Joseph	Matt 1:18-25|Matt 2:13|Luke 1:27|Luke 2:4-5,48|Luke 3:23|Luke 4:22
 Matt	1	16	of whom was born	Mark 6:3|Luke 1:31-35|Luke 2:7,10-11
@@ -45330,7 +45330,7 @@ Matt	2	16	outwitted	Gen 39:14,17|Num 22:29|Num 24:10|Judg 16:10|Job 12:4
 Matt	2	16	filled with rage	Prov 27:3-4|Dan 3:13,19-20
 Matt	2	16	put to death	Gen 49:7|2 Kgs 8:12|Prov 28:15,17|Isa 26:21|Isa 59:7|Hos 10:14|Rev 17:6
 Matt	2	18	Ramah	Jer 31:15
-Matt	2	18	weeping and great mourning	Jer 4:31|Jer 9:17-21|Ezek 2:10|Rev 8:13
+Matt	2	18	Ramah	Jer 4:31|Jer 9:17-21|Ezek 2:10|Rev 8:13
 Matt	2	18	Rachel	Gen 35:16-20
 Matt	2	18	refusing to be comforted	Gen 37:30,33-35|Gen 42:36|Job 14:10
 Matt	2	19	Herod died	Ps 76:10|Isa 51:12|Dan 8:25|Dan 11:45
@@ -45423,7 +45423,7 @@ Matt	4	12	heard that John had been imprisoned	Mark 1:14|Mark 6:17|Luke 3:20|Luke
 Matt	4	13	Leaving Nazareth	Luke 4:30-31
 Matt	4	13	Capernaum	Matt 11:23|Matt 17:24|Mark 1:21|John 4:46|John 6:17,24,59
 Matt	4	13	Zebulun	Josh 19:10-16
-Matt	4	13	Naphtali	Josh 19:32-39
+Matt	4	13	Zebulun	Josh 19:32-39
 Matt	4	14	to fulfill	Matt 1:22|Matt 2:15,23|Matt 8:17|Matt 12:17-21|Matt 26:54,56|Luke 22:37|Luke 24:44|John 15:25|John 19:28,36-37
 Matt	4	14	prophet Isaiah	Isa 9:1-2
 Matt	4	15	Galilee of the Gentiles	Josh 20:7|Josh 21:32|1 Kgs 9:11|2 Kgs 15:29
@@ -45781,7 +45781,7 @@ Matt	9	6	Get up	Matt 9:5|Luke 13:11-13|Acts 9:34
 Matt	9	8	filled with awe	Matt 12:23|Matt 15:31|Mark 2:12|Mark 7:37|Luke 5:26|Luke 7:16
 Matt	9	8	glorified God	Matt 15:31|Luke 5:25|Luke 17:15|Luke 23:47|Acts 4:21|Gal 1:24
 Matt	9	9	named Matthew	Matt 21:31-32|Mark 2:14-17|Luke 5:27-28
-Matt	9	9	tax booth	Luke 15:1-2|Luke 19:2-10
+Matt	9	9	Matthew	Luke 15:1-2|Luke 19:2-10
 Matt	9	9	Follow Me	Matt 4:18-22|1 Kgs 19:19-21|Gal 1:16
 Matt	9	10	dining at Matthew’s house	Mark 2:15-17|Luke 5:29-32
 Matt	9	10	tax collectors and sinners	Matt 5:46-47|John 9:31|1 Tim 1:13-16
@@ -45853,11 +45853,11 @@ Matt	10	2	John	Luke 22:8|John 13:23|John 20:2|John 21:20,24|Acts 3:1|1 John 1:3-
 Matt	10	3	Philip	Mark 3:18|Luke 6:14|John 1:43-46|John 6:5-7|John 12:21-22|John 14:9
 Matt	10	3	Thomas	Luke 6:15|John 11:16|John 20:24-29|John 21:2
 Matt	10	3	Matthew the tax collector	Matt 9:9|Mark 2:14|Luke 5:27
-Matt	10	3		Luke 6:15|Acts 1:13
+Matt	10	3	Matthew the tax collector	Luke 6:15|Acts 1:13
 Matt	10	3	James son of Alphaeus	Matt 27:56|Mark 3:18|Luke 6:15-16|Acts 1:13|Acts 12:17|Acts 15:13|Acts 21:18|Gal 1:19|Gal 2:9|Jas 1:1
 Matt	10	3	Thaddaeus	Mark 3:18|Luke 6:16
-Matt	10	3		John 14:22
-Matt	10	3		Acts 1:13|Jude 1:1
+Matt	10	3	Thaddaeus	John 14:22
+Matt	10	3	Thaddaeus	Acts 1:13|Jude 1:1
 Matt	10	4	Simon the Zealot	Mark 3:18|Luke 6:15
 Matt	10	4	Zealot	Acts 1:13
 Matt	10	4	Judas Iscariot	Matt 26:14,47|Matt 27:3|Mark 3:19|Mark 14:10,43|Luke 6:16|Luke 22:3,47|John 6:71|John 13:2,26-30|John 18:2-5|Acts 1:16-20,25
@@ -46336,8 +46336,8 @@ Matt	15	28	faith is great	Matt 8:10|Matt 14:31|1 Sam 2:30|Luke 17:5|Rom 4:19-20|
 Matt	15	28	Let it be done	Matt 8:13|Matt 9:29-30|Ps 145:19|Mark 5:34|Mark 7:29-30|Mark 9:23-24|Luke 7:9,50|Luke 18:42-43|John 4:50-53
 Matt	15	29	went along	Mark 7:31
 Matt	15	29	Sea of Galilee	Matt 4:18|Josh 12:3
-Matt	15	29		Isa 9:1|Mark 1:16|Luke 5:1
-Matt	15	29		John 6:1,23|John 21:1
+Matt	15	29	Sea of Galilee	Isa 9:1|Mark 1:16|Luke 5:1
+Matt	15	29	Sea of Galilee	John 6:1,23|John 21:1
 Matt	15	29	went up on a mountain	Matt 5:1|Matt 13:2
 Matt	15	30	Large crowds	Matt 4:23-24|Matt 11:4-5|Matt 14:35-36|Ps 103:3|Isa 35:5-6|Mark 1:32-34|Mark 6:54-56|Luke 6:17-19|Luke 7:21-22|Acts 2:22|Acts 5:15-16|Acts 19:11-12
 Matt	15	31	mute speaking	Matt 9:33|Mark 7:37
@@ -46652,7 +46652,7 @@ Matt	20	19	mocked and flogged	Matt 26:67-68|Matt 27:27-31|Ps 22:7-8|Ps 35:16|Isa
 Matt	20	19	third day	Matt 12:40|Matt 16:21|Isa 26:19|Hos 6:2|Luke 24:46|1 Cor 15:4
 Matt	20	20	came to Jesus	Mark 10:35
 Matt	20	20	mother of Zebedee’s sons	Matt 4:21|Matt 27:56|Mark 15:40
-Matt	20	20	knelt down	Matt 2:11|Matt 8:2|Matt 14:33|Matt 15:25|Matt 28:17
+Matt	20	20	mother of Zebedee’s sons	Matt 2:11|Matt 8:2|Matt 14:33|Matt 15:25|Matt 28:17
 Matt	20	21	What do you want?	Matt 20:32|1 Kgs 3:5|Esth 5:3|Mark 6:22|Mark 10:36,51|Luke 18:41|John 15:7
 Matt	20	21	may sit	Matt 18:1|Matt 19:28|Jer 45:5|Mark 10:37|Luke 22:24|Rom 12:10|Phlm 1:2-3
 Matt	20	21	right hand	1 Kgs 2:19|Ps 45:9|Ps 110:1|Mark 16:19|Rom 8:34|Col 3:1
@@ -47533,7 +47533,7 @@ Mark	3	7	Jesus withdrew	Matt 10:23|Matt 12:15|Luke 6:12|John 10:39-41|John 11:53
 Mark	3	7	accompanied by a large crowd	Matt 4:25|Luke 6:17
 Mark	3	7	Galilee	Mark 1:39|Josh 20:7|Josh 21:32|Luke 23:5|John 7:41,52
 Mark	3	8	Idumea	Isa 34:5|Ezek 35:15|Ezek 36:5|Mal 1:2-4
-Mark	3	8	the region beyond the Jordan	Num 32:33-38|Josh 13:8-14
+Mark	3	8	Idumea	Num 32:33-38|Josh 13:8-14
 Mark	3	8	Tyre	Mark 7:24,31|Josh 19:28-29|Ps 45:12|Ps 87:4|Isa 23:1-18|Ezek 26:1-21
 Mark	3	9	so that the crowd would not crush Him	Mark 5:30|John 6:15
 Mark	3	10	He had healed so many	Matt 12:15|Matt 14:14
@@ -47558,7 +47558,7 @@ Mark	3	18	Thomas	John 11:16|John 20:24-29|John 21:2|Acts 1:13
 Mark	3	18	James son of Alphaeus	Mark 6:3|Matt 10:3|Matt 13:55|Luke 6:15|Acts 15:13|Acts 21:18|1 Cor 9:5|1 Cor 15:7|Gal 1:19|Gal 2:9|Jas 1:1
 Mark	3	18	Alphaeus	Mark 2:14
 Mark	3	18	Thaddaeus	Matt 10:3|Luke 6:16|John 14:22|Acts 1:13
-Mark	3	18		Jude 1:1
+Mark	3	18	Thaddaeus	Jude 1:1
 Mark	3	18	Simon the Zealot	Matt 10:4|Luke 6:15|Acts 1:13
 Mark	3	19	Judas Iscariot	Matt 26:14-16,47|Matt 27:3-5|John 6:64,71|John 12:4-6|John 13:2,26-30|Acts 1:16-25
 Mark	3	20	so that He and His disciples could not even eat	Mark 3:9|Mark 6:31|Luke 6:17|John 4:31-34
@@ -47956,7 +47956,7 @@ Mark	9	3	radiantly	Ps 51:7|Ps 68:14|Isa 1:18|Rev 7:9,14|Rev 19:18
 Mark	9	3	any	Mal 3:2-3
 Mark	9	4	appeared	Matt 11:13|Matt 17:3-4|Luke 9:19,30-31|Luke 24:27,44|John 5:39,45-47|Acts 3:21-24|1 Pet 1:10-12|Rev 19:10
 Mark	9	4	Elijah	2 Kgs 2:11-12
-Mark	9	4	Moses	Deut 34:5-6
+Mark	9	4	Elijah	Deut 34:5-6
 Mark	9	5	it is good	Exod 33:17-23|Ps 62:2-3|Ps 84:10|John 14:8-9,21-23|Phil 1:23|1 John 3:2|Rev 22:3-4
 Mark	9	6	*	Mark 16:5-8|Dan 10:15-19|Rev 1:17
 Mark	9	7	a cloud	Exod 40:34|1 Kgs 8:10-12|Ps 97:2|Dan 7:13|Matt 17:5-7|Matt 26:64|Luke 9:34-36|Acts 1:9|Rev 1:7
@@ -48781,7 +48781,7 @@ Luke	2	35	sword will pierce your soul	Ps 42:10|John 19:25
 Luke	2	35	thoughts of many hearts will be revealed	Luke 16:14-15|Deut 8:2|Judg 5:15-16|Matt 12:24-35|John 8:42-47|John 15:22-24|Acts 8:21-23|1 Cor 11:19|1 John 2:19
 Luke	2	36	prophetess	Exod 15:20|Judg 4:4|2 Kgs 22:14|Acts 2:18|Acts 21:9|1 Cor 12:1
 Luke	2	36	Asher	Gen 30:13
-Luke	2	36		Rev 7:6
+Luke	2	36	Asher	Rev 7:6
 Luke	2	36	well along in years	Job 5:26|Ps 92:14
 Luke	2	37	never left the temple	Exod 38:8|1 Sam 2:2|Ps 23:6|Ps 27:4|Ps 84:4,10|Ps 92:13|Ps 135:1-2|Rev 3:12
 Luke	2	37	worshiped night and day, fasting and praying	Ps 22:2|Acts 26:7|1 Tim 5:5|Rev 7:15
@@ -48861,7 +48861,7 @@ Luke	3	33	Admin, the son of Arni	Matt 1:3-4
 Luke	3	33	Hezron	Gen 46:12|Num 26:20-21
 Luke	3	33	son of Perez	Gen 38:29|Ruth 4:12|1 Chr 2:4-5|1 Chr 9:4
 Luke	3	33	son of Judah	Gen 29:35|Gen 49:8
-Luke	3	33		Matt 1:2
+Luke	3	33	son of Judah	Matt 1:2
 Luke	3	34	son of Isaac	Gen 21:3|Gen 25:26|1 Chr 1:34|Matt 1:2|Acts 7:8
 Luke	3	34	son of Terah	Gen 11:24-32|Josh 24:2|1 Chr 1:24-28
 Luke	3	35	son of Serug	Gen 11:18-21
@@ -48971,7 +48971,7 @@ Luke	4	44	preach in the synagogues	Luke 4:15|Matt 4:23|Mark 1:39
 Luke	5	1	pressing in	Luke 8:45|Luke 12:1|Matt 4:18-22|Matt 11:12|Mark 1:16-20|Mark 3:9|Mark 5:24
 Luke	5	1	Lake	Num 34:11
 Luke	5	1	Gennesaret	Josh 12:3
-Luke	5	1		Matt 14:34|Mark 6:53
+Luke	5	1	Gennesaret	Matt 14:34|Mark 6:53
 Luke	5	2	washing their nets	Matt 4:21|Mark 1:19
 Luke	5	3	belonging to Simon	Matt 4:18|John 1:41-42
 Luke	5	3	sitting down	Matt 13:1-2|Mark 4:1-2|John 8:2
@@ -49078,15 +49078,15 @@ Luke	6	14	Andrew	Matt 4:18|John 6:8
 Luke	6	14	James	Luke 5:10|Matt 4:21|Mark 1:19,29|Mark 5:37|Mark 9:2|Mark 14:33|John 21:20-24|Acts 12:2
 Luke	6	14	Philip	Matt 10:3|John 1:45|John 6:5|John 14:8|Acts 1:13
 Luke	6	15	Matthew	Luke 5:27
-Luke	6	15		Matt 9:9
+Luke	6	15	Matthew	Matt 9:9
 Luke	6	15	Thomas	John 11:16|John 20:24
 Luke	6	15	James	Acts 15:13|Gal 1:19|Gal 2:9|Jas 1:1
 Luke	6	15	Alphaeus	Matt 10:3|Mark 2:14|Mark 3:18|Acts 1:13
 Luke	6	15	Simon	Matt 10:4|Mark 3:18
 Luke	6	15	the Zealot	Acts 1:13
 Luke	6	16	Judas	Matt 10:3
-Luke	6	16		Mark 3:18
-Luke	6	16		John 14:22|Jude 1:1
+Luke	6	16	Judas	Mark 3:18
+Luke	6	16	Judas	John 14:22|Jude 1:1
 Luke	6	16	Judas Iscariot	Matt 26:14-16|Matt 27:3-5|John 6:70-71|Acts 1:16-20,25
 Luke	6	17	great number of people	Matt 4:23-25|Matt 12:15|Mark 3:7-12
 Luke	6	17	seacoast of Tyre and Sidon	Matt 11:21|Matt 15:21|Mark 3:8|Mark 7:24-31
@@ -50779,7 +50779,7 @@ John	1	41	Christ	Ps 2:2|Ps 45:7|Ps 89:20|Isa 11:2|Isa 61:1|Luke 4:18-21|Acts 4:2
 John	1	42	You are Simon	John 1:47-48|John 2:24-25|John 6:70-71|John 13:18
 John	1	42	son of John	John 21:15-17
 John	1	42	son of John	Matt 16:17
-John	1	42	Cephas	1 Cor 1:12|1 Cor 3:22|1 Cor 9:5|1 Cor 15:5|Gal 2:9
+John	1	42	son of John	1 Cor 1:12|1 Cor 3:22|1 Cor 9:5|1 Cor 15:5|Gal 2:9
 John	1	42	Peter	John 21:2|Matt 10:2|Matt 16:18|Mark 3:16|Luke 5:8|Luke 6:14
 John	1	43	Finding Philip	Isa 65:1|Matt 4:18-21|Matt 9:9|Luke 19:10|Phil 3:12|1 John 4:19
 John	1	44	Philip	John 12:21|John 14:8-9|Matt 10:3|Mark 3:18|Luke 6:14|Acts 1:13
@@ -52151,7 +52151,7 @@ John	17	26	I in them	John 17:23|John 6:56|John 14:20|John 15:4|Rom 8:10|1 Cor 1:
 John	18	1	spoken these words	John 13:31-35|John 14:1-17
 John	18	1	He went out	John 14:31|Matt 26:36|Mark 14:32|Luke 22:39-40
 John	18	1	Kidron Valley	2 Sam 15:23|1 Kgs 15:13|2 Kgs 23:6,12|2 Chr 15:16|2 Chr 30:14|Jer 31:40
-John	18	1	garden	John 18:26|Gen 2:15|Gen 3:23
+John	18	1	Kidron	John 18:26|Gen 2:15|Gen 3:23
 John	18	2	often met there	Mark 11:11-12|Luke 21:37|Luke 22:39
 John	18	3	Judas	John 13:2,27-30|Matt 26:47,55|Mark 14:43-44,48|Luke 22:47-53|Acts 1:16
 John	18	3	band of soldiers	John 18:12|Ps 3:1-2|Ps 22:12
@@ -52356,7 +52356,7 @@ John	21	1	Sea of Tiberias	John 6:1,23
 John	21	2	Thomas	John 20:28
 John	21	2	Nathanael	John 1:45-51
 John	21	2	Cana	John 2:1,11|John 4:46|Josh 19:28
-John	21	2	sons of Zebedee	Matt 4:21-22
+John	21	2	Cana	Matt 4:21-22
 John	21	3	going fishing	2 Kgs 6:1-7|Matt 4:18-20|Luke 5:10-11|Acts 18:3|Acts 20:34|1 Cor 9:6|1 Thess 2:9|2 Thess 3:7-9
 John	21	3	caught nothing	Luke 5:5|1 Cor 3:7
 John	21	4	did not recognize	John 20:14|Mark 16:12|Luke 24:15-16,31
@@ -52377,7 +52377,7 @@ John	21	13	*	Luke 24:42-43|Acts 10:41
 John	21	14	third time	John 20:19,26
 John	21	15	son of John	John 21:16-17|John 1:42
 John	21	15	John	Matt 16:17
-John	21	15	love Me	John 8:42|John 14:15-24|John 16:27|Matt 10:37|Matt 25:34-45|1 Cor 16:21-22|2 Cor 5:14-15|Gal 5:6|Eph 6:24|1 Pet 1:8|1 John 4:19|1 John 5:1
+John	21	15	John	John 8:42|John 14:15-24|John 16:27|Matt 10:37|Matt 25:34-45|1 Cor 16:21-22|2 Cor 5:14-15|Gal 5:6|Eph 6:24|1 Pet 1:8|1 John 4:19|1 John 5:1
 John	21	15	more than these	John 21:7|Matt 26:33,35|Mark 14:29
 John	21	15	You know I love You	John 21:17|2 Sam 7:20|2 Kgs 20:3|Heb 4:13|Rev 2:23
 John	21	15	Feed	Ps 78:70-72|Jer 3:15|Jer 23:4|Ezek 34:2-10,23|Acts 20:28|1 Tim 4:15-16|Heb 13:20|1 Pet 2:25|1 Pet 5:1-4
@@ -53112,7 +53112,7 @@ Acts	8	39	When they came up	Matt 3:16|Mark 1:10
 Acts	8	39	the Spirit of the Lord carried Philip away	1 Kgs 18:12|2 Kgs 2:16|Ezek 3:12-14|Ezek 8:3|Ezek 11:24|2 Cor 12:2-4
 Acts	8	39	went on his way rejoicing	Acts 8:8|Acts 13:52|Acts 16:34|Ps 119:14,111|Isa 35:1-2|Isa 55:12-13|Isa 61:10|Isa 66:13-14|Matt 13:44|Rom 5:2|Rom 15:10-13|Phil 3:3|Phil 4:4|Jas 1:9-10|Jas 4:16
 Acts	8	40	at Azotus	Josh 15:46-47|1 Sam 5:1|Zech 9:6
-Acts	8	40	traveled through that region	Luke 10:1-2|Rom 15:19
+Acts	8	40	Azotus	Luke 10:1-2|Rom 15:19
 Acts	8	40	Caesarea	Acts 10:1|Acts 21:8|Acts 23:23,33|Acts 25:4
 Acts	9	1	Saul	Acts 9:11-13,19-21|Acts 7:58|Acts 8:3|Acts 22:3-4|Acts 26:9-11|1 Cor 15:9|Gal 1:13|Phil 3:6|1 Tim 1:13
 Acts	9	1	breathing out murderous threats	Ps 27:12
@@ -53495,7 +53495,7 @@ Acts	13	17	with an uplifted arm	Acts 7:36|Exod 6:1-14|Exod 15:1-21|Exod 18:11|De
 Acts	13	18	endured their conduct	Acts 7:36,39-43|Exod 16:2,35|Num 14:22,33-34|Deut 9:7,21-24|Neh 9:16-21|Ps 78:17-42|Ps 95:8-11|Ps 106:13-29|Ezek 20:10-17|Amos 5:25-26|1 Cor 10:1-10|Heb 3:7-10,16-19
 Acts	13	19	vanquished seven nations	Acts 7:45|Deut 7:1|Josh 24:11|Neh 9:24|Ps 78:55
 Acts	13	19	Canaan	Gen 12:5|Gen 17:8|Ps 135:11
-Acts	13	19	gave their land to His people as an inheritance	Num 26:53-56|Josh 14:1|Josh 18:10|Josh 23:4|Ps 78:55
+Acts	13	19	Canaan	Num 26:53-56|Josh 14:1|Josh 18:10|Josh 23:4|Ps 78:55
 Acts	13	20	God gave them judges	Judg 2:16|Judg 3:10|Ruth 1:1|1 Sam 12:11|2 Sam 7:11|2 Kgs 23:22|1 Chr 17:6
 Acts	13	20	until the time of Samuel the prophet	1 Sam 3:20
 Acts	13	21	asked for a king	1 Sam 8:5-22|1 Sam 12:12-19
@@ -54062,7 +54062,7 @@ Acts	20	3	the Jews	Acts 20:19|Acts 9:23-24|Acts 23:12-15|Acts 25:3|Ezra 8:31|Pro
 Acts	20	3	sail for Syria	Acts 18:18|Acts 21:3|Gal 1:21
 Acts	20	3	he decided	Acts 19:21|2 Cor 1:15
 Acts	20	4	Sopater	Rom 16:21
-Acts	20	4	from Berea	Acts 17:10-12
+Acts	20	4	Sopater	Acts 17:10-12
 Acts	20	4	Aristarchus	Acts 19:29|Acts 27:2|Col 4:10|Phlm 1:24
 Acts	20	4	Gaius	Rom 16:23|3 John 1:1
 Acts	20	4	from Derbe	Acts 14:6,20|2 Cor 8:23-24
@@ -55338,12 +55338,12 @@ Rom	9	23	prepared in advance	1 Chr 29:18|Luke 1:17|Eph 2:3-5|Col 1:12|1 Thess 5:
 Rom	9	24	called	Rom 8:28-30|1 Cor 1:9|Heb 3:1|1 Pet 5:10|Rev 19:9
 Rom	9	24	not only from the Jews	Rom 3:29-30|Rom 4:11-12|Rom 10:12|Rom 11:11-13|Rom 15:8-16|Gen 49:10|Ps 22:27|Acts 13:47-48|Acts 15:14|Acts 21:17-20|Gal 3:28|Eph 2:11-13|Eph 3:6-8|Col 3:11
 Rom	9	25	in Hosea	Hos 1:1-2
-Rom	9	25	‘My People’ who are not My people	Hos 2:23|1 Pet 2:10
+Rom	9	25	in Hosea	Hos 2:23|1 Pet 2:10
 Rom	9	25	Beloved	Rom 1:7|Ezek 16:8|John 16:27
 Rom	9	26	happen	Hos 1:9-10
 Rom	9	26	sons of the living God	Rom 8:16|Isa 43:6|John 11:52|2 Cor 6:18|Gal 3:26|1 John 3:1-3
 Rom	9	27	Isaiah	Isa 1:1
-Rom	9	27	number of the Israelites	Isa 10:20-23
+Rom	9	27	Isaiah	Isa 10:20-23
 Rom	9	27	remnant	Rom 11:4-6|Ezra 9:8,14|Isa 1:9|Isa 10:20-21|Isa 11:11|Isa 24:13|Jer 5:10|Ezek 6:8|Mic 5:3-8
 Rom	9	28	carry out His sentence	Isa 28:22|Isa 30:12-14|Dan 9:26-27|Matt 24:21
 Rom	9	28	thoroughly and decisively	Ps 9:8|Ps 65:5|Isa 5:16|Acts 17:31|Rev 19:11
@@ -55776,7 +55776,7 @@ Rom	16	21	Timothy	Acts 16:1-3|Acts 17:14|Acts 18:5|Acts 19:22|Acts 20:4|2 Cor 1:
 Rom	16	21	Lucius	Acts 13:1
 Rom	16	21	Jason	Acts 17:5
 Rom	16	21	Sosipater	Acts 20:4
-Rom	16	21	fellow countrymen	Rom 16:7,11
+Rom	16	21	Sosipater	Rom 16:7,11
 Rom	16	22	wrote down this letter	Gal 6:11
 Rom	16	22	greet you	Rom 16:8|Col 3:17
 Rom	16	23	Gaius	1 Cor 1:14|3 John 1:1-6
@@ -56790,7 +56790,7 @@ Rom	16	27	only wise God	Rom 11:33-34|Ps 147:5|Eph 1:7-8|Eph 3:10|Col 2:2-3|Jude 
 2 Cor	1	18	God is faithful	2 Cor 1:23|2 Cor 11:31|John 7:28|John 8:26|1 John 5:20|Rev 3:7,14
 2 Cor	1	19	Son of God	Ps 2:7|Matt 3:17|Matt 16:16-17|Matt 17:5|Matt 26:63-64|Matt 27:40,54|Mark 1:1|Luke 1:35|John 1:34,49|John 3:16,35-36|John 6:69|John 19:7|John 20:28,31|Acts 8:37|Acts 9:20|Rom 1:3-4|2 Pet 1:17|1 John 1:3|1 John 5:9-13,20|2 John 1:9|Rev 2:18
 2 Cor	1	19	by me and Silvanus	Acts 18:5
-2 Cor	1	19	always been “Yes.”	Exod 3:14|Matt 24:35|John 8:58|Heb 1:11|Heb 13:8|Rev 1:8,11,17
+2 Cor	1	19	Silvanus	Exod 3:14|Matt 24:35|John 8:58|Heb 1:11|Heb 13:8|Rev 1:8,11,17
 2 Cor	1	20	promises of God	Gen 3:15|Gen 22:18|Gen 49:10|Ps 72:17|Isa 7:14|Isa 9:6-7|Luke 1:68-74|John 1:17|John 14:6|Acts 3:25-26|Acts 13:32-39|Rom 6:23|Rom 15:8-9|Gal 3:16-18,22|Heb 6:12-19|Heb 7:6|Heb 9:10-15|Heb 11:13,39-40|Heb 13:8|1 John 2:24-25|1 John 5:11
 2 Cor	1	20	Amen	Isa 65:16|John 3:5|Rev 3:14
 2 Cor	1	20	glory of God	2 Cor 4:6,15|Ps 102:16|Matt 6:13|Luke 2:14|Rom 11:36|Rom 15:7|Eph 1:6,12-14|Eph 2:7|Eph 3:8-10|Col 1:27|2 Thess 1:10|1 Pet 1:12|Rev 7:12
@@ -57478,7 +57478,7 @@ Gal	1	17	did I go up	Gal 1:18|Acts 9:20-25
 Gal	1	17	returned to Damascus	2 Cor 11:32-33
 Gal	1	18	did I go up to Jerusalem	Acts 9:26-29|Acts 22:17-18
 Gal	1	19	James	Matt 10:3|Mark 3:18|Luke 6:15|Acts 1:13
-Gal	1	19		Jas 1:1|Jude 1:1
+Gal	1	19	James	Jas 1:1|Jude 1:1
 Gal	1	19	the Lord’s	Matt 13:55|Mark 6:3|1 Cor 9:5
 Gal	1	20	I assure you before God	Rom 9:1|2 Cor 11:10-11,31
 Gal	1	21	I went to	Acts 9:30|Acts 11:25-26|Acts 13:1|Acts 15:23,41|Acts 18:18|Acts 21:3
@@ -59973,11 +59973,11 @@ Col	4	18	Grace be with you	Rom 16:20,24|2 Cor 13:14|1 Tim 6:21|2 Tim 4:22|Heb 13
 2 Tim	4	18	bring me safely	2 Tim 1:12|Ps 37:28|Ps 73:24|Ps 92:10|Matt 13:43|Matt 25:34|Luke 12:32|Luke 22:29|John 10:28-30|1 Thess 5:23|Jas 2:5|1 Pet 1:5|Jude 1:1,24
 2 Tim	4	18	glory forever and ever	Rom 11:36|Rom 16:27|Gal 1:5|1 Tim 1:17|1 Tim 6:16|Heb 13:21|1 Pet 5:11|Jude 1:25
 2 Tim	4	19	Prisca	Acts 18:2,18,26|Rom 16:3-4|1 Cor 16:19
-2 Tim	4	19	household of Onesiphorus	2 Tim 1:16-18
+2 Tim	4	19	Prisca	2 Tim 1:16-18
 2 Tim	4	20	Erastus	Acts 19:22|Rom 16:23
 2 Tim	4	20	Trophimus	Acts 20:4|Acts 21:29
 2 Tim	4	20	Miletus	Acts 20:15,17
-2 Tim	4	20	sick	Phil 2:26-27
+2 Tim	4	20	Miletus	Phil 2:26-27
 2 Tim	4	21	come to me	2 Tim 4:9,13|2 Tim 1:4
 2 Tim	4	21	all the brothers	Rom 16:21-23|1 Cor 16:20|2 Cor 13:13|Phil 4:22|2 John 1:13|3 John 1:14
 2 Tim	4	22	The Lord	Matt 28:20|Rom 16:20|2 Cor 13:14|Gal 6:18|Phlm 1:25
@@ -62341,8 +62341,8 @@ Jas	5	20	cover over	Ps 32:1|Prov 10:12|1 Pet 4:8
 3 John	1	14	friends	Rom 16:10-11
 3 John	1	14	Greet	Rom 16:1-16
 Jude	1	1	Jude	Matt 10:3
-Jude	1	1		Mark 3:18
-Jude	1	1		Luke 6:16|John 14:22|Acts 1:13
+Jude	1	1	Jude	Mark 3:18
+Jude	1	1	Jude	Luke 6:16|John 14:22|Acts 1:13
 Jude	1	1	servant	John 12:26|Acts 27:23|Rom 1:1|Rom 6:22|Rom 16:18|Jas 1:1|2 Pet 1:1
 Jude	1	1	loved by God the Father	John 15:16|John 17:17,19|Acts 20:32|1 Cor 1:2|1 Cor 6:11|Eph 5:26|1 Thess 5:23|1 Pet 1:2
 Jude	1	1	kept	John 6:39|John 10:28-30|John 17:11-12,15|2 Tim 4:18|1 Pet 1:5
