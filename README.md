@@ -68,7 +68,11 @@ The json folder includes everything you need to get started with your own app or
     "aov_ch": 1,
     "aov_vs": 1,
     "aov_sort": 1,
-    "aov_text": "IN die begin het God die hemel en die aarde geskape."
+    "aov_text": "IN die begin het God die hemel en die aarde geskape.",
+    "lsg_ch": 1,
+    "lsg_vs": 1,
+    "lsg_sort": 1,
+    "lsg_text": "Au commencement, Dieu créa les cieux et la terre."
   },
 ```
 
@@ -80,6 +84,7 @@ The json folder includes everything you need to get started with your own app or
     "kjv": "beginning",  
     "bsb": "beginning",  // The phrase in the verse to which the references are anchored
     "aov": "IN die begin",
+    "lsg": "commencement",
     "s21": "commencement",
     "refs": [   // Each entry is a collection of verses meant to be one reference
       [166970, 166980, 166990],  // Prov 8:22-24
@@ -100,9 +105,10 @@ From `v3.0`, an anchor on the entire verse can be marked with `whole_verse` inst
     "verse_id": 266330,   // John 11:35, "Jesus wept."
     "sort": 1,
     "whole_verse": true,  // Only there when true
-    "kjv": "",            // Always empty in all four translations
+    "kjv": "",            // Always empty in all five translations
     "bsb": "",
     "aov": "",
+    "lsg": "",
     "s21": "",
     "refs": [ ... ]
   },
@@ -161,6 +167,7 @@ They double as worked examples if you want to write your own. When you read `cro
 |---|---|---|---|---|
 | KJV | King James Version | English | Complete | Public domain |
 | BSB | Berean Standard Bible | English | Complete | Public domain |
+| LSG | Louis Segond 1910 | French | Complete | Public domain |
 | S21 | Segond 21 | French | Complete | Used with permission from Société Biblique de Genève |
 | AOV | Afrikaanse Ou Vertaling | Afrikaans | Complete | Public domain |
 

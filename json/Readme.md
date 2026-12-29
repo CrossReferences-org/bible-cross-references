@@ -29,7 +29,11 @@
     "aov_ch": 1,
     "aov_vs": 1,
     "aov_sort": 1,
-    "aov_text": "IN die begin het God die hemel en die aarde geskape."
+    "aov_text": "IN die begin het God die hemel en die aarde geskape.",
+    "lsg_ch": 1,
+    "lsg_vs": 1,
+    "lsg_sort": 1,
+    "lsg_text": "Au commencement, Dieu créa les cieux et la terre."
   },
 ```
 
@@ -49,13 +53,14 @@ To rebuild a verse: take every record matching that translation's `ch`
 and `vs`, order by its `sort`, concatenate the text.
 
 Each translation has its own sort field because the split falls in a
-different place in each. Below, one passage divides three ways:
+different place in each. Below, one passage divides two ways:
 
 |     | 3:19             | 3:20             |
 |-----|------------------|------------------|
 | KJV | 270900, 270905   | 270910           |
 | BSB | 270900           | 270905, 270910   |
 | AOV | 270900, 270905   | 270910           |
+| LSG | 270900           | 270905, 270910   |
 
 ```json
 
@@ -73,7 +78,11 @@ different place in each. Below, one passage divides three ways:
     "aov_ch": 3,
     "aov_vs": 19,
     "aov_sort": 1,
-    "aov_text": "Kom dan tot inkeer en bekeer julle, sodat julle sondes uitgewis kan word"
+    "aov_text": "Kom dan tot inkeer en bekeer julle, sodat julle sondes uitgewis kan word",
+    "lsg_ch": 3,
+    "lsg_vs": 19,
+    "lsg_sort": 1,
+    "lsg_text": "Repentez-vous donc et convertissez-vous, pour que vos péchés soient effacés,"
   },
   {
     "id": 270905,
@@ -89,7 +98,11 @@ different place in each. Below, one passage divides three ways:
     "aov_ch": 3,
     "aov_vs": 19,
     "aov_sort": 2,  <--
-    "aov_text": "en tye van verkwikking van die aangesig van die Here mag kom,"
+    "aov_text": "en tye van verkwikking van die aangesig van die Here mag kom,",
+    "lsg_ch": 3,
+    "lsg_vs": 20,
+    "lsg_sort": 1,
+    "lsg_text": "afin que des temps de rafraîchissement viennent de la part du Seigneur,"
   },
   {
     "id": 270910,
@@ -105,7 +118,11 @@ different place in each. Below, one passage divides three ways:
     "aov_ch": 3,
     "aov_vs": 20,
     "aov_sort": 1,
-    "aov_text": "en Hy Hom mag stuur wat vooraf aan julle verkondig is, naamlik Jesus Christus,"
+    "aov_text": "en Hy Hom mag stuur wat vooraf aan julle verkondig is, naamlik Jesus Christus,",
+    "lsg_ch": 3,
+    "lsg_vs": 20,
+    "lsg_sort": 2,
+    "lsg_text": "et qu'il envoie celui qui vous a été destiné, Jésus-Christ,"
   },
 ```
 
@@ -117,6 +134,7 @@ different place in each. Below, one passage divides three ways:
     "kjv": "beginning",  
     "bsb": "beginning",  // The phrase in the verse to which the references are anchored
     "aov": "IN die begin",
+    "lsg": "commencement",
     "s21": "commencement",
     "refs": [   // Each entry is a collection of verses meant to be one reference
                 // Join on bible_verses.json's id
@@ -137,9 +155,10 @@ From `v3.0`, an anchor on the entire verse can be marked with `whole_verse` inst
     "verse_id": 266330,   // John 11:35, "Jesus wept."
     "sort": 1,
     "whole_verse": true,  // Only there when true
-    "kjv": "",            // Always empty in all four translations
+    "kjv": "",            // Always empty in all five translations
     "bsb": "",
     "aov": "",
+    "lsg": "",
     "s21": "",
     "refs": [ ... ]
   },
@@ -160,7 +179,7 @@ anchor has the field:
 select verse_id, sort, bsb
 from read_json('cross_references.json',
                columns = {verse_id: 'INT', sort: 'INT', whole_verse: 'BOOLEAN',
-                          kjv: 'VARCHAR', bsb: 'VARCHAR', aov: 'VARCHAR', s21: 'VARCHAR',
+                          kjv: 'VARCHAR', bsb: 'VARCHAR', aov: 'VARCHAR', lsg: 'VARCHAR', s21: 'VARCHAR',
                           refs: 'INT[][]'})
 where whole_verse is not true;  -- a missing field is null
 ```
