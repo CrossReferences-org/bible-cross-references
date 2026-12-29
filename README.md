@@ -118,7 +118,6 @@ From `v3.0`, an anchor on the entire verse can be marked with `whole_verse` inst
 - An empty phrase _without_ `whole_verse` still means that the anchor has no phrase in that translation.
 - The anchor covers the whole text of its `verse_id`, in every translation. It is only used for verses that are a single record in every translation.
 - In the TSV files its `anchor` is `*`.
-- Anchors are being converted progressively. Until then, an anchor on the entire verse still has the verse's text as its phrase.
 
 ### TSV
 Each translation has a single TSV file with five columns:
